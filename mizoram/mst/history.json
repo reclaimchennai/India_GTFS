@@ -1,6 +1,6 @@
 {
  "about": "Mizoram State Transport (MST) and Aizawl city line buses: routes, timings, route changes and fares over time, read by hand from the Mizoram Transport Department's own publications on transport.mizoram.gov.in (posts archive 2017-2026, the 'MST Bus services' page and its Wayback Machine captures). Only route, time, km, fare and vehicle-number columns are copied: the sheets and annexures also name drivers, conductors and line-bus owners with phone numbers, and none of that is kept. Weekdays: the orders use Mizo day names (Thawhtanni Mon, Thawhlehni Tue, Ningani Thu, Zirtawp Fri).",
- "read": "2026-11-27",
+ "read": "2026-12-01",
  "sources": {
   "posts": "https://transport.mizoram.gov.in/posts?year=YYYY&month=Month",
   "mst_page": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -278,6 +278,22 @@
     ]
    },
    "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/11/8e946a960ba387c32fc8781e27d7ca01/1794557773033.png"
+  },
+  {
+   "date": "2026-11-30",
+   "effective": "2026-12-01",
+   "kind": "fare",
+   "ref": "F.20016/1/2026-DTE(STA)",
+   "detail": "Following the 3rd State Transport Authority Meeting 2026 and government approval, revised passenger fares take effect from 1 December 2026 for Mizoram State Transport vehicles (Annexure I), Aizawl City Bus (II), Rent-A-Cab Scheme 1989 cabs (III), and Aizawl City Line Bus, Bazar/Line Bus outside Aizawl City and Tourist Taxi (IV).",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/840a16a9462711946120471650312a93/1796117386349.png",
+   "post": "https://transport.mizoram.gov.in/post/order-dt-30-11-2026-passenger-phur-chi-lirthei-chi-hrang-hrang-chuan-man-fare-bithliah-thar"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "fare",
+   "detail": "Annexure-I sets approved MST fares and hiring charges: bus fare Rs 2.50/km/passenger (Ordinary) and Rs 3.00/km/passenger (Deluxe); bus hiring Rs 70.00/km (Ordinary) and Rs 75.00/km (Deluxe); halting Rs 2500 (Ordinary) and Rs 3500 (Deluxe) per day/night; minimum hiring Rs 4500 (Ordinary) and Rs 5500 (Deluxe); freight/luggage Rs 0.06/km/kg on all MST buses; plus recovery van, crane and ambulance (Rs 35/km, minimum Rs 1300 within AMC area) hiring rates.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/c47720bad1269e25ff1ad1cccb952de5/1796117415198.png",
+   "post": "https://transport.mizoram.gov.in/post/order-dt-30-11-2026-passenger-phur-chi-lirthei-chi-hrang-hrang-chuan-man-fare-bithliah-thar"
   }
  ],
  "daily_sheets": [
