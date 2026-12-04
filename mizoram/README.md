@@ -12,12 +12,12 @@ Feeds in this folder: 1. Back to the [repository README](../README.md).
 | Agencies | Mizoram State Transport |
 | Routes / stops / trips | 7 / 18 / 18 |
 | Trips with a shape | 18 (10 shapes) |
-| Service | 2026-11-27 to 2027-05-26 |
+| Service | 2026-12-05 to 2027-06-03 |
 | Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
 | Map | <https://maps.reclaim.city/mizoram/> |
 | Source | [Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)](https://transport.mizoram.gov.in/page/mst-bus-services) |
 | Licence | none stated by the source |
-| sha256 | `4800c6d5a29e5f0dc4b74b2e56a15b89b8e3104d29fcbba985424fd0580eaf6c` |
+| sha256 | `2afe67f38a6c3a305bf873dd36369f1519e35580c665d8c0e26590e1f3ba2278` |
 
 > Unofficial: from the Transport Department orders and daily duty sheets; outstation routes one way where no return is published; weekday calendars.
 

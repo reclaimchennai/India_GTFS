@@ -1,6 +1,6 @@
 {
  "about": "Mizoram State Transport (MST) and Aizawl city line buses: routes, timings, route changes and fares over time, read by hand from the Mizoram Transport Department's own publications on transport.mizoram.gov.in (posts archive 2017-2026, the 'MST Bus services' page and its Wayback Machine captures). Only route, time, km, fare and vehicle-number columns are copied: the sheets and annexures also name drivers, conductors and line-bus owners with phone numbers, and none of that is kept. Weekdays: the orders use Mizo day names (Thawhtanni Mon, Thawhlehni Tue, Ningani Thu, Zirtawp Fri).",
- "read": "2026-12-01",
+ "read": "2026-12-04",
  "sources": {
   "posts": "https://transport.mizoram.gov.in/posts?year=YYYY&month=Month",
   "mst_page": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -781,6 +781,74 @@
    ],
    "note": "Heading reads 'AS ON 30rd November, 2026 (MONDAY)'; 30 November 2026 is a Monday. Sheet dated Aizawl 27th November, 2026, No. D.31013/1/2023-JDT(OP)MST. On-hire runs are 1 day each (vehicles W-0727 and N-1438). Notes in Mizo: conductors must be on duty from bus departure until the bus is parked back at MST Workshop, Chaltlang; MST buses returning from now on should drop passengers up to Tennis Court.",
    "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/11/b1cad40820ec29c2e463095f86cfab98/1795773450055.png"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Sat",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "T-0193"
+    },
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "N-7998"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "N-7998"
+    }
+   ],
+   "hire": [
+    {
+     "to": "Farkawn",
+     "dep": "08:30",
+     "km": 35
+    },
+    {
+     "to": "Farkawn",
+     "dep": "08:30",
+     "km": 35
+    },
+    {
+     "to": "Farkawn",
+     "dep": "08:30",
+     "km": 35
+    },
+    {
+     "to": "Shillong",
+     "dep": "15:00",
+     "km": 435
+    }
+   ],
+   "note": "Heading: AS ON 5th DECEMBER, 2026 (SATURDAY); sheet dated Aizawl 4th December 2026, No. D.31013/1/2023-JDT(OP)MST. On-hire Farkawn is printed 'Falkawn'; the Farkawn hires are 1 day and the Shillong hire is 2 days.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/8bb1eaa9298306b9c33d4c65b3a8c9ad/1796409348536.png"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Mon",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "note": "The second block is printed 'AS ON 7th DECEMBER, 2026 (SUNDAY)', but 7 December 2026 is a Monday. Sunday is 6 December, so the printed date is probably a slip for the 6th. The printed date is kept here. The on-hire table for this block is empty.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/8bb1eaa9298306b9c33d4c65b3a8c9ad/1796409348536.png"
   }
  ],
  "aizawl_line_bus": [
