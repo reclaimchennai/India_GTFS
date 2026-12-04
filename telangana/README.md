@@ -1,6 +1,6 @@
 # Telangana
 
-Feeds in this folder: 2. Back to the [repository README](../README.md).
+Feeds in this folder: 3. Back to the [repository README](../README.md).
 
 ## Hyderabad (TGSRTC city, official open data)
 
@@ -24,6 +24,29 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - packaging: files at the zip root, GTFS reference files only
 - shapes for 16691 of 44892 trips that had none: the map's road-snapped line for the route (1008 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 222,016 -> 188,338 shape points
+
+## Hyderabad Metro (L&T Metro Rail)
+
+| | |
+|---|---|
+| Feed id | `hyderabad-india-metro` |
+| Download | [hyderabad/metro.zip](hyderabad/metro.zip) (0.5 MB), mirror <https://maps.reclaim.city/gtfs/hyderabad-india-metro.zip> |
+| Modes | metro |
+| Agencies | L&T Metro Rail (Hyderabad) Limited |
+| Routes / stops / trips | 3 / 57 / 2,758 |
+| Trips with a shape | 2,758 (6 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `b6f480b90f414d3a6e1463a6cf7d0917a42bad696f02ee0c6d0009bbb431a41b` |
+| GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/hyderabad/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/hyderabad/status.json) |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## TGSRTC (Telangana, statewide)
 

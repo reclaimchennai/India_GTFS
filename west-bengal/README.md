@@ -1,6 +1,6 @@
 # West Bengal
 
-Feeds in this folder: 5. Back to the [repository README](../README.md).
+Feeds in this folder: 6. Back to the [repository README](../README.md).
 
 ## Kolkata (bus, metro, suburban rail, ferry)
 
@@ -52,6 +52,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 460 -> 450 shape points
+
+## Kolkata Metro (Metro Railway, KMRCL)
+
+| | |
+|---|---|
+| Feed id | `kolkata-india-metro` |
+| Download | [kolkata/metro-india-metro.zip](kolkata/metro-india-metro.zip) (0.2 MB), mirror <https://maps.reclaim.city/gtfs/kolkata-india-metro.zip> |
+| Modes | metro |
+| Agencies | Metro Railway, Kolkata |
+| Routes / stops / trips | 5 / 55 / 1,669 |
+| Trips with a shape | 1,669 (10 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `909661c7996ef1d317ac5d21a1eb59c2d18639c9e2f0ffdbf27b4b9d95724160` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Kolkata Metro
 

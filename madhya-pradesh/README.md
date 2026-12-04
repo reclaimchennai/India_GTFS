@@ -1,6 +1,6 @@
 # Madhya Pradesh
 
-Feeds in this folder: 4. Back to the [repository README](../README.md).
+Feeds in this folder: 6. Back to the [repository README](../README.md).
 
 ## Bhopal
 
@@ -29,6 +29,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes for 502 of 598 trips that had none: the map's road-snapped line for the route (28 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 16,067 -> 13,677 shape points
 
+## Bhopal Metro (MPMRCL)
+
+| | |
+|---|---|
+| Feed id | `bhopal-india-metro` |
+| Download | [bhopal/metro.zip](bhopal/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/bhopal-india-metro.zip> |
+| Modes | metro |
+| Agencies | Madhya Pradesh Metro Rail Corporation Limited |
+| Routes / stops / trips | 1 / 8 / 124 |
+| Trips with a shape | 124 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `47693d8688198217e74fa7e20ac9bd7bc4658ceb65fd4b73fb56004d33fa3ef9` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+
 ## Indore
 
 | | |
@@ -55,6 +77,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes.txt left out (header only, no rows)
 - shapes for 796 of 796 trips that had none: the map's road-snapped line for the route (45 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 8,132 -> 7,106 shape points
+
+## Indore Metro (MPMRCL)
+
+| | |
+|---|---|
+| Feed id | `indore-india-metro` |
+| Download | [indore/metro.zip](indore/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/indore-india-metro.zip> |
+| Modes | metro |
+| Agencies | Madhya Pradesh Metro Rail Corporation Limited |
+| Routes / stops / trips | 1 / 16 / 292 |
+| Trips with a shape | 292 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `c05b2616234ee2b2fe595d955ddae2ff646acc45baab6aaa4cf031a5384ee872` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Jabalpur
 

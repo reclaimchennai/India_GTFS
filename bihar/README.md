@@ -1,6 +1,6 @@
 # Bihar
 
-Feeds in this folder: 2. Back to the [repository README](../README.md).
+Feeds in this folder: 3. Back to the [repository README](../README.md).
 
 ## BSRTC (Bihar State Road Transport Corporation)
 
@@ -54,3 +54,25 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes.txt left out (header only, no rows)
 - shapes for 500 of 577 trips that had none: the map's road-snapped line for the route (45 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 6,251 -> 5,439 shape points
+
+## Patna Metro (PMRCL)
+
+| | |
+|---|---|
+| Feed id | `patna-india-metro` |
+| Download | [patna/metro.zip](patna/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/patna-india-metro.zip> |
+| Modes | metro |
+| Agencies | Patna Metro Rail Corporation Limited |
+| Routes / stops / trips | 1 / 4 / 6 |
+| Trips with a shape | 6 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `5679672691eb4a0b621778296829a75a9e0b8d69718ce97823e5920a7adb91b9` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only

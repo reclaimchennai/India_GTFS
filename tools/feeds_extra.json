@@ -1,492 +1,763 @@
 [
-  {
-    "fid": "chennai-suburban",
-    "path": "tamil-nadu/chennai/suburban-rail-mrts",
-    "name": "Chennai suburban rail and MRTS (Southern Railway)",
-    "state": "Tamil Nadu",
-    "src": "~/Desktop/projects/ChennaiGTFS/data/chennai-one-suburban-gtfs.zip",
-    "kind": "rail",
-    "source": {
-      "name": "reclaimchennai/ChennaiGTFS, Chennai One suburban feed (stations from CUMTA, Government Open Data Licence - India)",
-      "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds",
-      "licence": "ODbL"
-    }
-  },
-  {
-    "fid": "chennai-metro",
-    "path": "tamil-nadu/chennai/metro-cmrl",
-    "name": "Chennai Metro (CMRL)",
-    "state": "Tamil Nadu",
-    "src": "~/Desktop/projects/ChennaiGTFS/data/chennai-one-cmrl-gtfs.zip",
-    "kind": "metro",
-    "source": {
-      "name": "reclaimchennai/ChennaiGTFS, Chennai One CMRL feed",
-      "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds",
-      "licence": "ODbL"
-    }
-  },
-  {
-    "fid": "kolkata-metro",
-    "path": "west-bengal/kolkata/metro",
-    "name": "Kolkata Metro",
-    "state": "West Bengal",
-    "src": "~/Desktop/projects/kolkata_bus/gtfs/metro",
-    "kind": "metro",
-    "note": "Unofficial: real first and last trains and headways; times at later stations estimated from distance."
-  },
-  {
-    "fid": "kolkata-suburban",
-    "path": "west-bengal/kolkata/suburban-rail",
-    "name": "Kolkata suburban rail (Eastern and South Eastern Railway)",
-    "state": "West Bengal",
-    "src": "~/Desktop/projects/kolkata_bus/gtfs/suburban",
-    "kind": "rail",
-    "note": "Unofficial: built from the national Indian Railways GTFS."
-  },
-  {
-    "fid": "kolkata-ferry",
-    "path": "west-bengal/kolkata/ferry",
-    "name": "Kolkata Hooghly ferries",
-    "state": "West Bengal",
-    "src": "~/Desktop/projects/kolkata_bus/gtfs/ferry",
-    "kind": "ferry",
-    "note": "Unofficial: mostly headway-based services (frequencies.txt)."
-  },
-  {
-    "fid": "delhi-metro",
-    "path": "delhi/metro-dmrc",
-    "name": "Delhi Metro (DMRC, incl. Airport Express and Rapid Metro Gurugram)",
-    "state": "Delhi",
-    "src": "~/Downloads/dmrc_static_gtfs_v1.zip",
-    "kind": "metro",
-    "source": {
-      "name": "DMRC static GTFS v1 (Open Transit Data Delhi)",
-      "url": "https://otd.delhi.gov.in/",
-      "licence": "OTD Delhi terms"
-    },
-    "note": "The official feed's calendar ended on 31 Dec 2025; republished as it is (the times are the current timetable pattern)."
-  },
-  {
-    "fid": "delhi-rrts",
-    "path": "delhi/rrts-namo-bharat",
-    "name": "Namo Bharat RRTS (NCRTC, Delhi-Meerut)",
-    "state": "Delhi",
-    "src": "~/Downloads/ncrtc_static_gtfs_v1.zip",
-    "kind": "rail",
-    "route_type": {
-      "*": "2"
-    },
-    "source": {
-      "name": "NCRTC static GTFS v1 (Open Transit Data Delhi)",
-      "url": "https://otd.delhi.gov.in/",
-      "licence": "OTD Delhi terms"
-    }
-  },
-  {
-    "fid": "indian-railways",
-    "path": "india/indian-railways",
-    "name": "Indian Railways (all-India trains, incl. EMU/MEMU)",
-    "state": "India",
-    "src": "~/Desktop/projects/indianrailways-gtfs/gtfs.zip",
-    "kind": "rail",
-    "source": {
-      "name": "Community GTFS of Indian Railways by P. Radha Krishna (github.com/Neo2308)",
-      "url": "https://github.com/Neo2308",
-      "licence": null
-    },
-    "note": "One trip per train number; covers long-distance and some EMU/MEMU, not the Mumbai or Chennai local timetables."
-  },
-  {
-    "fid": "mumbai-suburban",
-    "path": "maharashtra/mumbai/suburban-rail",
-    "name": "Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)",
-    "state": "Maharashtra",
-    "src": "{build}/suburban/mumbai",
-    "kind": "rail",
-    "source": {
-      "name": "Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py",
-      "url": "https://git.sr.ht/~sphericalkat/rush-hour",
-      "licence": "MIT"
-    }
-  },
-  {
-    "fid": "delhi-suburban",
-    "path": "delhi/suburban-rail",
-    "name": "Delhi NCR suburban rail (Northern Railway EMU/MEMU)",
-    "state": "Delhi",
-    "src": "{build}/suburban/delhi",
-    "kind": "rail",
-    "source": {
-      "name": "National Indian Railways GTFS (github.com/Neo2308), cut to the Delhi suburban lines by India Metro's suburban map; built by tools/suburban_gtfs.py",
-      "url": "https://github.com/Neo2308",
-      "licence": null
-    }
-  },
-  {
-    "fid": "jodhpur",
-    "path": "rajasthan/jodhpur/bus",
-    "name": "Jodhpur (JBSL city e-buses, PM e-Bus Sewa)",
-    "state": "Rajasthan",
-    "src": "~/Desktop/projects/katch_bus/gtfs/jodhpur",
-    "kind": "bus",
-    "mapdir": "rjrtc",
-    "source": {
-      "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
-      "url": "https://katchapp.in/bus_tracking",
-      "licence": null,
-      "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
-    },
-    "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
-  },
-  {
-    "fid": "kota",
-    "path": "rajasthan/kota/bus",
-    "name": "Kota (KBSL city e-buses, PM e-Bus Sewa)",
-    "state": "Rajasthan",
-    "src": "~/Desktop/projects/katch_bus/gtfs/kota",
-    "kind": "bus",
-    "mapdir": "rjrtc",
-    "source": {
-      "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
-      "url": "https://katchapp.in/bus_tracking",
-      "licence": null,
-      "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
-    },
-    "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
-  },
-  {
-    "fid": "bhilwara",
-    "path": "rajasthan/bhilwara/bus",
-    "name": "Bhilwara (city e-buses, PM e-Bus Sewa)",
-    "state": "Rajasthan",
-    "src": "~/Desktop/projects/katch_bus/gtfs/bhilwara",
-    "kind": "bus",
-    "mapdir": "rjrtc",
-    "source": {
-      "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
-      "url": "https://katchapp.in/bus_tracking",
-      "licence": null,
-      "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
-    },
-    "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
-  },
-  {
-    "fid": "bikaner",
-    "path": "rajasthan/bikaner/bus",
-    "name": "Bikaner (BCTSL city e-buses, PM e-Bus Sewa)",
-    "state": "Rajasthan",
-    "src": "~/Desktop/projects/katch_bus/gtfs/bikaner",
-    "kind": "bus",
-    "mapdir": "rjrtc",
-    "source": {
-      "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
-      "url": "https://katchapp.in/bus_tracking",
-      "licence": null,
-      "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
-    },
-    "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
-  },
-  {
-    "fid": "gsrtc",
-    "path": "gujarat/gsrtc/bus",
-    "name": "GSRTC intercity (Gujarat State Road Transport Corporation)",
-    "state": "Gujarat",
-    "src": "~/Desktop/projects/gsrtc_bus/gtfs/gsrtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "GSRTC public booking timetables (gsrtc.in OPRS), built into GTFS by reclaim.city (gsrtc_bus)",
-      "url": "https://gsrtc.in/",
-      "licence": null,
-      "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road; departures and classes from the same search. Schedule only - no live positions (the live app is device-attestation gated). Stop times are OSRM driving time from the origin (timepoint=0). Read Nov 2026."
-    }
-  },
-  {
-    "fid": "bsrtc",
-    "path": "bihar/bsrtc/bus",
-    "name": "BSRTC (Bihar State Road Transport Corporation)",
-    "state": "Bihar",
-    "src": "~/Desktop/projects/bsrtc_bus/gtfs/bsrtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "BSRTC's e-ticketing site (bsrtc.bihar.gov.in, its open bus search and masters) and depot timetables (bsrtc.co.in/schedules, one PDF per depot), merged into GTFS by reclaim.city (bsrtc_bus)",
-      "url": "https://bsrtc.bihar.gov.in/",
-      "licence": null,
-      "detail": "Unofficial: BSRTC publishes no open GTFS. Two sources, every trip tagged with its own (service_id site / pdf, and a source column in trips.txt). (1) BSRTC's e-ticketing site bsrtc.bihar.gov.in: every bookable departure from its public bus search (read for 29 Nov to 5 Dec 2026), with BSRTC's own departure and arrival time at each town it sells tickets to (timepoint=1) and the seat fare from the first town (fare_attributes / fare_rules, zone = stop); stands placed by name near their depot and checked against their fares, BSRTC's own coordinates used where they agree (many are missing or wrong); 23 trips to seven village stands that could not be placed are left out. (2) The 12 depot timetable PDFs linked from bsrtc.co.in/schedules (read 20 Nov 2026): origin, destination, departure, and where given BSRTC's service id and bus type; kept where the site has no trip from the same town within 30 minutes to the same destination (271 of 323), the arrival an estimate from the road (timepoint=0). Shapes are the road (OSRM, else Valhalla) between stands; a leg with no road (past the Nepal border, to Kathmandu) has no shape, never a straight line. Schedule only, no live positions."
-    },
-    "note": "Unofficial: the site's trips carry BSRTC's own times and fares; the PDF trips are origin and destination only, their arrival an estimate (timepoint=0).",
-    "sidecar": "~/Desktop/projects/bsrtc_bus/gtfs/routes_without_timetable.csv",
-    "mapdir": "bsrtc"
-  },
-  {
-    "fid": "astc",
-    "path": "assam/astc/bus",
-    "name": "ASTC (Assam State Transport Corporation)",
-    "state": "Assam",
-    "src": "~/Desktop/projects/astc_bus/gtfs/astc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "ASTC division timetables (astcbus.in/schedules, one PDF per division), built into GTFS by reclaim.city (astc_bus)",
-      "url": "https://astcbus.in/schedules",
-      "licence": null,
-      "detail": "Unofficial: ASTC publishes no open GTFS. Every service in the 9 division timetable PDFs linked from ASTC's Schedules page, each a list of stations with km, arrival and departure. Clock typos in the PDFs (AM/PM slips, a departure before its arrival) are repaired against the timetable km. Towns geocoded (built-in gazetteer for the trunk towns and Guwahati's terminals, else Nominatim checked against the timetable km; villages it does not know are placed on the road at their km) and joined by OSRM's road. Stop times are the PDFs' own (timepoint=1; halts listed without a time are interpolated, timepoint=0). Every service runs daily (the PDFs give no day pattern). Schedule only, no live positions. Read Nov 2026."
-    },
-    "note": "Unofficial: the PDFs' own times; stop positions are town or stand level (some villages approximate, on the road at their timetable km).",
-    "mapdir": "astc"
-  },
-  {
-    "fid": "snt",
-    "path": "sikkim/snt/bus",
-    "name": "SNT (Sikkim Nationalised Transport)",
-    "state": "Sikkim",
-    "src": "~/Desktop/projects/sikkim_bus/gtfs/sikkim_snt_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "Sikkim Transport Department's published bus schedule and SNT's fare notification (Sikkim Government Gazette No. 325, 24 Jun 2024), built into GTFS by reclaim.city (sikkim_bus)",
-      "url": "https://transportdepartment.sikkim.gov.in/visitors/busschedules",
-      "licence": null,
-      "detail": "Unofficial: SNT publishes no GTFS. Departures (time, bus type) from the Transport Department's Bus Schedule page: SNT's services between Siliguri and Gangtok (Ordinary and A/C), Namchi, Jorethang and Pelling. Halts and fares from SNT's fare notification (Gazette No. 325, Annexure-A): the Gangtok buses stop at its fare stages Ranipool, Singtam, Rangpo and Melli (timed in proportion to its km), and fares are its stage fares by zone (fare_rules by route, origin and destination); the page's fares all equal the gazette's. Arrivals use SNT's own published journey times (timepoint=0). Stands from OpenStreetMap, joined by OSRM's road. Schedule only, no live positions. Read Nov 2026."
-    },
-    "note": "Unofficial: inter-state services to and from Siliguri only; Namchi, Jorethang and Pelling services are ends only, as published; times past the first stop are estimates (timepoint=0).",
-    "mapdir": "sikkim"
-  },
-  {
-    "fid": "tnstc",
-    "path": "tamil-nadu/tnstc/bus",
-    "name": "TNSTC + SETC intercity (Tamil Nadu state transport)",
-    "state": "Tamil Nadu",
-    "src": "~/Desktop/projects/tnstc_bus/gtfs/tnstc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "TNSTC / SETC public booking timetables (tnstc.in OTRSOnline), built into GTFS by reclaim.city (tnstc_bus)",
-      "url": "https://www.tnstc.in/",
-      "licence": null,
-      "detail": "Unofficial: TNSTC and SETC publish no open GTFS. Trips are the reserved services the public booking site's from/to search returns between 53 hub towns for one weekday (place catalog LoadFromPlaceList, availability SearchService; no auth), one agency per corporation (SETC and the six TNSTC regional corporations). Each trip's towns are its origin (trip code), the hub towns it was searched at (with their times), its via towns and its terminus (start plus journey hours); towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road. Observed times are timepoints; towns between them are interpolated by driving time (timepoint=0). Daily calendar. Schedule only: there is no public live tracking. Only reserved services are on the booking site, not short unreserved town services. Read Nov 2026."
-    },
-    "note": "Unofficial: built from the TNSTC/SETC public booking timetables; stops are towns and bus stands, times between the searched hub towns are estimates (timepoint=0).",
-    "mapdir": "tnstc"
-  },
-  {
-    "fid": "msrtc",
-    "path": "maharashtra/msrtc/bus",
-    "name": "MSRTC (Maharashtra State Road Transport Corporation)",
-    "state": "Maharashtra",
-    "src": "~/Desktop/projects/msrtc_bus/gtfs/msrtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)",
-      "url": "https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx",
-      "licence": null,
-      "detail": "Unofficial: MSRTC publishes no open GTFS. Its Timetable page links one PDF per division (31 divisions, 614 pages); every page is an image of a bus stand's departure board in Marathi (outgoing times, destination, incoming times). Read by OCR (OpenCV table cells, Tesseract Marathi): 319 pages were legible (the rest are photographs of painted boards too small to read), giving 20,624 departures; destination and stand names matched to OpenStreetMap places (name:mr, else transliteration weighted by distance from the stand), 13,906 placed. One trip per departure on each stand -> destination corridor, both ends a town or its OSM bus station, joined by OSRM's road; times after the first stop are OSRM driving time x 1.3 (timepoint=0). Daily calendar. OCR can misread an odd time or town. Schedule only: MSRTC's vehicle tracking is not open. Read Nov 2026."
-    },
-    "note": "Unofficial: read by OCR from MSRTC's published bus-stand timetable boards; stops are towns and bus stands, times after the first are estimates (timepoint=0), and an odd time or town may be misread.",
-    "mapdir": "msrtc"
-  },
-  {
-    "fid": "pepsu",
-    "path": "punjab/pepsu/bus",
-    "name": "PRTC (PEPSU Road Transport Corporation)",
-    "state": "Punjab",
-    "src": "~/Desktop/projects/pepsu_bus/gtfs/prtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "PRTC online booking timetable (pepsuonline.com), built into GTFS by reclaim.city (pepsu_bus)",
-      "url": "https://www.pepsuonline.com/",
-      "licence": null,
-      "detail": "Unofficial: PRTC publishes no open GTFS. Every trip sold online on pepsuonline.com for one weekday (Tue 24 Nov 2026), from the site's public town catalog and from/to search (no auth): every bookable pair in the site's catalog (173). A trip searched between several pairs of its towns gives the operator's time at each, so trips are ordered runs of towns with published times (timepoint=1). Towns are bus stands / town centres (OSM gazetteer + overrides), joined by OSRM's road. Only online-sold trips (almost all AC / Volvo): ordinary buses are not sold online and are absent. Schedule only, no live positions. Read Nov 2026."
-    },
-    "note": "Unofficial: online-sold trips only (mostly AC / Volvo), times as published at each town; ordinary buses absent.",
-    "mapdir": "pepsu"
-  },
-  {
-    "fid": "punbus",
-    "path": "punjab/punbus/bus",
-    "name": "PUNBUS / Punjab Roadways",
-    "state": "Punjab",
-    "src": "~/Desktop/projects/pepsu_bus/gtfs/punbus_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "PUNBUS online booking timetable (punbusonline.com), built into GTFS by reclaim.city (pepsu_bus)",
-      "url": "https://www.punbusonline.com/",
-      "licence": null,
-      "detail": "Unofficial: PUNBUS publishes no open GTFS. Every trip sold online on punbusonline.com for one weekday (Tue 24 Nov 2026), from the site's public town catalog and from/to search (no auth): every ordered pair of its 56 towns (3080). A trip searched between several pairs of its towns gives the operator's time at each, so trips are ordered runs of towns with published times (timepoint=1). Towns are bus stands / town centres (OSM gazetteer + overrides), joined by OSRM's road. Only online-sold trips (almost all AC / Volvo): ordinary buses are not sold online and are absent. Schedule only, no live positions. Read Nov 2026."
-    },
-    "note": "Unofficial: online-sold trips only (mostly AC / Volvo), times as published at each town; ordinary buses absent.",
-    "mapdir": "pepsu"
-  },
-  {
-    "fid": "utc",
-    "path": "uttarakhand/utc/bus",
-    "name": "UTC (Uttarakhand Transport Corporation)",
-    "state": "Uttarakhand",
-    "src": "~/Desktop/projects/utc_bus/gtfs/utc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "UTC's public online timetable (utconline.uk.gov.in/timetable.aspx), built into GTFS by reclaim.city (utc_bus)",
-      "url": "https://utconline.uk.gov.in/timetable.aspx",
-      "licence": null,
-      "detail": "Unofficial: UTC publishes no open GTFS. Every origin x destination pair of the timetable's 64 origins and 83 destinations was searched (station page method searchStations, service search by ASP.NET postback; no auth): each service's code and class, departure at the origin, arrival at the destination, and its Show Route stop list. Termini are hand-placed bus stands; other stops are matched to OpenStreetMap places and GeoNames (else Nominatim) along OSRM's road between the termini, ordered and snapped on that road, and joined by OSRM. Stops that could not be placed are left out (about 62% of listed stop calls are kept). Departure and arrival are UTC's (timepoint=1); times between are interpolated by road distance (timepoint=0). Daily calendar. Schedule only: UTC's Track My Bus needs a ticket PNR and a captcha, so there is no open live feed. Read Nov 2026."
-    },
-    "note": "Unofficial: services between the timetable's 83 stations only; stops between the ends are placed by name and timed by distance (timepoint=0).",
-    "mapdir": "utc"
-  },
-  {
-    "fid": "wbtc",
-    "path": "west-bengal/wbtc/bus",
-    "name": "WBTC (West Bengal Transport Corporation)",
-    "state": "West Bengal",
-    "src": "~/Desktop/projects/wbtc_bus/gtfs/wbtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "WBTC online booking site (wbtconline.in: route list and the departures sold from each boarding point), built into GTFS by reclaim.city (wbtc_bus)",
-      "url": "https://wbtconline.in/",
-      "licence": null,
-      "detail": "Unofficial: WBTC publishes no open GTFS. Every long-distance route on the booking site's route list (58 routes, 50 sold route codes) with its booking points in order; every ordered pair of booking points searched for one travel date, giving each bus's departure from each point it is sold from. Those times are published (timepoint=1); times at other points and the terminus arrival are estimates from OSRM driving time (timepoint=0). Booking points geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road. WBTC's Kolkata city routes are in the Kolkata feed. Schedule only: no open live positions (WB's bus tracking is inside the login-gated Yatri Sathi app). Read Nov 2026."
-    },
-    "note": "Unofficial: departures by boarding point as sold on wbtconline.in; arrivals and unsold points are estimates (timepoint=0). Long-distance only; city routes are in west-bengal/kolkata.",
-    "mapdir": "wbtc"
-  },
-  {
-    "fid": "hrtc",
-    "path": "himachal-pradesh/hrtc/bus",
-    "name": "HRTC (Himachal Road Transport Corporation)",
-    "state": "Himachal Pradesh",
-    "src": "~/Desktop/projects/hrtc_bus/gtfs/hrtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "HRTC's public booking site (online.hrtchp.com, OPRS guest search and Service Route Details), built into GTFS by reclaim.city (hrtc_bus)",
-      "url": "https://online.hrtchp.com/oprs-web/guest/home.do",
-      "licence": null,
-      "detail": "Unofficial: HRTC publishes no open GTFS. Every service bookable online for one weekday (25 Nov 2026), found by searching between HRTC's booking stations, each with its Service Route Details: every stop in order with HRTC's scheduled time (timepoint=1). The booking site carries the reserved long-distance and inter-state services (Shimla, Delhi, Chandigarh, Haridwar, Jammu, Manali...), not the many local and village services sold only on the bus. Stops have no coordinates at source: each is matched to an OpenStreetMap place, bus stop or bus station, choosing among same-name places by consistency with the trip's times, snapped to the road; stops with no match are put on the road between placed neighbours at the timetable's fraction. Joined by OSRM's road. One all-week calendar (one weekday read). Schedule only, no live positions. Read Nov 2026."
-    },
-    "note": "Unofficial: HRTC's own stop times for the services sold online; local village services are not on the booking site. Some stop positions are approximate (on the road between neighbours).",
-    "mapdir": "hrtc"
-  },
-  {
-    "fid": "ksrtc",
-    "kind": "bus",
-    "mapdir": "ksrtc",
-    "name": "KSRTC + NWKRTC + KKRTC intercity (Karnataka state transport)",
-    "note": "Unofficial: built from the reserved services on the KSRTC public booking site (ksrtc.in) for one weekday; stops are towns, times as published by the site.",
-    "path": "karnataka/ksrtc/bus",
-    "source": {
-      "detail": "Unofficial: KSRTC, NWKRTC and KKRTC publish no open GTFS. Trips are the reserved services the public booking site (www.ksrtc.in, an open JSON API at ksrtcapi.iamgds.com; no auth) lists for Wed 25 Nov 2026: every ordered pair of the 60 busiest places in its city graph, then a cover pass over pairs no trip served yet (searchRoutesV4), and for each trip its summary of every boarding and alighting point with its time (APIMSTripsSummaryPkpDrp), which is the trip's run of towns and its timetable. One agency per corporation, from the trip's depot (NWKRTC: Dharwad, Belagavi, Uttara Kannada, Gadag, Haveri, Bagalkot; KKRTC: Kalaburagi, Bidar, Raichur, Koppal, Ballari, Vijayanagara, Yadgir, Vijayapura; KSRTC: the rest). Towns placed by a gazetteer, Nominatim and OpenStreetMap place names, chosen by their trip neighbours; joined by OSRM's road. Daily calendar. Schedule only: there is no open live tracking. Only reserved services are on the booking site, not unreserved ordinary services. Read Nov 2026.",
-      "licence": null,
-      "name": "KSRTC public booking site timetables (www.ksrtc.in), built into GTFS by reclaim.city (ksrtc_ka_bus)",
-      "url": "https://www.ksrtc.in/"
-    },
-    "src": "~/Desktop/projects/ksrtc_ka_bus/gtfs/ksrtc_ka_gtfs.zip",
-    "state": "Karnataka"
-  },
-  {
-    "fid": "jksrtc",
-    "path": "jammu-and-kashmir/jksrtc/bus",
-    "name": "JKRTC (Jammu & Kashmir Road Transport Corporation)",
-    "state": "Jammu and Kashmir",
-    "src": "~/Desktop/projects/ne_states_bus/gtfs/jksrtc/jksrtc_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "JKRTC division timetables (jksrtc.co.in, the Jammu and Kashmir division PDFs, Dec 2021), built into GTFS by reclaim.city (ne_states_bus)",
-      "url": "https://jksrtc.co.in/timetable.php",
-      "licence": null,
-      "detail": "Unofficial: JKRTC publishes no open GTFS. Its two scanned division timetables (timejammu.pdf, timekashmirr.pdf, dated December 2021) transcribed by hand: interstate services from General Bus Stand Jammu, the Jammu e-bus city schedules, Doda/Ramban/Kishtwar stations, the Jammu District Services Division, Tourist Services (TRC Srinagar), the Kashmir depots and the Srinagar city services. Only rows the PDFs mark operational; obvious AM/PM slips corrected (noted in ne_states_bus ops/jksrtc_timetable.txt). Places from OpenStreetMap (settlements, bus stations; Photon for a few), each section's places looked up inside its own area; 442 of 500 operating trips placed (17 small places could not be). Departure times are the PDFs' (and arrivals where given; timepoint=1); other times are OSRM driving time x 1.35 (timepoint=0). Daily calendar. Schedule only, no live positions. Read Nov 2026. Road lines: OSRM over OpenStreetMap; legs where OSRM had to move a stop over 800 m onto its network follow OSM's own ways instead (gaps under 1 km bridged)."
-    },
-    "note": "Unofficial: JKRTC's Dec 2021 timetables (times may have changed); stops are bus stands and town or locality points.",
-    "mapdir": "jkrtc"
-  },
-  {
-    "fid": "manipur-mst",
-    "path": "manipur/mst/bus",
-    "name": "Manipur State Transport (MST)",
-    "state": "Manipur",
-    "src": "~/Desktop/projects/ne_states_bus/gtfs/mst/mst_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "Manipur State Transport online timetable (manipurstatetransport.mn.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)",
-      "url": "https://manipurstatetransport.mn.gov.in/timetable.aspx",
-      "licence": null,
-      "detail": "Unofficial: MST publishes no open GTFS. Every service the public timetable page lists for the routes on its Routes page, both directions, with each service's stops and (approximate) times from its Show Route view; no login. Of the 10 listed routes only Imphal ISBT-Chandel and Imphal ISBT-Moirang have timetabled services. Stops from OpenStreetMap (3 small stops it lacks are left out), roads by OSRM. Stop times are the site's (timepoint=1). Daily calendar. Schedule only. Read Nov 2026."
-    },
-    "note": "Unofficial: the site's own (approximate) stop times.",
-    "mapdir": "manipur"
-  },
-  {
-    "fid": "mizoram-mst",
-    "path": "mizoram/mst/bus",
-    "name": "Mizoram State Transport (MST)",
-    "state": "Mizoram",
-    "src": "~/Desktop/projects/ne_states_bus/gtfs/mzst/mzst_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)",
-      "url": "https://transport.mizoram.gov.in/page/mst-bus-services",
-      "licence": null,
-      "detail": "Unofficial: MST publishes no GTFS or timetable list. Built from the Transport Department's own scans and photos, read by hand: the Aizawl (Transport Complex, Chaltlang) - Sairang railway station order dt. 12-11-2026 (departures by weekday, Rs 80), and for the outstation routes from Aizawl the daily detailment sheets on the 'MST Bus services' page (21 and 23 Nov 2026, and archived sheets of Sep 2024, Apr and May 2025) plus the office orders on its posts archive (Mimbung resumed Mondays out / Tuesdays back from 9-12-2024; Khuangthing Thursdays out / Fridays back from 12-12-2024, normal running again from 2026; Farkawn). Routes: Sairang, Lunglei (daily), N. Hlimen (Mon, Thu), Marpara, Farkawn, Mimbung (Mon), Khuangthing (Thu), all 06:00 from Aizawl. Only published runs are built, so Lunglei, Marpara, N. Hlimen and Farkawn have no return trip. Villages on the Mimbung and Khuangthing roads are the village councils the orders were copied to (Dilkawn and Hrianghmun not placed). First departures are the published times (timepoint=1); the rest are OSRM road time x 2 (hill roads). Places: OpenStreetMap and Photon. The sheets also name drivers and conductors: not copied. A dated history of routes, timings and fares (2017-2026) is in mizoram/mst/history.json (each entry links the Transport Department file it was read from). Read Nov 2026."
-    },
-    "note": "Unofficial: from the Transport Department orders and daily duty sheets; outstation routes one way where no return is published; weekday calendars.",
-    "mapdir": "mizoram"
-  },
-  {
-    "fid": "apsts",
-    "path": "arunachal-pradesh/apsts/bus",
-    "name": "APSTS (Arunachal Pradesh State Transport Services)",
-    "state": "Arunachal Pradesh",
-    "src": "~/Desktop/projects/ne_states_bus/gtfs/apsts/apsts_gtfs.zip",
-    "kind": "bus",
-    "source": {
-      "name": "APSTS online timetable (apsts.arunachal.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)",
-      "url": "https://apsts.arunachal.gov.in/timetable.aspx",
-      "licence": null,
-      "detail": "Unofficial: APSTS publishes no open GTFS. Every service the public timetable page lists between the ends of each route on its Routes page (both directions, 184 searches; no login), with each service's stops and approximate times from its Show Route view. APSTS gives one service number per weekday at the same time and class (644 numbers, 193 distinct departures) and no operating days, so each distinct departure is one daily trip. Places: district headquarters and termini anchored to their OpenStreetMap town points, other stops from OpenStreetMap (Photon for a few) and checked against the published times (a stop that would need over 70 km/h is re-placed or left out); about 100 small villages could not be placed and are left out of their trips. 178 of 193 departures built (a test service, a record with impossible times and those whose end could not be placed are dropped). Stop times are the site's (timepoint=1). Daily calendar. Schedule only: 'Track My Bus' needs a ticket PNR. Read Nov 2026. Road lines: OSRM over OpenStreetMap; where OSM's roads break (unmapped bridges, e.g. Daporijo-Taliha-Siyum) OSRM moves a stop onto the main network, so those legs follow OSM's own ways with gaps under 1 km bridged."
-    },
-    "note": "Unofficial: the site's approximate stop times; weekday-numbered services merged into daily trips; small villages missing.",
-    "mapdir": "apsts"
-  },
-  {
-    "fid": "rjrtc",
-    "path": "rajasthan/rsrtc/bus",
-    "name": "RSRTC (Rajasthan State Road Transport Corporation, intercity)",
-    "state": "Rajasthan",
-    "src": "~/Desktop/projects/rajasthan_bus/gtfs/rajasthan-rsrtc.zip",
-    "kind": "bus",
-    "source": {
-      "name": "RSRTC's Intalia VTS tracker (vts.intaliatech.com): its route catalogue and the schedule tuples its buses carry, built into GTFS by reclaim.city (rajasthan_bus)",
-      "url": "https://rsrtc.rajasthan.gov.in/",
-      "licence": null,
-      "detail": "Unofficial and partial: RSRTC publishes no open GTFS and no downloadable timetable. The route network (route names 'A TO B VIA C' and depots) is from RSRTC's Intalia VTS backend (vts.intaliatech.com); stop places are the route ends, joined by OSRM's road. Trips and times are observed, not published: every RSRTC bus on the live tracker carries its own scheduled run (service no., schedule no., trip no., scheduled start and end, source, destination, via), and the distinct scheduled trips seen across archived snapshots are emitted as GTFS trips (origin -> destination, scheduled start and end times; no published intermediate times). Only the trips observed so far are present, so the trip set is a small sample of the catalogued network. Daily calendar. Schedule only; live positions are login-gated. Read Nov 2026."
-    },
-    "note": "Unofficial and partial: the routes are RSRTC's whole intercity catalogue, but trips are only the scheduled runs observed on the live tracker so far (origin to destination, with start and end times).",
-    "mapdir": "rjrtc"
-  },
-  {
-    "fid": "upsrtc",
-    "path": "uttar-pradesh/upsrtc/bus",
-    "name": "UPSRTC (Uttar Pradesh State Road Transport Corporation, intercity)",
-    "state": "Uttar Pradesh",
-    "src": "~/Desktop/projects/up_bus/gtfs/uttar-pradesh-upsrtc.zip",
-    "kind": "bus",
-    "source": {
-      "name": "UPSRTC's Margdarshi tracking backend (margdarshi.upsrtcvlt.com): its line list and route timetables, built into GTFS by reclaim.city (up_bus)",
-      "url": "https://www.upsrtc.com/",
-      "licence": null,
-      "detail": "Unofficial: UPSRTC publishes no open GTFS. Lines, stop patterns and every scheduled trip with per-stop times come from the Margdarshi VLT backend (margdarshi.upsrtcvlt.com: getLineList, getRouteTimetable; no login, Referer + X-Requested-With only). One GTFS route per line's stop pattern; trips are the timetabled vehicle journeys with their published stop times. Stop places are Margdarshi's, with coordinates the running times make impossible dropped and re-placed from OpenStreetMap (up_bus/network.py). Daily calendar. Schedule only; live GPS is a separate feed. Read Nov 2026."
-    },
-    "note": "Unofficial: UPSRTC's own Margdarshi route timetables; daily calendar.",
-    "mapdir": "upsrtc"
-  },
-  {
-    "fid": "kerala-ksrtc",
-    "path": "kerala/ksrtc/bus",
-    "name": "Kerala KSRTC (intercity and mofussil)",
-    "state": "Kerala",
-    "src": "~/Desktop/projects/kerala_bus/gtfs/kerala-ksrtc.zip",
-    "kind": "bus",
-    "source": {
-      "name": "busz, the Kerala state journey planner (klotp2.busz.in OTP GTFS, kl.busz.in), KSRTC services only, built into GTFS by reclaim.city (kerala_bus)",
-      "url": "https://www.keralartc.com/",
-      "licence": null,
-      "detail": "Unofficial: Kerala KSRTC publishes no open GTFS of its own. Routes, stops, stop patterns and timetables are the KSRTC services in busz (the official Kerala journey planner): its OpenTripPlanner 2.11 GTFS GraphQL endpoint (klotp2.busz.in) gives every route, its ordered stops and its scheduled departures; the private operators busz also carries are excluded. One GTFS route per KSRTC service pattern; one trip per listed departure, stop times from the pattern's per-stop offsets. Road lines joined by OSRM. Daily calendar. Schedule only; KSRTC live positions are a separate feed. Read Nov 2026."
-    },
-    "note": "Unofficial: KSRTC services from the busz journey planner; private operators excluded; daily calendar.",
-    "mapdir": "kerala"
+ {
+  "fid": "chennai-suburban",
+  "path": "tamil-nadu/chennai/suburban-rail-mrts",
+  "name": "Chennai suburban rail and MRTS (Southern Railway)",
+  "state": "Tamil Nadu",
+  "src": "~/Desktop/projects/ChennaiGTFS/data/chennai-one-suburban-gtfs.zip",
+  "kind": "rail",
+  "source": {
+   "name": "reclaimchennai/ChennaiGTFS, Chennai One suburban feed (stations from CUMTA, Government Open Data Licence - India)",
+   "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds",
+   "licence": "ODbL"
   }
+ },
+ {
+  "fid": "chennai-metro",
+  "path": "tamil-nadu/chennai/metro-cmrl",
+  "name": "Chennai Metro (CMRL)",
+  "state": "Tamil Nadu",
+  "src": "~/Desktop/projects/ChennaiGTFS/data/chennai-one-cmrl-gtfs.zip",
+  "kind": "metro",
+  "source": {
+   "name": "reclaimchennai/ChennaiGTFS, Chennai One CMRL feed",
+   "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds",
+   "licence": "ODbL"
+  }
+ },
+ {
+  "fid": "kolkata-metro",
+  "path": "west-bengal/kolkata/metro",
+  "name": "Kolkata Metro",
+  "state": "West Bengal",
+  "src": "~/Desktop/projects/kolkata_bus/gtfs/metro",
+  "kind": "metro",
+  "note": "Unofficial: real first and last trains and headways; times at later stations estimated from distance."
+ },
+ {
+  "fid": "kolkata-suburban",
+  "path": "west-bengal/kolkata/suburban-rail",
+  "name": "Kolkata suburban rail (Eastern and South Eastern Railway)",
+  "state": "West Bengal",
+  "src": "~/Desktop/projects/kolkata_bus/gtfs/suburban",
+  "kind": "rail",
+  "note": "Unofficial: built from the national Indian Railways GTFS."
+ },
+ {
+  "fid": "kolkata-ferry",
+  "path": "west-bengal/kolkata/ferry",
+  "name": "Kolkata Hooghly ferries",
+  "state": "West Bengal",
+  "src": "~/Desktop/projects/kolkata_bus/gtfs/ferry",
+  "kind": "ferry",
+  "note": "Unofficial: mostly headway-based services (frequencies.txt)."
+ },
+ {
+  "fid": "delhi-metro",
+  "path": "delhi/metro-dmrc",
+  "name": "Delhi Metro (DMRC, incl. Airport Express and Rapid Metro Gurugram)",
+  "state": "Delhi",
+  "src": "~/Downloads/dmrc_static_gtfs_v1.zip",
+  "kind": "metro",
+  "source": {
+   "name": "DMRC static GTFS v1 (Open Transit Data Delhi)",
+   "url": "https://otd.delhi.gov.in/",
+   "licence": "OTD Delhi terms"
+  },
+  "note": "The official feed's calendar ended on 31 Dec 2025; republished as it is (the times are the current timetable pattern)."
+ },
+ {
+  "fid": "delhi-rrts",
+  "path": "delhi/rrts-namo-bharat",
+  "name": "Namo Bharat RRTS (NCRTC, Delhi-Meerut)",
+  "state": "Delhi",
+  "src": "~/Downloads/ncrtc_static_gtfs_v1.zip",
+  "kind": "rail",
+  "route_type": {
+   "*": "2"
+  },
+  "source": {
+   "name": "NCRTC static GTFS v1 (Open Transit Data Delhi)",
+   "url": "https://otd.delhi.gov.in/",
+   "licence": "OTD Delhi terms"
+  }
+ },
+ {
+  "fid": "indian-railways",
+  "path": "india/indian-railways",
+  "name": "Indian Railways (all-India trains, incl. EMU/MEMU)",
+  "state": "India",
+  "src": "~/Desktop/projects/indianrailways-gtfs/gtfs.zip",
+  "kind": "rail",
+  "source": {
+   "name": "Community GTFS of Indian Railways by P. Radha Krishna (github.com/Neo2308)",
+   "url": "https://github.com/Neo2308",
+   "licence": null
+  },
+  "note": "One trip per train number; covers long-distance and some EMU/MEMU, not the Mumbai or Chennai local timetables."
+ },
+ {
+  "fid": "mumbai-suburban",
+  "path": "maharashtra/mumbai/suburban-rail",
+  "name": "Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)",
+  "state": "Maharashtra",
+  "src": "{build}/suburban/mumbai",
+  "kind": "rail",
+  "source": {
+   "name": "Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py",
+   "url": "https://git.sr.ht/~sphericalkat/rush-hour",
+   "licence": "MIT"
+  }
+ },
+ {
+  "fid": "delhi-suburban",
+  "path": "delhi/suburban-rail",
+  "name": "Delhi NCR suburban rail (Northern Railway EMU/MEMU)",
+  "state": "Delhi",
+  "src": "{build}/suburban/delhi",
+  "kind": "rail",
+  "source": {
+   "name": "National Indian Railways GTFS (github.com/Neo2308), cut to the Delhi suburban lines by India Metro's suburban map; built by tools/suburban_gtfs.py",
+   "url": "https://github.com/Neo2308",
+   "licence": null
+  }
+ },
+ {
+  "fid": "jodhpur",
+  "path": "rajasthan/jodhpur/bus",
+  "name": "Jodhpur (JBSL city e-buses, PM e-Bus Sewa)",
+  "state": "Rajasthan",
+  "src": "~/Desktop/projects/katch_bus/gtfs/jodhpur",
+  "kind": "bus",
+  "mapdir": "rjrtc",
+  "source": {
+   "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
+   "url": "https://katchapp.in/bus_tracking",
+   "licence": null,
+   "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
+  },
+  "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
+ },
+ {
+  "fid": "kota",
+  "path": "rajasthan/kota/bus",
+  "name": "Kota (KBSL city e-buses, PM e-Bus Sewa)",
+  "state": "Rajasthan",
+  "src": "~/Desktop/projects/katch_bus/gtfs/kota",
+  "kind": "bus",
+  "mapdir": "rjrtc",
+  "source": {
+   "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
+   "url": "https://katchapp.in/bus_tracking",
+   "licence": null,
+   "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
+  },
+  "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
+ },
+ {
+  "fid": "bhilwara",
+  "path": "rajasthan/bhilwara/bus",
+  "name": "Bhilwara (city e-buses, PM e-Bus Sewa)",
+  "state": "Rajasthan",
+  "src": "~/Desktop/projects/katch_bus/gtfs/bhilwara",
+  "kind": "bus",
+  "mapdir": "rjrtc",
+  "source": {
+   "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
+   "url": "https://katchapp.in/bus_tracking",
+   "licence": null,
+   "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
+  },
+  "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
+ },
+ {
+  "fid": "bikaner",
+  "path": "rajasthan/bikaner/bus",
+  "name": "Bikaner (BCTSL city e-buses, PM e-Bus Sewa)",
+  "state": "Rajasthan",
+  "src": "~/Desktop/projects/katch_bus/gtfs/bikaner",
+  "kind": "bus",
+  "mapdir": "rjrtc",
+  "source": {
+   "name": "Katch city bus tracking (katchapp.in/bus_tracking): the cities' published route maps (KML) and live GPS, built into GTFS by reclaim.city",
+   "url": "https://katchapp.in/bus_tracking",
+   "licence": null,
+   "detail": "Unofficial: the PM e-Bus Sewa city operators publish no GTFS. Routes, stops in order and route lines from the route maps (KML) each city publishes on Katch's tracking pages (katch_bus/network_eb.py); departures from the buses seen starting each route on the live tracking, later stops timed from the median running times seen (timepoint=0); routes with no departure seen yet are listed without a timetable (katch_bus/gtfs_katch.py)."
+  },
+  "note": "Unofficial: built from the city's published route maps and live GPS; times after the first stop are estimates (timepoint=0)."
+ },
+ {
+  "fid": "gsrtc",
+  "path": "gujarat/gsrtc/bus",
+  "name": "GSRTC intercity (Gujarat State Road Transport Corporation)",
+  "state": "Gujarat",
+  "src": "~/Desktop/projects/gsrtc_bus/gtfs/gsrtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "GSRTC public booking timetables (gsrtc.in OPRS), built into GTFS by reclaim.city (gsrtc_bus)",
+   "url": "https://gsrtc.in/",
+   "licence": null,
+   "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road; departures and classes from the same search. Schedule only - no live positions (the live app is device-attestation gated). Stop times are OSRM driving time from the origin (timepoint=0). Read Nov 2026."
+  }
+ },
+ {
+  "fid": "bsrtc",
+  "path": "bihar/bsrtc/bus",
+  "name": "BSRTC (Bihar State Road Transport Corporation)",
+  "state": "Bihar",
+  "src": "~/Desktop/projects/bsrtc_bus/gtfs/bsrtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "BSRTC's e-ticketing site (bsrtc.bihar.gov.in, its open bus search and masters) and depot timetables (bsrtc.co.in/schedules, one PDF per depot), merged into GTFS by reclaim.city (bsrtc_bus)",
+   "url": "https://bsrtc.bihar.gov.in/",
+   "licence": null,
+   "detail": "Unofficial: BSRTC publishes no open GTFS. Two sources, every trip tagged with its own (service_id site / pdf, and a source column in trips.txt). (1) BSRTC's e-ticketing site bsrtc.bihar.gov.in: every bookable departure from its public bus search (read for 29 Nov to 5 Dec 2026), with BSRTC's own departure and arrival time at each town it sells tickets to (timepoint=1) and the seat fare from the first town (fare_attributes / fare_rules, zone = stop); stands placed by name near their depot and checked against their fares, BSRTC's own coordinates used where they agree (many are missing or wrong); 23 trips to seven village stands that could not be placed are left out. (2) The 12 depot timetable PDFs linked from bsrtc.co.in/schedules (read 20 Nov 2026): origin, destination, departure, and where given BSRTC's service id and bus type; kept where the site has no trip from the same town within 30 minutes to the same destination (271 of 323), the arrival an estimate from the road (timepoint=0). Shapes are the road (OSRM, else Valhalla) between stands; a leg with no road (past the Nepal border, to Kathmandu) has no shape, never a straight line. Schedule only, no live positions."
+  },
+  "note": "Unofficial: the site's trips carry BSRTC's own times and fares; the PDF trips are origin and destination only, their arrival an estimate (timepoint=0).",
+  "sidecar": "~/Desktop/projects/bsrtc_bus/gtfs/routes_without_timetable.csv",
+  "mapdir": "bsrtc"
+ },
+ {
+  "fid": "astc",
+  "path": "assam/astc/bus",
+  "name": "ASTC (Assam State Transport Corporation)",
+  "state": "Assam",
+  "src": "~/Desktop/projects/astc_bus/gtfs/astc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "ASTC division timetables (astcbus.in/schedules, one PDF per division), built into GTFS by reclaim.city (astc_bus)",
+   "url": "https://astcbus.in/schedules",
+   "licence": null,
+   "detail": "Unofficial: ASTC publishes no open GTFS. Every service in the 9 division timetable PDFs linked from ASTC's Schedules page, each a list of stations with km, arrival and departure. Clock typos in the PDFs (AM/PM slips, a departure before its arrival) are repaired against the timetable km. Towns geocoded (built-in gazetteer for the trunk towns and Guwahati's terminals, else Nominatim checked against the timetable km; villages it does not know are placed on the road at their km) and joined by OSRM's road. Stop times are the PDFs' own (timepoint=1; halts listed without a time are interpolated, timepoint=0). Every service runs daily (the PDFs give no day pattern). Schedule only, no live positions. Read Nov 2026."
+  },
+  "note": "Unofficial: the PDFs' own times; stop positions are town or stand level (some villages approximate, on the road at their timetable km).",
+  "mapdir": "astc"
+ },
+ {
+  "fid": "snt",
+  "path": "sikkim/snt/bus",
+  "name": "SNT (Sikkim Nationalised Transport)",
+  "state": "Sikkim",
+  "src": "~/Desktop/projects/sikkim_bus/gtfs/sikkim_snt_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "Sikkim Transport Department's published bus schedule and SNT's fare notification (Sikkim Government Gazette No. 325, 24 Jun 2024), built into GTFS by reclaim.city (sikkim_bus)",
+   "url": "https://transportdepartment.sikkim.gov.in/visitors/busschedules",
+   "licence": null,
+   "detail": "Unofficial: SNT publishes no GTFS. Departures (time, bus type) from the Transport Department's Bus Schedule page: SNT's services between Siliguri and Gangtok (Ordinary and A/C), Namchi, Jorethang and Pelling. Halts and fares from SNT's fare notification (Gazette No. 325, Annexure-A): the Gangtok buses stop at its fare stages Ranipool, Singtam, Rangpo and Melli (timed in proportion to its km), and fares are its stage fares by zone (fare_rules by route, origin and destination); the page's fares all equal the gazette's. Arrivals use SNT's own published journey times (timepoint=0). Stands from OpenStreetMap, joined by OSRM's road. Schedule only, no live positions. Read Nov 2026."
+  },
+  "note": "Unofficial: inter-state services to and from Siliguri only; Namchi, Jorethang and Pelling services are ends only, as published; times past the first stop are estimates (timepoint=0).",
+  "mapdir": "sikkim"
+ },
+ {
+  "fid": "tnstc",
+  "path": "tamil-nadu/tnstc/bus",
+  "name": "TNSTC + SETC intercity (Tamil Nadu state transport)",
+  "state": "Tamil Nadu",
+  "src": "~/Desktop/projects/tnstc_bus/gtfs/tnstc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "TNSTC / SETC public booking timetables (tnstc.in OTRSOnline), built into GTFS by reclaim.city (tnstc_bus)",
+   "url": "https://www.tnstc.in/",
+   "licence": null,
+   "detail": "Unofficial: TNSTC and SETC publish no open GTFS. Trips are the reserved services the public booking site's from/to search returns between 53 hub towns for one weekday (place catalog LoadFromPlaceList, availability SearchService; no auth), one agency per corporation (SETC and the six TNSTC regional corporations). Each trip's towns are its origin (trip code), the hub towns it was searched at (with their times), its via towns and its terminus (start plus journey hours); towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road. Observed times are timepoints; towns between them are interpolated by driving time (timepoint=0). Daily calendar. Schedule only: there is no public live tracking. Only reserved services are on the booking site, not short unreserved town services. Read Nov 2026."
+  },
+  "note": "Unofficial: built from the TNSTC/SETC public booking timetables; stops are towns and bus stands, times between the searched hub towns are estimates (timepoint=0).",
+  "mapdir": "tnstc"
+ },
+ {
+  "fid": "msrtc",
+  "path": "maharashtra/msrtc/bus",
+  "name": "MSRTC (Maharashtra State Road Transport Corporation)",
+  "state": "Maharashtra",
+  "src": "~/Desktop/projects/msrtc_bus/gtfs/msrtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)",
+   "url": "https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx",
+   "licence": null,
+   "detail": "Unofficial: MSRTC publishes no open GTFS. Its Timetable page links one PDF per division (31 divisions, 614 pages); every page is an image of a bus stand's departure board in Marathi (outgoing times, destination, incoming times). Read by OCR (OpenCV table cells, Tesseract Marathi): 319 pages were legible (the rest are photographs of painted boards too small to read), giving 20,624 departures; destination and stand names matched to OpenStreetMap places (name:mr, else transliteration weighted by distance from the stand), 13,906 placed. One trip per departure on each stand -> destination corridor, both ends a town or its OSM bus station, joined by OSRM's road; times after the first stop are OSRM driving time x 1.3 (timepoint=0). Daily calendar. OCR can misread an odd time or town. Schedule only: MSRTC's vehicle tracking is not open. Read Nov 2026."
+  },
+  "note": "Unofficial: read by OCR from MSRTC's published bus-stand timetable boards; stops are towns and bus stands, times after the first are estimates (timepoint=0), and an odd time or town may be misread.",
+  "mapdir": "msrtc"
+ },
+ {
+  "fid": "pepsu",
+  "path": "punjab/pepsu/bus",
+  "name": "PRTC (PEPSU Road Transport Corporation)",
+  "state": "Punjab",
+  "src": "~/Desktop/projects/pepsu_bus/gtfs/prtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "PRTC online booking timetable (pepsuonline.com), built into GTFS by reclaim.city (pepsu_bus)",
+   "url": "https://www.pepsuonline.com/",
+   "licence": null,
+   "detail": "Unofficial: PRTC publishes no open GTFS. Every trip sold online on pepsuonline.com for one weekday (Tue 24 Nov 2026), from the site's public town catalog and from/to search (no auth): every bookable pair in the site's catalog (173). A trip searched between several pairs of its towns gives the operator's time at each, so trips are ordered runs of towns with published times (timepoint=1). Towns are bus stands / town centres (OSM gazetteer + overrides), joined by OSRM's road. Only online-sold trips (almost all AC / Volvo): ordinary buses are not sold online and are absent. Schedule only, no live positions. Read Nov 2026."
+  },
+  "note": "Unofficial: online-sold trips only (mostly AC / Volvo), times as published at each town; ordinary buses absent.",
+  "mapdir": "pepsu"
+ },
+ {
+  "fid": "punbus",
+  "path": "punjab/punbus/bus",
+  "name": "PUNBUS / Punjab Roadways",
+  "state": "Punjab",
+  "src": "~/Desktop/projects/pepsu_bus/gtfs/punbus_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "PUNBUS online booking timetable (punbusonline.com), built into GTFS by reclaim.city (pepsu_bus)",
+   "url": "https://www.punbusonline.com/",
+   "licence": null,
+   "detail": "Unofficial: PUNBUS publishes no open GTFS. Every trip sold online on punbusonline.com for one weekday (Tue 24 Nov 2026), from the site's public town catalog and from/to search (no auth): every ordered pair of its 56 towns (3080). A trip searched between several pairs of its towns gives the operator's time at each, so trips are ordered runs of towns with published times (timepoint=1). Towns are bus stands / town centres (OSM gazetteer + overrides), joined by OSRM's road. Only online-sold trips (almost all AC / Volvo): ordinary buses are not sold online and are absent. Schedule only, no live positions. Read Nov 2026."
+  },
+  "note": "Unofficial: online-sold trips only (mostly AC / Volvo), times as published at each town; ordinary buses absent.",
+  "mapdir": "pepsu"
+ },
+ {
+  "fid": "utc",
+  "path": "uttarakhand/utc/bus",
+  "name": "UTC (Uttarakhand Transport Corporation)",
+  "state": "Uttarakhand",
+  "src": "~/Desktop/projects/utc_bus/gtfs/utc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "UTC's public online timetable (utconline.uk.gov.in/timetable.aspx), built into GTFS by reclaim.city (utc_bus)",
+   "url": "https://utconline.uk.gov.in/timetable.aspx",
+   "licence": null,
+   "detail": "Unofficial: UTC publishes no open GTFS. Every origin x destination pair of the timetable's 64 origins and 83 destinations was searched (station page method searchStations, service search by ASP.NET postback; no auth): each service's code and class, departure at the origin, arrival at the destination, and its Show Route stop list. Termini are hand-placed bus stands; other stops are matched to OpenStreetMap places and GeoNames (else Nominatim) along OSRM's road between the termini, ordered and snapped on that road, and joined by OSRM. Stops that could not be placed are left out (about 62% of listed stop calls are kept). Departure and arrival are UTC's (timepoint=1); times between are interpolated by road distance (timepoint=0). Daily calendar. Schedule only: UTC's Track My Bus needs a ticket PNR and a captcha, so there is no open live feed. Read Nov 2026."
+  },
+  "note": "Unofficial: services between the timetable's 83 stations only; stops between the ends are placed by name and timed by distance (timepoint=0).",
+  "mapdir": "utc"
+ },
+ {
+  "fid": "wbtc",
+  "path": "west-bengal/wbtc/bus",
+  "name": "WBTC (West Bengal Transport Corporation)",
+  "state": "West Bengal",
+  "src": "~/Desktop/projects/wbtc_bus/gtfs/wbtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "WBTC online booking site (wbtconline.in: route list and the departures sold from each boarding point), built into GTFS by reclaim.city (wbtc_bus)",
+   "url": "https://wbtconline.in/",
+   "licence": null,
+   "detail": "Unofficial: WBTC publishes no open GTFS. Every long-distance route on the booking site's route list (58 routes, 50 sold route codes) with its booking points in order; every ordered pair of booking points searched for one travel date, giving each bus's departure from each point it is sold from. Those times are published (timepoint=1); times at other points and the terminus arrival are estimates from OSRM driving time (timepoint=0). Booking points geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road. WBTC's Kolkata city routes are in the Kolkata feed. Schedule only: no open live positions (WB's bus tracking is inside the login-gated Yatri Sathi app). Read Nov 2026."
+  },
+  "note": "Unofficial: departures by boarding point as sold on wbtconline.in; arrivals and unsold points are estimates (timepoint=0). Long-distance only; city routes are in west-bengal/kolkata.",
+  "mapdir": "wbtc"
+ },
+ {
+  "fid": "hrtc",
+  "path": "himachal-pradesh/hrtc/bus",
+  "name": "HRTC (Himachal Road Transport Corporation)",
+  "state": "Himachal Pradesh",
+  "src": "~/Desktop/projects/hrtc_bus/gtfs/hrtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "HRTC's public booking site (online.hrtchp.com, OPRS guest search and Service Route Details), built into GTFS by reclaim.city (hrtc_bus)",
+   "url": "https://online.hrtchp.com/oprs-web/guest/home.do",
+   "licence": null,
+   "detail": "Unofficial: HRTC publishes no open GTFS. Every service bookable online for one weekday (25 Nov 2026), found by searching between HRTC's booking stations, each with its Service Route Details: every stop in order with HRTC's scheduled time (timepoint=1). The booking site carries the reserved long-distance and inter-state services (Shimla, Delhi, Chandigarh, Haridwar, Jammu, Manali...), not the many local and village services sold only on the bus. Stops have no coordinates at source: each is matched to an OpenStreetMap place, bus stop or bus station, choosing among same-name places by consistency with the trip's times, snapped to the road; stops with no match are put on the road between placed neighbours at the timetable's fraction. Joined by OSRM's road. One all-week calendar (one weekday read). Schedule only, no live positions. Read Nov 2026."
+  },
+  "note": "Unofficial: HRTC's own stop times for the services sold online; local village services are not on the booking site. Some stop positions are approximate (on the road between neighbours).",
+  "mapdir": "hrtc"
+ },
+ {
+  "fid": "ksrtc",
+  "kind": "bus",
+  "mapdir": "ksrtc",
+  "name": "KSRTC + NWKRTC + KKRTC intercity (Karnataka state transport)",
+  "note": "Unofficial: built from the reserved services on the KSRTC public booking site (ksrtc.in) for one weekday; stops are towns, times as published by the site.",
+  "path": "karnataka/ksrtc/bus",
+  "source": {
+   "detail": "Unofficial: KSRTC, NWKRTC and KKRTC publish no open GTFS. Trips are the reserved services the public booking site (www.ksrtc.in, an open JSON API at ksrtcapi.iamgds.com; no auth) lists for Wed 25 Nov 2026: every ordered pair of the 60 busiest places in its city graph, then a cover pass over pairs no trip served yet (searchRoutesV4), and for each trip its summary of every boarding and alighting point with its time (APIMSTripsSummaryPkpDrp), which is the trip's run of towns and its timetable. One agency per corporation, from the trip's depot (NWKRTC: Dharwad, Belagavi, Uttara Kannada, Gadag, Haveri, Bagalkot; KKRTC: Kalaburagi, Bidar, Raichur, Koppal, Ballari, Vijayanagara, Yadgir, Vijayapura; KSRTC: the rest). Towns placed by a gazetteer, Nominatim and OpenStreetMap place names, chosen by their trip neighbours; joined by OSRM's road. Daily calendar. Schedule only: there is no open live tracking. Only reserved services are on the booking site, not unreserved ordinary services. Read Nov 2026.",
+   "licence": null,
+   "name": "KSRTC public booking site timetables (www.ksrtc.in), built into GTFS by reclaim.city (ksrtc_ka_bus)",
+   "url": "https://www.ksrtc.in/"
+  },
+  "src": "~/Desktop/projects/ksrtc_ka_bus/gtfs/ksrtc_ka_gtfs.zip",
+  "state": "Karnataka"
+ },
+ {
+  "fid": "jksrtc",
+  "path": "jammu-and-kashmir/jksrtc/bus",
+  "name": "JKRTC (Jammu & Kashmir Road Transport Corporation)",
+  "state": "Jammu and Kashmir",
+  "src": "~/Desktop/projects/ne_states_bus/gtfs/jksrtc/jksrtc_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "JKRTC division timetables (jksrtc.co.in, the Jammu and Kashmir division PDFs, Dec 2021), built into GTFS by reclaim.city (ne_states_bus)",
+   "url": "https://jksrtc.co.in/timetable.php",
+   "licence": null,
+   "detail": "Unofficial: JKRTC publishes no open GTFS. Its two scanned division timetables (timejammu.pdf, timekashmirr.pdf, dated December 2021) transcribed by hand: interstate services from General Bus Stand Jammu, the Jammu e-bus city schedules, Doda/Ramban/Kishtwar stations, the Jammu District Services Division, Tourist Services (TRC Srinagar), the Kashmir depots and the Srinagar city services. Only rows the PDFs mark operational; obvious AM/PM slips corrected (noted in ne_states_bus ops/jksrtc_timetable.txt). Places from OpenStreetMap (settlements, bus stations; Photon for a few), each section's places looked up inside its own area; 442 of 500 operating trips placed (17 small places could not be). Departure times are the PDFs' (and arrivals where given; timepoint=1); other times are OSRM driving time x 1.35 (timepoint=0). Daily calendar. Schedule only, no live positions. Read Nov 2026. Road lines: OSRM over OpenStreetMap; legs where OSRM had to move a stop over 800 m onto its network follow OSM's own ways instead (gaps under 1 km bridged)."
+  },
+  "note": "Unofficial: JKRTC's Dec 2021 timetables (times may have changed); stops are bus stands and town or locality points.",
+  "mapdir": "jkrtc"
+ },
+ {
+  "fid": "manipur-mst",
+  "path": "manipur/mst/bus",
+  "name": "Manipur State Transport (MST)",
+  "state": "Manipur",
+  "src": "~/Desktop/projects/ne_states_bus/gtfs/mst/mst_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "Manipur State Transport online timetable (manipurstatetransport.mn.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)",
+   "url": "https://manipurstatetransport.mn.gov.in/timetable.aspx",
+   "licence": null,
+   "detail": "Unofficial: MST publishes no open GTFS. Every service the public timetable page lists for the routes on its Routes page, both directions, with each service's stops and (approximate) times from its Show Route view; no login. Of the 10 listed routes only Imphal ISBT-Chandel and Imphal ISBT-Moirang have timetabled services. Stops from OpenStreetMap (3 small stops it lacks are left out), roads by OSRM. Stop times are the site's (timepoint=1). Daily calendar. Schedule only. Read Nov 2026."
+  },
+  "note": "Unofficial: the site's own (approximate) stop times.",
+  "mapdir": "manipur"
+ },
+ {
+  "fid": "mizoram-mst",
+  "path": "mizoram/mst/bus",
+  "name": "Mizoram State Transport (MST)",
+  "state": "Mizoram",
+  "src": "~/Desktop/projects/ne_states_bus/gtfs/mzst/mzst_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)",
+   "url": "https://transport.mizoram.gov.in/page/mst-bus-services",
+   "licence": null,
+   "detail": "Unofficial: MST publishes no GTFS or timetable list. Built from the Transport Department's own scans and photos, read by hand: the Aizawl (Transport Complex, Chaltlang) - Sairang railway station order dt. 12-11-2026 (departures by weekday, Rs 80), and for the outstation routes from Aizawl the daily detailment sheets on the 'MST Bus services' page (21 and 23 Nov 2026, and archived sheets of Sep 2024, Apr and May 2025) plus the office orders on its posts archive (Mimbung resumed Mondays out / Tuesdays back from 9-12-2024; Khuangthing Thursdays out / Fridays back from 12-12-2024, normal running again from 2026; Farkawn). Routes: Sairang, Lunglei (daily), N. Hlimen (Mon, Thu), Marpara, Farkawn, Mimbung (Mon), Khuangthing (Thu), all 06:00 from Aizawl. Only published runs are built, so Lunglei, Marpara, N. Hlimen and Farkawn have no return trip. Villages on the Mimbung and Khuangthing roads are the village councils the orders were copied to (Dilkawn and Hrianghmun not placed). First departures are the published times (timepoint=1); the rest are OSRM road time x 2 (hill roads). Places: OpenStreetMap and Photon. The sheets also name drivers and conductors: not copied. A dated history of routes, timings and fares (2017-2026) is in mizoram/mst/history.json (each entry links the Transport Department file it was read from). Read Nov 2026."
+  },
+  "note": "Unofficial: from the Transport Department orders and daily duty sheets; outstation routes one way where no return is published; weekday calendars.",
+  "mapdir": "mizoram"
+ },
+ {
+  "fid": "apsts",
+  "path": "arunachal-pradesh/apsts/bus",
+  "name": "APSTS (Arunachal Pradesh State Transport Services)",
+  "state": "Arunachal Pradesh",
+  "src": "~/Desktop/projects/ne_states_bus/gtfs/apsts/apsts_gtfs.zip",
+  "kind": "bus",
+  "source": {
+   "name": "APSTS online timetable (apsts.arunachal.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)",
+   "url": "https://apsts.arunachal.gov.in/timetable.aspx",
+   "licence": null,
+   "detail": "Unofficial: APSTS publishes no open GTFS. Every service the public timetable page lists between the ends of each route on its Routes page (both directions, 184 searches; no login), with each service's stops and approximate times from its Show Route view. APSTS gives one service number per weekday at the same time and class (644 numbers, 193 distinct departures) and no operating days, so each distinct departure is one daily trip. Places: district headquarters and termini anchored to their OpenStreetMap town points, other stops from OpenStreetMap (Photon for a few) and checked against the published times (a stop that would need over 70 km/h is re-placed or left out); about 100 small villages could not be placed and are left out of their trips. 178 of 193 departures built (a test service, a record with impossible times and those whose end could not be placed are dropped). Stop times are the site's (timepoint=1). Daily calendar. Schedule only: 'Track My Bus' needs a ticket PNR. Read Nov 2026. Road lines: OSRM over OpenStreetMap; where OSM's roads break (unmapped bridges, e.g. Daporijo-Taliha-Siyum) OSRM moves a stop onto the main network, so those legs follow OSM's own ways with gaps under 1 km bridged."
+  },
+  "note": "Unofficial: the site's approximate stop times; weekday-numbered services merged into daily trips; small villages missing.",
+  "mapdir": "apsts"
+ },
+ {
+  "fid": "rjrtc",
+  "path": "rajasthan/rsrtc/bus",
+  "name": "RSRTC (Rajasthan State Road Transport Corporation, intercity)",
+  "state": "Rajasthan",
+  "src": "~/Desktop/projects/rajasthan_bus/gtfs/rajasthan-rsrtc.zip",
+  "kind": "bus",
+  "source": {
+   "name": "RSRTC's Intalia VTS tracker (vts.intaliatech.com): its route catalogue and the schedule tuples its buses carry, built into GTFS by reclaim.city (rajasthan_bus)",
+   "url": "https://rsrtc.rajasthan.gov.in/",
+   "licence": null,
+   "detail": "Unofficial and partial: RSRTC publishes no open GTFS and no downloadable timetable. The route network (route names 'A TO B VIA C' and depots) is from RSRTC's Intalia VTS backend (vts.intaliatech.com); stop places are the route ends, joined by OSRM's road. Trips and times are observed, not published: every RSRTC bus on the live tracker carries its own scheduled run (service no., schedule no., trip no., scheduled start and end, source, destination, via), and the distinct scheduled trips seen across archived snapshots are emitted as GTFS trips (origin -> destination, scheduled start and end times; no published intermediate times). Only the trips observed so far are present, so the trip set is a small sample of the catalogued network. Daily calendar. Schedule only; live positions are login-gated. Read Nov 2026."
+  },
+  "note": "Unofficial and partial: the routes are RSRTC's whole intercity catalogue, but trips are only the scheduled runs observed on the live tracker so far (origin to destination, with start and end times).",
+  "mapdir": "rjrtc"
+ },
+ {
+  "fid": "upsrtc",
+  "path": "uttar-pradesh/upsrtc/bus",
+  "name": "UPSRTC (Uttar Pradesh State Road Transport Corporation, intercity)",
+  "state": "Uttar Pradesh",
+  "src": "~/Desktop/projects/up_bus/gtfs/uttar-pradesh-upsrtc.zip",
+  "kind": "bus",
+  "source": {
+   "name": "UPSRTC's Margdarshi tracking backend (margdarshi.upsrtcvlt.com): its line list and route timetables, built into GTFS by reclaim.city (up_bus)",
+   "url": "https://www.upsrtc.com/",
+   "licence": null,
+   "detail": "Unofficial: UPSRTC publishes no open GTFS. Lines, stop patterns and every scheduled trip with per-stop times come from the Margdarshi VLT backend (margdarshi.upsrtcvlt.com: getLineList, getRouteTimetable; no login, Referer + X-Requested-With only). One GTFS route per line's stop pattern; trips are the timetabled vehicle journeys with their published stop times. Stop places are Margdarshi's, with coordinates the running times make impossible dropped and re-placed from OpenStreetMap (up_bus/network.py). Daily calendar. Schedule only; live GPS is a separate feed. Read Nov 2026."
+  },
+  "note": "Unofficial: UPSRTC's own Margdarshi route timetables; daily calendar.",
+  "mapdir": "upsrtc"
+ },
+ {
+  "fid": "kerala-ksrtc",
+  "path": "kerala/ksrtc/bus",
+  "name": "Kerala KSRTC (intercity and mofussil)",
+  "state": "Kerala",
+  "src": "~/Desktop/projects/kerala_bus/gtfs/kerala-ksrtc.zip",
+  "kind": "bus",
+  "source": {
+   "name": "busz, the Kerala state journey planner (klotp2.busz.in OTP GTFS, kl.busz.in), KSRTC services only, built into GTFS by reclaim.city (kerala_bus)",
+   "url": "https://www.keralartc.com/",
+   "licence": null,
+   "detail": "Unofficial: Kerala KSRTC publishes no open GTFS of its own. Routes, stops, stop patterns and timetables are the KSRTC services in busz (the official Kerala journey planner): its OpenTripPlanner 2.11 GTFS GraphQL endpoint (klotp2.busz.in) gives every route, its ordered stops and its scheduled departures; the private operators busz also carries are excluded. One GTFS route per KSRTC service pattern; one trip per listed departure, stop times from the pattern's per-stop offsets. Road lines joined by OSRM. Daily calendar. Schedule only; KSRTC live positions are a separate feed. Read Nov 2026."
+  },
+  "note": "Unofficial: KSRTC services from the busz journey planner; private operators excluded; daily calendar.",
+  "mapdir": "kerala"
+ },
+ {
+  "fid": "chennai-india-metro",
+  "path": "tamil-nadu/chennai/metro-india-metro",
+  "name": "Chennai Metro (CMRL), with the MRTS",
+  "state": "Tamil Nadu",
+  "src": "{build}/metro/chennai",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
+  "alerts": "chennai"
+ },
+ {
+  "fid": "delhi-india-metro",
+  "path": "delhi/metro-india-metro",
+  "name": "Delhi NCR metro (DMRC, Noida Metro, Rapid Metro Gurugram, Namo Bharat)",
+  "state": "Delhi",
+  "src": "{build}/metro/delhi",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
+  "alerts": "delhi"
+ },
+ {
+  "fid": "bengaluru-india-metro",
+  "path": "karnataka/bengaluru/metro",
+  "name": "Bengaluru Namma Metro (BMRCL)",
+  "state": "Karnataka",
+  "src": "{build}/metro/bengaluru",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
+  "alerts": "bengaluru"
+ },
+ {
+  "fid": "mumbai-india-metro",
+  "path": "maharashtra/mumbai/metro",
+  "name": "Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro",
+  "state": "Maharashtra",
+  "src": "{build}/metro/mumbai",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
+  "alerts": "mumbai"
+ },
+ {
+  "fid": "pune-india-metro",
+  "path": "maharashtra/pune/metro",
+  "name": "Pune Metro (Maha Metro, PMRDA Line 3)",
+  "state": "Maharashtra",
+  "src": "{build}/metro/pune",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "nagpur-india-metro",
+  "path": "maharashtra/nagpur/metro",
+  "name": "Nagpur Metro (Maha Metro)",
+  "state": "Maharashtra",
+  "src": "{build}/metro/nagpur",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "kolkata-india-metro",
+  "path": "west-bengal/kolkata/metro-india-metro",
+  "name": "Kolkata Metro (Metro Railway, KMRCL)",
+  "state": "West Bengal",
+  "src": "{build}/metro/kolkata",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "hyderabad-india-metro",
+  "path": "telangana/hyderabad/metro",
+  "name": "Hyderabad Metro (L&T Metro Rail)",
+  "state": "Telangana",
+  "src": "{build}/metro/hyderabad",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
+  "alerts": "hyderabad"
+ },
+ {
+  "fid": "ahmedabad-india-metro",
+  "path": "gujarat/ahmedabad/metro",
+  "name": "Ahmedabad and Gandhinagar Metro (GMRC)",
+  "state": "Gujarat",
+  "src": "{build}/metro/ahmedabad",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "surat-india-metro",
+  "path": "gujarat/surat/metro",
+  "name": "Surat Metro (GMRC)",
+  "state": "Gujarat",
+  "src": "{build}/metro/surat",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "lucknow-india-metro",
+  "path": "uttar-pradesh/lucknow/metro",
+  "name": "Lucknow Metro (UPMRC)",
+  "state": "Uttar Pradesh",
+  "src": "{build}/metro/lucknow",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "kanpur-india-metro",
+  "path": "uttar-pradesh/kanpur/metro",
+  "name": "Kanpur Metro (UPMRC)",
+  "state": "Uttar Pradesh",
+  "src": "{build}/metro/kanpur",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "agra-india-metro",
+  "path": "uttar-pradesh/agra/metro",
+  "name": "Agra Metro (UPMRC)",
+  "state": "Uttar Pradesh",
+  "src": "{build}/metro/agra",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "meerut-india-metro",
+  "path": "uttar-pradesh/meerut/metro",
+  "name": "Meerut Metro (NCRTC)",
+  "state": "Uttar Pradesh",
+  "src": "{build}/metro/meerut",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "kochi-india-metro",
+  "path": "kerala/kochi/metro",
+  "name": "Kochi Metro (KMRL)",
+  "state": "Kerala",
+  "src": "{build}/metro/kochi",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "jaipur-india-metro",
+  "path": "rajasthan/jaipur/metro",
+  "name": "Jaipur Metro (JMRC)",
+  "state": "Rajasthan",
+  "src": "{build}/metro/jaipur",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "patna-india-metro",
+  "path": "bihar/patna/metro",
+  "name": "Patna Metro (PMRCL)",
+  "state": "Bihar",
+  "src": "{build}/metro/patna",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "bhopal-india-metro",
+  "path": "madhya-pradesh/bhopal/metro",
+  "name": "Bhopal Metro (MPMRCL)",
+  "state": "Madhya Pradesh",
+  "src": "{build}/metro/bhopal",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "indore-india-metro",
+  "path": "madhya-pradesh/indore/metro",
+  "name": "Indore Metro (MPMRCL)",
+  "state": "Madhya Pradesh",
+  "src": "{build}/metro/indore",
+  "kind": "metro",
+  "source": {
+   "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
+   "url": "https://metro.reclaim.city/",
+   "licence": "ODbL (stations and track from OpenStreetMap)"
+  },
+  "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ }
 ]

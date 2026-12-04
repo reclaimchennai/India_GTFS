@@ -1,6 +1,6 @@
 # Delhi
 
-Feeds in this folder: 4. Back to the [repository README](../README.md).
+Feeds in this folder: 5. Back to the [repository README](../README.md).
 
 ## Delhi (DTC and cluster buses)
 
@@ -49,6 +49,30 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 6,643 -> 3,493 shape points
 - feed_info.txt added (none in the source)
 
+## Delhi NCR metro (DMRC, Noida Metro, Rapid Metro Gurugram, Namo Bharat)
+
+| | |
+|---|---|
+| Feed id | `delhi-india-metro` |
+| Download | [metro-india-metro.zip](metro-india-metro.zip) (0.6 MB), mirror <https://maps.reclaim.city/gtfs/delhi-india-metro.zip> |
+| Modes | metro, rail |
+| Agencies | Delhi Metro Rail Corporation, DMRC Airport Express, Noida Metro Rail Corporation, Rapid Metro Gurugram, National Capital Region Transport Corporation |
+| Routes / stops / trips | 17 / 282 / 2,772 |
+| Trips with a shape | 2,772 (34 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `93e78afb47e645a670336fb91a946cd0a1e890185d014903cbc904acd2531482` |
+| GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/delhi/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/delhi/status.json) |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 969 -> 947 shape points
+
 ## Namo Bharat RRTS (NCRTC, Delhi-Meerut)
 
 | | |
@@ -82,11 +106,11 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Agencies | Northern Railway (Delhi suburban EMU/MEMU) |
 | Routes / stops / trips | 14 / 140 / 400 |
 | Trips with a shape | 400 (67 shapes) |
-| Service | 2026-11-16 to 2027-11-16 |
+| Service | 2026-12-04 to 2027-12-04 |
 | Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [National Indian Railways GTFS (github.com/Neo2308), cut to the Delhi suburban lines by India Metro's suburban map; built by tools/suburban_gtfs.py](https://github.com/Neo2308) |
 | Licence | none stated by the source |
-| sha256 | `151a306a977a1e671b56e34636f3e8ea280a4b6f374e4241d93ed8819f4a1c9a` |
+| sha256 | `481e16f714e20ff0540d7b31b9bbdf65cd2396a1c22870b138a6336ed1f31731` |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 

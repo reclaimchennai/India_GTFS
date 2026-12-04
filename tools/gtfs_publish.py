@@ -24,6 +24,7 @@ BUILD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'build') 
 REPO_URL = 'https://github.com/reclaimchennai/India_GTFS'
 RAW = 'https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/'
 RT = 'https://maps.reclaim.city/{}/rt/'
+ALERTS = 'https://metro.reclaim.city/rt/{}/'                                          # metro service alerts (metro2.0 scripts/gtfs_rt.py)
 SPEC = {'agency.txt', 'stops.txt', 'routes.txt', 'trips.txt', 'stop_times.txt', 'calendar.txt', 'calendar_dates.txt',
         'fare_attributes.txt', 'fare_rules.txt', 'timeframes.txt', 'rider_categories.txt', 'fare_media.txt', 'fare_products.txt',
         'fare_leg_rules.txt', 'fare_leg_join_rules.txt', 'fare_transfer_rules.txt', 'areas.txt', 'stop_areas.txt', 'networks.txt',
@@ -40,12 +41,12 @@ CHALO_RD_SRC = {'name': "Chalo's public scheduler (production.zophop.com, the ba
 
 # ── the catalog: id, folder in the repo, display name, state, source, map folder, realtime, extra ──
 def F(fid, path, name, state, src, mapdir=None, rt=None, source=None, modes=None, note=None, kind='bus', route_type=None, drop_types=None,
-      sidecar=None):
+      sidecar=None, alerts=None):
     """route_type: {route_id or '*': correct GTFS route_type}; drop_types: route_types whose trips are placeholders (moved out);
     sidecar: a CSV the source pipeline writes of routes it lists with no timetable at all (the routes_without_timetable.csv
-    columns), published beside the feed"""
+    columns), published beside the feed; alerts: the city whose GTFS-Realtime service alerts use this feed's ids"""
     return {'id': fid, 'path': path, 'name': name, 'state': state, 'src': src, 'map': mapdir, 'rt': rt, 'source': source,
-            'note': note, 'kind': kind, 'route_type': route_type, 'drop_types': drop_types, 'sidecar': sidecar}
+            'note': note, 'kind': kind, 'route_type': route_type, 'drop_types': drop_types, 'sidecar': sidecar, 'alerts': alerts}
 
 CHALO = {'agra': ('uttar-pradesh/agra', 'Agra', 'Uttar Pradesh'), 'amritsar': ('punjab/amritsar', 'Amritsar', 'Punjab'),
          'ayodhya': ('uttar-pradesh/ayodhya', 'Ayodhya', 'Uttar Pradesh'), 'bareilly': ('uttar-pradesh/bareilly', 'Bareilly', 'Uttar Pradesh'),
@@ -474,6 +475,9 @@ def build(f, repo):
     if f['rt']:
         r = RT.format(f['rt'])
         e['realtime'] = {'vehicle_positions': r + 'vehicle_positions.pb', 'trip_updates': r + 'trip_updates.pb', 'status': r + 'status.json'}
+    if f.get('alerts'):
+        r = ALERTS.format(f['alerts'])
+        e.setdefault('realtime', {}).update({'service_alerts': r + 'service_alerts.pb', 'service_alerts_status': r + 'status.json'})
     return e
 
 

@@ -1,6 +1,6 @@
 # Karnataka
 
-Feeds in this folder: 7. Back to the [repository README](../README.md).
+Feeds in this folder: 8. Back to the [repository README](../README.md).
 
 ## Belagavi
 
@@ -51,6 +51,29 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 4,270,317 -> 1,626,526 shape points
+
+## Bengaluru Namma Metro (BMRCL)
+
+| | |
+|---|---|
+| Feed id | `bengaluru-india-metro` |
+| Download | [bengaluru/metro.zip](bengaluru/metro.zip) (0.4 MB), mirror <https://maps.reclaim.city/gtfs/bengaluru-india-metro.zip> |
+| Modes | metro |
+| Agencies | Bangalore Metro Rail Corporation Limited |
+| Routes / stops / trips | 3 / 83 / 1,954 |
+| Trips with a shape | 1,954 (6 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `23d121e49b12220a7c8ed869d3beba9d89f9d21216f9208d086e003e2ef22175` |
+| GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/bengaluru/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/bengaluru/status.json) |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Davangere (KSRTC city)
 

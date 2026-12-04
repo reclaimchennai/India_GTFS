@@ -1,6 +1,6 @@
 # Maharashtra
 
-Feeds in this folder: 5. Back to the [repository README](../README.md).
+Feeds in this folder: 8. Back to the [repository README](../README.md).
 
 ## MSRTC (Maharashtra State Road Transport Corporation)
 
@@ -50,6 +50,29 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes for 98878 of 99080 trips that had none: the map's road-snapped line for the route (1115 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 488,755 -> 172,645 shape points
 
+## Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro
+
+| | |
+|---|---|
+| Feed id | `mumbai-india-metro` |
+| Download | [mumbai/metro.zip](mumbai/metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/mumbai-india-metro.zip> |
+| Modes | metro |
+| Agencies | Mumbai Metro One Private Limited, Maha Mumbai Metro Operation Corporation Limited, Mumbai Metro Rail Corporation Limited, CIDCO (Navi Mumbai Metro) |
+| Routes / stops / trips | 6 / 86 / 1,365 |
+| Trips with a shape | 1,365 (12 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `c8d3f9e0e502701b0580e48632bbfd061235be7ffd90c628403759249b44fa8b` |
+| GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/mumbai/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/mumbai/status.json) |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+
 ## Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)
 
 | | |
@@ -60,11 +83,11 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Agencies | Western Railway and Central Railway (Mumbai Suburban) |
 | Routes / stops / trips | 9 / 123 / 3,721 |
 | Trips with a shape | 3,721 (208 shapes) |
-| Service | 2026-11-16 to 2027-11-16 |
+| Service | 2026-12-04 to 2027-12-04 |
 | Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py](https://git.sr.ht/~sphericalkat/rush-hour) |
 | Licence | MIT |
-| sha256 | `e311e42deefefca0d45aff10a9b596576dfe5726af2b44561064b3687fceaac1` |
+| sha256 | `364c152ab8d329056bbbc7c582a5d96ba8e2705dd7396aecbd8b65362170f039` |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
@@ -99,6 +122,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes for 8618 of 8619 trips that had none: the map's road-snapped line for the route (899 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 107,909 -> 94,895 shape points
 
+## Nagpur Metro (Maha Metro)
+
+| | |
+|---|---|
+| Feed id | `nagpur-india-metro` |
+| Download | [nagpur/metro.zip](nagpur/metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/nagpur-india-metro.zip> |
+| Modes | metro |
+| Agencies | Maharashtra Metro Rail Corporation Limited |
+| Routes / stops / trips | 2 / 37 / 1,044 |
+| Trips with a shape | 1,044 (4 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `c711229be87f581167a17173b4959fb9c6f8bda77a5357a85d13e1797fce3f76` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+
 ## Pune (PMPML)
 
 | | |
@@ -120,3 +165,25 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 281,078 -> 115,983 shape points
+
+## Pune Metro (Maha Metro, PMRDA Line 3)
+
+| | |
+|---|---|
+| Feed id | `pune-india-metro` |
+| Download | [pune/metro.zip](pune/metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/pune-india-metro.zip> |
+| Modes | metro |
+| Agencies | Maharashtra Metro Rail Corporation Limited |
+| Routes / stops / trips | 3 / 44 / 1,600 |
+| Trips with a shape | 1,600 (6 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `e89ae1f1ab33c4f58b1dd5d9137bc42d3b0ea62295eb482b8d6cca1c4bf85f05` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only

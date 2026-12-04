@@ -1,6 +1,6 @@
 # Rajasthan
 
-Feeds in this folder: 7. Back to the [repository README](../README.md).
+Feeds in this folder: 8. Back to the [repository README](../README.md).
 
 ## Jaipur
 
@@ -28,6 +28,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes for 1307 of 1307 trips that had none: the map's road-snapped line for the route (53 shapes)
 - 1 shapes no trip uses left out
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 13,698 -> 8,850 shape points
+
+## Jaipur Metro (JMRC)
+
+| | |
+|---|---|
+| Feed id | `jaipur-india-metro` |
+| Download | [jaipur/metro.zip](jaipur/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/jaipur-india-metro.zip> |
+| Modes | metro |
+| Agencies | Jaipur Metro Rail Corporation |
+| Routes / stops / trips | 1 / 11 / 600 |
+| Trips with a shape | 600 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `6a00fba64fe49724b248ea46c3fdb2b2c8c5ef176d41ad26002d86fcfab6b15d` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## RSRTC (Rajasthan State Road Transport Corporation, intercity)
 

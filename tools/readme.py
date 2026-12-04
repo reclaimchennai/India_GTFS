@@ -23,10 +23,14 @@ def state_dir(e):
     return p.split('/')[0] if p else e['state'].lower().replace(' ', '-')
 
 
+SRC_ALERTS = {'delhi-india-metro': "DMRC's website and @OfficialDMRC on X", 'chennai-india-metro': '@cmrlofficial on X',
+              'bengaluru-india-metro': '@OfficialBMRCL on X', 'hyderabad-india-metro': '@ltmhyd on X',
+              'mumbai-india-metro': '@MumbaiMetro3, @MumbaiMetro01 and @MMMOCL_Official on X'}
 by_state = collections.defaultdict(list)
 for e in feeds:
     by_state[e['state']].append(e)
-live = [e for e in feeds if e.get('realtime')]
+live = [e for e in feeds if (e.get('realtime') or {}).get('vehicle_positions')]
+alerting = [e for e in feeds if (e.get('realtime') or {}).get('service_alerts')]
 tot = lambda k: sum(e.get(k) or 0 for e in feeds)
 
 # ── per-state READMEs ──
@@ -50,7 +54,9 @@ for st, es in by_state.items():
                 ('sha256', f'`{e["sha256"]}`' if e.get('sha256') else '')]
         if e.get('realtime'):
             rt = e['realtime']
-            rows.append(('GTFS-Realtime', f'[VehiclePositions]({rt["vehicle_positions"]}), [TripUpdates]({rt["trip_updates"]}), [status]({rt["status"]})'))
+            parts = ([f'[VehiclePositions]({rt["vehicle_positions"]})', f'[TripUpdates]({rt["trip_updates"]})', f'[status]({rt["status"]})'] if rt.get('vehicle_positions') else []) \
+                + ([f'[Alerts]({rt["service_alerts"]})', f'[alerts status]({rt["service_alerts_status"]})'] if rt.get('service_alerts') else [])
+            rows.append(('GTFS-Realtime', ', '.join(parts)))
         if e.get('routes_without_timetable'):
             rows.append(('Routes without a timetable', f'[{rel(e["routes_without_timetable"])}]({rel(e["routes_without_timetable"])}) (route, stops in order; not in the GTFS)'))
         L += ['| | |', '|---|---|'] + [f'| {k} | {v} |' for k, v in rows if v] + ['']
@@ -79,7 +85,8 @@ README = f'''# India_GTFS
 Public transit for India in [GTFS](https://gtfs.org/): **{len([e for e in feeds if e.get("path") or e.get("download")])} feeds** covering
 **{len(by_state)} states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
 ferries. Together they hold {num(tot("routes"))} routes, {num(tot("stops"))} stops and {num(tot("trips"))} trips, with shapes on almost every trip.
-**{len(live)} networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates).
+**{len(live)} networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **{len(alerting)} metro
+networks have live service alerts** from the operators' own notices.
 
 Every feed is the timetable behind a map on [maps.reclaim.city](https://maps.reclaim.city/), so the ids in the
 static feeds are the ids the maps and the live feeds use. The full API reference, including the live feeds, is at
@@ -143,7 +150,7 @@ All times are in `Asia/Kolkata`. Times after midnight run past `24:00:00`, as th
 | `source` | `name`, `url` and `licence` of where the data comes from |
 | `changes` | Every change we made to the source data (see below) |
 | `routes_without_timetable` | A CSV of routes the source lists without any times, kept out of the GTFS |
-| `realtime` | For live networks: the `vehicle_positions`, `trip_updates` and `status` URLs |
+| `realtime` | For live networks: the `vehicle_positions`, `trip_updates` and `status` URLs; for metros with live notices, `service_alerts` and `service_alerts_status` |
 | `bytes`, `sha256` | Size and checksum of the zip |
 
 ## Live feeds (GTFS-Realtime)
@@ -199,6 +206,32 @@ for e in m.entity[:5]:
     v = e.vehicle
     print(v.vehicle.label, v.trip.trip_id, v.position.latitude, v.position.longitude)
 ```
+
+### Metro service alerts
+
+The metro feeds (`<city>-india-metro`) are built from the [India Metro](https://metro.reclaim.city/) app's own data:
+the operators' timetables where they publish them (one trip per train), their headways otherwise (`frequencies.txt`,
+`exact_times=0`), running times between stations, the real track as shapes, and the fare between every pair of stations
+(Fares v1, token fares; every station is its own zone). Their `route_id`s are line ids and their `stop_id`s station ids.
+
+For the metros whose operators post service notices, a GTFS-Realtime **Alerts** feed carries them: station closures,
+disruptions, the all-clear and planned changes, each with the routes (`route_id`) and stations (`stop_id`) it names,
+an active period, a cause, an effect and a severity, with the operator's own wording (and its Tamil, Kannada, Hindi,
+Telugu or Marathi copy where it posted one). Notices come from DMRC's website and the operators' posts on X; when two
+sources tell the same event (DMRC posts most closures on both), it is one alert with one id. Rewritten every minute.
+
+| Network | Alerts | Sources | Static GTFS (ids match) |
+|---|---|---|---|
+{chr(10).join(f'| {e["name"]} | `{e["realtime"]["service_alerts"]}` | {SRC_ALERTS.get(e["id"], "")} | `{e["id"]}`: {dl(e)} |' for e in alerting)}
+
+```
+GET https://metro.reclaim.city/rt/<city>/service_alerts.pb     application/x-protobuf
+GET https://metro.reclaim.city/rt/<city>/service_alerts.json   the same feed as JSON (protobuf JSON mapping)
+GET https://metro.reclaim.city/rt/<city>/status.json           {{"network", "feed_time", "written", "alerts", "sources"}}
+```
+
+The header `timestamp` is when the newest notice source was last read. There are no vehicle positions or trip updates
+for the metros: no operator publishes train positions.
 
 ## Standards and validation
 

@@ -1,6 +1,6 @@
 # Uttar Pradesh
 
-Feeds in this folder: 14. Back to the [repository README](../README.md).
+Feeds in this folder: 18. Back to the [repository README](../README.md).
 
 ## Agra
 
@@ -28,6 +28,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes.txt left out (header only, no rows)
 - shapes for 451 of 451 trips that had none: the map's road-snapped line for the route (44 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 19,498 -> 5,502 shape points
+
+## Agra Metro (UPMRC)
+
+| | |
+|---|---|
+| Feed id | `agra-india-metro` |
+| Download | [agra/metro.zip](agra/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/agra-india-metro.zip> |
+| Modes | metro |
+| Agencies | Uttar Pradesh Metro Rail Corporation |
+| Routes / stops / trips | 1 / 6 / 22 |
+| Trips with a shape | 22 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `5b1c74368b8d1e683d0a9d9525a916c6869487431add40f82b901447b61be7b0` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Ayodhya
 
@@ -173,6 +195,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes for 151 of 328 trips that had none: the map's road-snapped line for the route (15 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 3,141 -> 2,747 shape points
 
+## Kanpur Metro (UPMRC)
+
+| | |
+|---|---|
+| Feed id | `kanpur-india-metro` |
+| Download | [kanpur/metro.zip](kanpur/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/kanpur-india-metro.zip> |
+| Modes | metro |
+| Agencies | Uttar Pradesh Metro Rail Corporation |
+| Routes / stops / trips | 1 / 14 / 26 |
+| Trips with a shape | 26 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `b0b73fe2833179310b0f71c76086fe0822ddc96ca46175225d6908152a6b6c93` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+
 ## Lucknow
 
 | | |
@@ -199,6 +243,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - shapes.txt left out (header only, no rows)
 - shapes for 250 of 444 trips that had none: the map's road-snapped line for the route (28 shapes)
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 6,482 -> 5,650 shape points
+
+## Lucknow Metro (UPMRC)
+
+| | |
+|---|---|
+| Feed id | `lucknow-india-metro` |
+| Download | [lucknow/metro.zip](lucknow/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/lucknow-india-metro.zip> |
+| Modes | metro |
+| Agencies | Uttar Pradesh Metro Rail Corporation |
+| Routes / stops / trips | 1 / 21 / 22 |
+| Trips with a shape | 22 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `fad9201f37e6d6294f74301e6d5563b89d3b6cf2e0f345328710eace3fff2be7` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Mathura
 
@@ -250,6 +316,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 - 192 stops served only by those routes moved with them
 - 51 routes with no timetable (one placeholder trip at midnight each) moved to routes_without_timetable.csv
 - feed_info.txt added (none in the source)
+
+## Meerut Metro (NCRTC)
+
+| | |
+|---|---|
+| Feed id | `meerut-india-metro` |
+| Download | [meerut/metro.zip](meerut/metro.zip) (0.0 MB), mirror <https://maps.reclaim.city/gtfs/meerut-india-metro.zip> |
+| Modes | metro |
+| Agencies | National Capital Region Transport Corporation |
+| Routes / stops / trips | 1 / 12 / 30 |
+| Trips with a shape | 30 (2 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `66ef4d9d1048b19d66caf810fae9a1956239851fdbc0c7697a6f2978c30e48b3` |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Noida
 

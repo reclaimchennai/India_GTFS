@@ -1,6 +1,6 @@
 # Tamil Nadu
 
-Feeds in this folder: 4. Back to the [repository README](../README.md).
+Feeds in this folder: 5. Back to the [repository README](../README.md).
 
 ## Chennai Metro (CMRL)
 
@@ -22,6 +22,29 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 4,787 -> 2,621 shape points
+
+## Chennai Metro (CMRL), with the MRTS
+
+| | |
+|---|---|
+| Feed id | `chennai-india-metro` |
+| Download | [chennai/metro-india-metro.zip](chennai/metro-india-metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/chennai-india-metro.zip> |
+| Modes | metro, rail |
+| Agencies | Chennai Metro Rail Limited, Southern Railway |
+| Routes / stops / trips | 4 / 69 / 568 |
+| Trips with a shape | 568 (12 shapes) |
+| Service | 2026-12-04 to 2027-12-04 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
+| Licence | ODbL (stations and track from OpenStreetMap) |
+| sha256 | `47bd1149679bdce5d60b19b6228ac81580502a441d1b01657f460fa27d7a1b65` |
+| GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/chennai/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/chennai/status.json) |
+
+> Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
 
 ## Chennai MTC
 
