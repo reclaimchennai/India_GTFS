@@ -2,7 +2,7 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,393 routes, 221,122 stops and 760,387 trips, with shapes on almost every trip.
+ferries. Together they hold 79,394 routes, 221,127 stops and 760,401 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -57,7 +57,7 @@ changes we made.
 | [Jammu and Kashmir](jammu-and-kashmir/README.md) | Srinagar | bus | 168 | 1,065 | 2,404 | 2026-11-02 – 2027-11-02 |  | [bus.zip](jammu-and-kashmir/srinagar/bus.zip) |
 | [Karnataka](karnataka/README.md) | Belagavi | bus | 33 | 242 | 331 | 2026-11-02 – 2027-11-02 |  | [bus.zip](karnataka/belagavi/bus.zip) |
 | [Karnataka](karnataka/README.md) | Bengaluru (BMTC) | bus | 5,359 | 10,165 | 76,675 | 2026-11-09 – 2027-11-09 | ✓ | [bus.zip](karnataka/bengaluru/bus.zip) |
-| [Karnataka](karnataka/README.md) | Bengaluru Namma Metro (BMRCL) | metro | 3 | 83 | 1,954 | 2026-12-04 – 2027-12-04 | ✓ | [metro.zip](karnataka/bengaluru/metro.zip) |
+| [Karnataka](karnataka/README.md) | Bengaluru Namma Metro (BMRCL) | metro | 4 | 88 | 1,966 | 2026-12-04 – 2027-12-04 | ✓ | [metro.zip](karnataka/bengaluru/metro.zip) |
 | [Karnataka](karnataka/README.md) | Davangere (KSRTC city) | bus | 93 | 146 | 586 | 2026-06-02 – 2026-11-29 |  | [bus.zip](karnataka/davangere/bus.zip) |
 | [Karnataka](karnataka/README.md) | Hubballi-Dharwad (HDBRTS + city) | bus | 632 | 2,332 | 8,669 | 2026-08-24 – 2027-02-20 |  | [bus.zip](karnataka/hubballi-dharwad/bus.zip) |
 | [Karnataka](karnataka/README.md) | KSRTC + NWKRTC + KKRTC intercity (Karnataka state transport) | bus | 748 | 522 | 1,850 | 2026-11-21 – 2027-05-20 |  | [bus.zip](karnataka/ksrtc/bus.zip) |
@@ -86,7 +86,7 @@ changes we made.
 | [Maharashtra](maharashtra/README.md) | Nagpur | bus | 900 | 3,896 | 8,619 | 2026-11-03 – 2027-11-03 |  | [bus.zip](maharashtra/nagpur/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Nagpur Metro (Maha Metro) | metro | 2 | 37 | 1,044 | 2026-12-04 – 2027-12-04 |  | [metro.zip](maharashtra/nagpur/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune (PMPML) | bus | 689 | 7,011 | 9,738 | 2026-11-14 – 2027-05-13 |  | [bus.zip](maharashtra/pune/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 44 | 1,600 | 2026-12-04 – 2027-12-04 |  | [metro.zip](maharashtra/pune/metro.zip) |
+| [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 44 | 1,602 | 2026-12-04 – 2027-12-04 |  | [metro.zip](maharashtra/pune/metro.zip) |
 | [Manipur](manipur/README.md) | Manipur State Transport (MST) | bus | 2 | 17 | 6 | 2026-11-21 – 2027-05-20 |  | [bus.zip](manipur/mst/bus.zip) |
 | [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 7 | 18 | 18 | 2026-12-05 – 2027-06-03 |  | [bus.zip](mizoram/mst/bus.zip) |
 | [Odisha](odisha/README.md) | OSRTC (Odisha, statewide) | bus |  |  |  | | ✓ | [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |

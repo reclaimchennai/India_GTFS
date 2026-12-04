@@ -173,14 +173,14 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Feed id | `pune-india-metro` |
 | Download | [pune/metro.zip](pune/metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/pune-india-metro.zip> |
 | Modes | metro |
-| Agencies | Maharashtra Metro Rail Corporation Limited |
-| Routes / stops / trips | 3 / 44 / 1,600 |
-| Trips with a shape | 1,600 (6 shapes) |
+| Agencies | Maharashtra Metro Rail Corporation Limited, Pune IT City Metro Rail (Line 3) |
+| Routes / stops / trips | 3 / 44 / 1,602 |
+| Trips with a shape | 1,602 (6 shapes) |
 | Service | 2026-12-04 to 2027-12-04 |
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `e89ae1f1ab33c4f58b1dd5d9137bc42d3b0ea62295eb482b8d6cca1c4bf85f05` |
+| sha256 | `7e7907ad4818020375d501ceeabab89a739b180a0e09261948dd804d75f497b8` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 

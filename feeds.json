@@ -1442,17 +1442,18 @@
    "agencies": [
     "Bangalore Metro Rail Corporation Limited"
    ],
-   "routes": 3,
-   "stops": 83,
-   "trips": 1954,
-   "shapes": 6,
-   "trips_with_shape": 1954,
+   "routes": 4,
+   "stops": 88,
+   "trips": 1966,
+   "shapes": 8,
+   "trips_with_shape": 1966,
    "files": [
     "agency.txt",
     "calendar.txt",
     "fare_attributes.txt",
     "fare_rules.txt",
     "feed_info.txt",
+    "frequencies.txt",
     "routes.txt",
     "shapes.txt",
     "stop_times.txt",
@@ -1471,8 +1472,8 @@
     "packaging: files at the zip root, GTFS reference files only"
    ],
    "routes_without_timetable": null,
-   "bytes": 378943,
-   "sha256": "23d121e49b12220a7c8ed869d3beba9d89f9d21216f9208d086e003e2ef22175",
+   "bytes": 383904,
+   "sha256": "f46c5eaa786b38bb135d26cb0290039403c041f653eed0e5c91979531916bff2",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/bengaluru/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/bengaluru/status.json"
@@ -2868,13 +2869,14 @@
     "metro"
    ],
    "agencies": [
-    "Maharashtra Metro Rail Corporation Limited"
+    "Maharashtra Metro Rail Corporation Limited",
+    "Pune IT City Metro Rail (Line 3)"
    ],
    "routes": 3,
    "stops": 44,
-   "trips": 1600,
+   "trips": 1602,
    "shapes": 6,
-   "trips_with_shape": 1600,
+   "trips_with_shape": 1602,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -2900,8 +2902,8 @@
     "packaging: files at the zip root, GTFS reference files only"
    ],
    "routes_without_timetable": null,
-   "bytes": 151757,
-   "sha256": "e89ae1f1ab33c4f58b1dd5d9137bc42d3b0ea62295eb482b8d6cca1c4bf85f05"
+   "bytes": 151705,
+   "sha256": "7e7907ad4818020375d501ceeabab89a739b180a0e09261948dd804d75f497b8"
   },
   {
    "id": "manipur-mst",
@@ -3620,7 +3622,7 @@
    ],
    "routes_without_timetable": null,
    "bytes": 74361,
-   "sha256": "47bd1149679bdce5d60b19b6228ac81580502a441d1b01657f460fa27d7a1b65",
+   "sha256": "eb7545b1747ac9fca45327b7b48d28d408cabb5bb4a956b9371abec9053caa21",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/chennai/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/chennai/status.json"

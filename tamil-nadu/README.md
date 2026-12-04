@@ -37,7 +37,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `47bd1149679bdce5d60b19b6228ac81580502a441d1b01657f460fa27d7a1b65` |
+| sha256 | `eb7545b1747ac9fca45327b7b48d28d408cabb5bb4a956b9371abec9053caa21` |
 | GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/chennai/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/chennai/status.json) |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
