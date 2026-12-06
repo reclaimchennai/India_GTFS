@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:19:33Z",
+ "generated": "2026-12-06T12:48:07Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -3640,11 +3640,11 @@
    "agencies": [
     "Metropolitan Transport Corporation (Chennai)"
    ],
-   "routes": 1120,
-   "stops": 3831,
-   "trips": 52605,
-   "shapes": 4379,
-   "trips_with_shape": 52605,
+   "routes": 1135,
+   "stops": 3834,
+   "trips": 51743,
+   "shapes": 4430,
+   "trips_with_shape": 51743,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3665,11 +3665,11 @@
    "note": null,
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,007,889 -> 555,374 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,018,795 -> 562,925 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 14442829,
-   "sha256": "0a32158fcb6c2d3bdc4f54da58b86521ceb7f324dcc86995c7dce01dc0fec54c",
+   "bytes": 14500760,
+   "sha256": "7f0ab891de62bf1ab0829b08634b4e1257a3fc60a50a68338ecf015e07e384f8",
    "realtime": {
     "vehicle_positions": "https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb",
     "trip_updates": "https://maps.reclaim.city/mapsv2/rt/trip_updates.pb",
