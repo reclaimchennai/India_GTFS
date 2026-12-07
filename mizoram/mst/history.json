@@ -1,6 +1,6 @@
 {
  "about": "Mizoram State Transport (MST) and Aizawl city line buses: routes, timings, route changes and fares over time, read by hand from the Mizoram Transport Department's own publications on transport.mizoram.gov.in (posts archive 2017-2026, the 'MST Bus services' page and its Wayback Machine captures). Only route, time, km, fare and vehicle-number columns are copied: the sheets and annexures also name drivers, conductors and line-bus owners with phone numbers, and none of that is kept. Weekdays: the orders use Mizo day names (Thawhtanni Mon, Thawhlehni Tue, Ningani Thu, Zirtawp Fri).",
- "read": "2026-12-04",
+ "read": "2026-12-07",
  "sources": {
   "posts": "https://transport.mizoram.gov.in/posts?year=YYYY&month=Month",
   "mst_page": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -849,6 +849,38 @@
    ],
    "note": "The second block is printed 'AS ON 7th DECEMBER, 2026 (SUNDAY)', but 7 December 2026 is a Monday. Sunday is 6 December, so the printed date is probably a slip for the 6th. The printed date is kept here. The on-hire table for this block is empty.",
    "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/8bb1eaa9298306b9c33d4c65b3a8c9ad/1796409348536.png"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "N-1436"
+    },
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "14:00",
+     "km": 27,
+     "veh": "N-7997"
+    }
+   ],
+   "note": "Dated 7 December 2026, ref No. D.31013/1/2023-JDT(OP)MST. The ON-HIRE table is empty. Rows are listed in printed order (the 02:00PM Sairang row is printed after the 04:00PM one).",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/e690578dff600fcaa8847ccf54095fba/1796667128643.png"
   }
  ],
  "aizawl_line_bus": [
