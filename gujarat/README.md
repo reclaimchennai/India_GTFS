@@ -32,22 +32,23 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | | |
 |---|---|
 | Feed id | `ahmedabad-india-metro` |
-| Download | [ahmedabad/metro.zip](ahmedabad/metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/ahmedabad-india-metro.zip> |
+| Download | [ahmedabad/metro.zip](ahmedabad/metro.zip) (0.2 MB), mirror <https://maps.reclaim.city/gtfs/ahmedabad-india-metro.zip> |
 | Modes | metro |
 | Agencies | Gujarat Metro Rail Corporation |
-| Routes / stops / trips | 4 / 53 / 1,316 |
+| Routes / stops / trips | 4 / 59 / 1,316 |
 | Trips with a shape | 1,316 (8 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `transfers.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `55086df3322bace29628cc8324d6c0085b3c775b8b598450048c257988c2f4ef` |
+| sha256 | `7f8831f783730f6c1beb35c7cdd79422cbd01ce7cc28956b03752eeb2cf7da70` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,102 -> 514 shape points
 
 ## GSRTC intercity (Gujarat State Road Transport Corporation)
 

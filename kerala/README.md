@@ -93,17 +93,18 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Agencies | Kochi Metro Rail Limited |
 | Routes / stops / trips | 1 / 25 / 728 |
 | Trips with a shape | 728 (2 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `b82ccd3e3d5c2e53d731bb80db40547bfc575d4e3ce93653f3d2e33ed9f0a8ac` |
+| sha256 | `bf5c69d5bace18e7f77f4fe19348d7d2b88b682cd1a84d3bd106f01a8eeeb248` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 506 -> 344 shape points
 
 ## Kottayam
 

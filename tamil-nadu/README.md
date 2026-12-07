@@ -28,16 +28,16 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | | |
 |---|---|
 | Feed id | `chennai-india-metro` |
-| Download | [chennai/metro-india-metro.zip](chennai/metro-india-metro.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/chennai-india-metro.zip> |
+| Download | [chennai/metro-india-metro.zip](chennai/metro-india-metro.zip) (0.2 MB), mirror <https://maps.reclaim.city/gtfs/chennai-india-metro.zip> |
 | Modes | metro, rail |
 | Agencies | Chennai Metro Rail Limited, Southern Railway |
-| Routes / stops / trips | 4 / 69 / 568 |
-| Trips with a shape | 568 (12 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Routes / stops / trips | 4 / 327 / 1,267 |
+| Trips with a shape | 1,267 (39 shapes) |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `pathways.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `transfers.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `eb7545b1747ac9fca45327b7b48d28d408cabb5bb4a956b9371abec9053caa21` |
+| sha256 | `e9dcbf46210ce5bf25694063159a82b3bebb1ee653db6709327d73b0d2e2a845` |
 | GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/chennai/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/chennai/status.json) |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
@@ -45,6 +45,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 5,526 -> 3,069 shape points
 
 ## Chennai MTC
 

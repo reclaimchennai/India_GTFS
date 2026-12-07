@@ -54,16 +54,16 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | | |
 |---|---|
 | Feed id | `delhi-india-metro` |
-| Download | [metro-india-metro.zip](metro-india-metro.zip) (0.6 MB), mirror <https://maps.reclaim.city/gtfs/delhi-india-metro.zip> |
+| Download | [metro-india-metro.zip](metro-india-metro.zip) (0.5 MB), mirror <https://maps.reclaim.city/gtfs/delhi-india-metro.zip> |
 | Modes | metro, rail |
-| Agencies | Delhi Metro Rail Corporation, DMRC Airport Express, Noida Metro Rail Corporation, Rapid Metro Gurugram, National Capital Region Transport Corporation |
-| Routes / stops / trips | 17 / 282 / 2,772 |
+| Agencies | Delhi Metro Rail Corporation, Delhi Metro Rail Corporation (Airport Express), Noida Metro Rail Corporation, Rapid Metro Gurugram (operated by DMRC), National Capital Region Transport Corporation |
+| Routes / stops / trips | 17 / 348 / 2,772 |
 | Trips with a shape | 2,772 (34 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `transfers.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `93e78afb47e645a670336fb91a946cd0a1e890185d014903cbc904acd2531482` |
+| sha256 | `c3756fbdacb2002c277231fb369f3120ac1af291a57bea98b70b4c82289a002a` |
 | GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/delhi/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/delhi/status.json) |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
@@ -71,7 +71,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 969 -> 947 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 7,640 -> 3,662 shape points
 
 ## Namo Bharat RRTS (NCRTC, Delhi-Meerut)
 

@@ -60,13 +60,13 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Download | [bengaluru/metro.zip](bengaluru/metro.zip) (0.4 MB), mirror <https://maps.reclaim.city/gtfs/bengaluru-india-metro.zip> |
 | Modes | metro |
 | Agencies | Bangalore Metro Rail Corporation Limited |
-| Routes / stops / trips | 4 / 88 / 1,966 |
+| Routes / stops / trips | 4 / 94 / 1,966 |
 | Trips with a shape | 1,966 (8 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `transfers.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `f46c5eaa786b38bb135d26cb0290039403c041f653eed0e5c91979531916bff2` |
+| sha256 | `b2838ada7786628a6ad78c02889310071b5f2e927b6132fde60490b232873c81` |
 | GTFS-Realtime | [Alerts](https://metro.reclaim.city/rt/bengaluru/service_alerts.pb), [alerts status](https://metro.reclaim.city/rt/bengaluru/status.json) |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
@@ -74,6 +74,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,780 -> 934 shape points
 
 ## Davangere (KSRTC city)
 

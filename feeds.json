@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:48:07Z",
+ "generated": "2026-12-07T06:21:43Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -379,10 +379,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -390,11 +391,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 92 -> 44 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 2720,
-   "sha256": "5679672691eb4a0b621778296829a75a9e0b8d69718ce97823e5920a7adb91b9"
+   "bytes": 3447,
+   "sha256": "355711e415e08a85504d851a55f377ed21aec56ff9463aadb174240ba2a2a485"
   },
   {
    "id": "tricity",
@@ -558,13 +560,13 @@
    ],
    "agencies": [
     "Delhi Metro Rail Corporation",
-    "DMRC Airport Express",
+    "Delhi Metro Rail Corporation (Airport Express)",
     "Noida Metro Rail Corporation",
-    "Rapid Metro Gurugram",
+    "Rapid Metro Gurugram (operated by DMRC)",
     "National Capital Region Transport Corporation"
    ],
    "routes": 17,
-   "stops": 282,
+   "stops": 348,
    "trips": 2772,
    "shapes": 34,
    "trips_with_shape": 2772,
@@ -579,10 +581,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -591,11 +595,11 @@
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 969 -> 947 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 7,640 -> 3,662 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 614261,
-   "sha256": "93e78afb47e645a670336fb91a946cd0a1e890185d014903cbc904acd2531482",
+   "bytes": 555843,
+   "sha256": "c3756fbdacb2002c277231fb369f3120ac1af291a57bea98b70b4c82289a002a",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/delhi/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/delhi/status.json"
@@ -819,7 +823,7 @@
     "Gujarat Metro Rail Corporation"
    ],
    "routes": 4,
-   "stops": 53,
+   "stops": 59,
    "trips": 1316,
    "shapes": 8,
    "trips_with_shape": 1316,
@@ -833,10 +837,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -844,11 +850,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,102 -> 514 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 152298,
-   "sha256": "55086df3322bace29628cc8324d6c0085b3c775b8b598450048c257988c2f4ef"
+   "bytes": 157786,
+   "sha256": "7f8831f783730f6c1beb35c7cdd79422cbd01ce7cc28956b03752eeb2cf7da70"
   },
   {
    "id": "gsrtc",
@@ -1443,7 +1450,7 @@
     "Bangalore Metro Rail Corporation Limited"
    ],
    "routes": 4,
-   "stops": 88,
+   "stops": 94,
    "trips": 1966,
    "shapes": 8,
    "trips_with_shape": 1966,
@@ -1458,10 +1465,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -1469,11 +1478,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,780 -> 934 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 383904,
-   "sha256": "f46c5eaa786b38bb135d26cb0290039403c041f653eed0e5c91979531916bff2",
+   "bytes": 395272,
+   "sha256": "b2838ada7786628a6ad78c02889310071b5f2e927b6132fde60490b232873c81",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/bengaluru/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/bengaluru/status.json"
@@ -1912,10 +1922,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -1923,11 +1934,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 506 -> 344 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 131899,
-   "sha256": "b82ccd3e3d5c2e53d731bb80db40547bfc575d4e3ce93653f3d2e33ed9f0a8ac"
+   "bytes": 134633,
+   "sha256": "bf5c69d5bace18e7f77f4fe19348d7d2b88b682cd1a84d3bd106f01a8eeeb248"
   },
   {
    "id": "kottayam",
@@ -2306,10 +2318,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -2317,11 +2330,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 118 -> 62 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 8633,
-   "sha256": "47693d8688198217e74fa7e20ac9bd7bc4658ceb65fd4b73fb56004d33fa3ef9"
+   "bytes": 9466,
+   "sha256": "d3533af582b86ddb5e466d599461ea1e28e3c28b9e132814cb1b92d6f0e2fcff"
   },
   {
    "id": "indore",
@@ -2401,10 +2415,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -2412,11 +2427,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 268 -> 108 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 32292,
-   "sha256": "c05b2616234ee2b2fe595d955ddae2ff646acc45baab6aaa4cf031a5384ee872"
+   "bytes": 33745,
+   "sha256": "dbea3a464b8754d75397f3ad9cd93c0006309c45e055f90d55f544312ba19fcf"
   },
   {
    "id": "jabalpur",
@@ -2625,7 +2641,8 @@
    "mirror": "https://maps.reclaim.city/gtfs/mumbai-india-metro.zip",
    "map": null,
    "modes": [
-    "metro"
+    "metro",
+    "monorail"
    ],
    "agencies": [
     "Mumbai Metro One Private Limited",
@@ -2633,11 +2650,11 @@
     "Mumbai Metro Rail Corporation Limited",
     "CIDCO (Navi Mumbai Metro)"
    ],
-   "routes": 6,
-   "stops": 86,
-   "trips": 1365,
-   "shapes": 12,
-   "trips_with_shape": 1365,
+   "routes": 7,
+   "stops": 110,
+   "trips": 1367,
+   "shapes": 14,
+   "trips_with_shape": 1367,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -2649,10 +2666,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -2660,11 +2679,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 2,132 -> 1,207 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 137016,
-   "sha256": "c8d3f9e0e502701b0580e48632bbfd061235be7ffd90c628403759249b44fa8b",
+   "bytes": 138111,
+   "sha256": "d7ce43408c8848e1c9c0d6aaac2cd4a3b9ff8881bff2f85c489660a6ba868de1",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/mumbai/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/mumbai/status.json"
@@ -2781,7 +2801,7 @@
     "Maharashtra Metro Rail Corporation Limited"
    ],
    "routes": 2,
-   "stops": 37,
+   "stops": 39,
    "trips": 1044,
    "shapes": 4,
    "trips_with_shape": 1044,
@@ -2795,10 +2815,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -2806,11 +2828,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 656 -> 300 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 123683,
-   "sha256": "c711229be87f581167a17173b4959fb9c6f8bda77a5357a85d13e1797fce3f76"
+   "bytes": 128327,
+   "sha256": "8d3930aa936a0d7a15f296270caf5f65f5e4f13b1b43c748a0533d3444073248"
   },
   {
    "id": "pune",
@@ -2870,10 +2893,10 @@
    ],
    "agencies": [
     "Maharashtra Metro Rail Corporation Limited",
-    "Pune IT City Metro Rail (Line 3)"
+    "Pune IT City Metro Rail Limited"
    ],
    "routes": 3,
-   "stops": 44,
+   "stops": 47,
    "trips": 1602,
    "shapes": 6,
    "trips_with_shape": 1602,
@@ -2888,10 +2911,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -2899,11 +2924,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 990 -> 550 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 151705,
-   "sha256": "7e7907ad4818020375d501ceeabab89a739b180a0e09261948dd804d75f497b8"
+   "bytes": 153571,
+   "sha256": "a3d47c4055903ad53501e92b9657775f360e230363798aa1cee0b22d8a0932c1"
   },
   {
    "id": "manipur-mst",
@@ -3259,10 +3285,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -3270,11 +3297,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 210 -> 122 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 40414,
-   "sha256": "6a00fba64fe49724b248ea46c3fdb2b2c8c5ef176d41ad26002d86fcfab6b15d"
+   "bytes": 41287,
+   "sha256": "4aa4a01a0b0f8d42e32f9160058b64b2903d3f9e4c022e3c661927898a41ce8c"
   },
   {
    "id": "rjrtc",
@@ -3592,10 +3620,10 @@
     "Southern Railway"
    ],
    "routes": 4,
-   "stops": 69,
-   "trips": 568,
-   "shapes": 12,
-   "trips_with_shape": 568,
+   "stops": 327,
+   "trips": 1267,
+   "shapes": 39,
+   "trips_with_shape": 1267,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3603,14 +3631,17 @@
     "fare_rules.txt",
     "feed_info.txt",
     "frequencies.txt",
+    "pathways.txt",
     "routes.txt",
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -3618,11 +3649,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 5,526 -> 3,069 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 74361,
-   "sha256": "eb7545b1747ac9fca45327b7b48d28d408cabb5bb4a956b9371abec9053caa21",
+   "bytes": 213812,
+   "sha256": "e9dcbf46210ce5bf25694063159a82b3bebb1ee653db6709327d73b0d2e2a845",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/chennai/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/chennai/status.json"
@@ -3838,7 +3870,7 @@
     "L&T Metro Rail (Hyderabad) Limited"
    ],
    "routes": 3,
-   "stops": 57,
+   "stops": 63,
    "trips": 2758,
    "shapes": 6,
    "trips_with_shape": 2758,
@@ -3853,10 +3885,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -3864,11 +3898,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,228 -> 726 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 499334,
-   "sha256": "b6f480b90f414d3a6e1463a6cf7d0917a42bad696f02ee0c6d0009bbb431a41b",
+   "bytes": 507730,
+   "sha256": "4a4ed2b3971d9c6ab63d2d851c04da77ba073380847272ce909b4c14d86fa2d8",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/hyderabad/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/hyderabad/status.json"
@@ -4004,10 +4039,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -4015,11 +4051,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 94 -> 58 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 3721,
-   "sha256": "5b1c74368b8d1e683d0a9d9525a916c6869487431add40f82b901447b61be7b0"
+   "bytes": 4670,
+   "sha256": "e8c4d395b6af0b040c0036719cdcfe90489523563bfb3a02584cc512becf76ea"
   },
   {
    "id": "ayodhya",
@@ -4332,10 +4369,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -4343,11 +4381,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 262 -> 134 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 5793,
-   "sha256": "b0b73fe2833179310b0f71c76086fe0822ddc96ca46175225d6908152a6b6c93"
+   "bytes": 7359,
+   "sha256": "f462b72bcc69a00b0745e3367ec1bc4be14a36e40344b7a6fe0e7cbf2b5a1077"
   },
   {
    "id": "lucknow",
@@ -4429,10 +4468,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -4440,11 +4480,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 406 -> 192 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 7628,
-   "sha256": "fad9201f37e6d6294f74301e6d5563b89d3b6cf2e0f345328710eace3fff2be7"
+   "bytes": 9842,
+   "sha256": "df62c38427a15c51963d032556351da10f7b830496cf1baf1656af3e53ebd28e"
   },
   {
    "id": "mathura",
@@ -4571,10 +4612,11 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -4582,11 +4624,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 332 -> 146 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 5340,
-   "sha256": "66ef4d9d1048b19d66caf810fae9a1956239851fdbc0c7697a6f2978c30e48b3"
+   "bytes": 6976,
+   "sha256": "cab168e5b1d267a40bfe6fe8a33439394744768f1bdddac217fa323179e607e5"
   },
   {
    "id": "noida",
@@ -4943,7 +4986,7 @@
     "Metro Railway, Kolkata"
    ],
    "routes": 5,
-   "stops": 55,
+   "stops": 59,
    "trips": 1669,
    "shapes": 10,
    "trips_with_shape": 1669,
@@ -4957,10 +5000,12 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "transfers.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261204",
-   "service_end": "20271204",
+   "service_start": "20261207",
+   "service_end": "20271207",
    "source": {
     "name": "India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts",
     "url": "https://metro.reclaim.city/",
@@ -4968,11 +5013,12 @@
    },
    "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.",
    "changes": [
-    "packaging: files at the zip root, GTFS reference files only"
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,196 -> 684 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 170532,
-   "sha256": "909661c7996ef1d317ac5d21a1eb59c2d18639c9e2f0ffdbf27b4b9d95724160"
+   "bytes": 176428,
+   "sha256": "3f4abff7285b610453c4fd93515dac2e844cefe5246af442d5f9979491d15615"
   },
   {
    "id": "kolkata-metro",

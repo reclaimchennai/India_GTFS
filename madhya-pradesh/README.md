@@ -39,17 +39,18 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Agencies | Madhya Pradesh Metro Rail Corporation Limited |
 | Routes / stops / trips | 1 / 8 / 124 |
 | Trips with a shape | 124 (2 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `47693d8688198217e74fa7e20ac9bd7bc4658ceb65fd4b73fb56004d33fa3ef9` |
+| sha256 | `d3533af582b86ddb5e466d599461ea1e28e3c28b9e132814cb1b92d6f0e2fcff` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 118 -> 62 shape points
 
 ## Indore
 
@@ -88,17 +89,18 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Agencies | Madhya Pradesh Metro Rail Corporation Limited |
 | Routes / stops / trips | 1 / 16 / 292 |
 | Trips with a shape | 292 (2 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Service | 2026-12-07 to 2027-12-07 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `c05b2616234ee2b2fe595d955ddae2ff646acc45baab6aaa4cf031a5384ee872` |
+| sha256 | `dbea3a464b8754d75397f3ad9cd93c0006309c45e055f90d55f544312ba19fcf` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 268 -> 108 shape points
 
 ## Jabalpur
 

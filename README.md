@@ -2,7 +2,7 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,394 routes, 221,127 stops and 760,401 trips, with shapes on almost every trip.
+ferries. Together they hold 79,395 routes, 221,502 stops and 761,102 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -35,16 +35,16 @@ changes we made.
 | [Assam](assam/README.md) | Guwahati | bus | 522 | 2,283 | 4,272 | 2026-11-02 – 2027-11-02 |  | [bus.zip](assam/guwahati/bus.zip) |
 | [Bihar](bihar/README.md) | BSRTC (Bihar State Road Transport Corporation) | bus | 85 | 72 | 524 | 2026-11-28 – 2027-05-27 |  | [bus.zip](bihar/bsrtc/bus.zip) |
 | [Bihar](bihar/README.md) | Patna | bus | 54 | 356 | 577 | 2026-11-02 – 2027-11-02 |  | [bus.zip](bihar/patna/bus.zip) |
-| [Bihar](bihar/README.md) | Patna Metro (PMRCL) | metro | 1 | 4 | 6 | 2026-12-04 – 2027-12-04 |  | [metro.zip](bihar/patna/metro.zip) |
+| [Bihar](bihar/README.md) | Patna Metro (PMRCL) | metro | 1 | 4 | 6 | 2026-12-07 – 2027-12-07 |  | [metro.zip](bihar/patna/metro.zip) |
 | [Chandigarh](chandigarh/README.md) | Chandigarh tricity (CTU: Chandigarh, Mohali, Panchkula) | bus | 69 | 558 | 3,938 | 2026-11-17 – 2027-11-17 | ✓ | [bus.zip](chandigarh/tricity/bus.zip) |
 | [Delhi](delhi/README.md) | Delhi (DTC and cluster buses) | bus | 2,554 | 6,812 | 65,322 | 2025-01-01 – 2040-01-01 | ✓ | [bus.zip](delhi/bus.zip) |
 | [Delhi](delhi/README.md) | Delhi Metro (DMRC, incl. Airport Express and Rapid Metro Gurugram) | metro | 36 | 262 | 5,438 | 2019-01-01 – 2025-12-31 |  | [metro-dmrc.zip](delhi/metro-dmrc.zip) |
-| [Delhi](delhi/README.md) | Delhi NCR metro (DMRC, Noida Metro, Rapid Metro Gurugram, Namo Bharat) | metro, rail | 17 | 282 | 2,772 | 2026-12-04 – 2027-12-04 | ✓ | [metro-india-metro.zip](delhi/metro-india-metro.zip) |
+| [Delhi](delhi/README.md) | Delhi NCR metro (DMRC, Noida Metro, Rapid Metro Gurugram, Namo Bharat) | metro, rail | 17 | 348 | 2,772 | 2026-12-07 – 2027-12-07 | ✓ | [metro-india-metro.zip](delhi/metro-india-metro.zip) |
 | [Delhi](delhi/README.md) | Delhi NCR suburban rail (Northern Railway EMU/MEMU) | rail | 14 | 140 | 400 | 2026-12-04 – 2027-12-04 |  | [suburban-rail.zip](delhi/suburban-rail.zip) |
 | [Delhi](delhi/README.md) | Namo Bharat RRTS (NCRTC, Delhi-Meerut) | rail | 2 | 16 | 130 | 2024-01-01 – 2029-01-01 |  | [rrts-namo-bharat.zip](delhi/rrts-namo-bharat.zip) |
 | [Goa](goa/README.md) | Goa (Kadamba Transport Corporation) | bus | 476 | 3,255 | 3,130 | 2023-09-01 – 2025-08-01 |  | [ktcl-bus.zip](goa/ktcl-bus.zip) |
 | [Gujarat](gujarat/README.md) | Ahmedabad (AMTS, Janmarg BRTS, Gandhinagar GTSL) | bus | 975 | 6,638 | 14,459 | 2026-09-30 – 2027-11-23 | ✓ | [bus.zip](gujarat/ahmedabad/bus.zip) |
-| [Gujarat](gujarat/README.md) | Ahmedabad and Gandhinagar Metro (GMRC) | metro | 4 | 53 | 1,316 | 2026-12-04 – 2027-12-04 |  | [metro.zip](gujarat/ahmedabad/metro.zip) |
+| [Gujarat](gujarat/README.md) | Ahmedabad and Gandhinagar Metro (GMRC) | metro | 4 | 59 | 1,316 | 2026-12-07 – 2027-12-07 |  | [metro.zip](gujarat/ahmedabad/metro.zip) |
 | [Gujarat](gujarat/README.md) | GSRTC intercity (Gujarat State Road Transport Corporation) | bus | 2,258 | 218 | 5,788 | 2026-11-20 – 2027-05-19 |  | [bus.zip](gujarat/gsrtc/bus.zip) |
 | [Gujarat](gujarat/README.md) | Rajkot (RRL BRTS + city) | bus | 271 | 760 | 3,168 | 2026-10-16 – 2027-04-14 |  | [bus.zip](gujarat/rajkot/bus.zip) |
 | [Gujarat](gujarat/README.md) | Vapi (VCBS) | bus | 22 | 91 | 461 | 2026-01-01 – 2027-12-31 |  | [bus.zip](gujarat/vapi/bus.zip) |
@@ -57,7 +57,7 @@ changes we made.
 | [Jammu and Kashmir](jammu-and-kashmir/README.md) | Srinagar | bus | 168 | 1,065 | 2,404 | 2026-11-02 – 2027-11-02 |  | [bus.zip](jammu-and-kashmir/srinagar/bus.zip) |
 | [Karnataka](karnataka/README.md) | Belagavi | bus | 33 | 242 | 331 | 2026-11-02 – 2027-11-02 |  | [bus.zip](karnataka/belagavi/bus.zip) |
 | [Karnataka](karnataka/README.md) | Bengaluru (BMTC) | bus | 5,359 | 10,165 | 76,675 | 2026-11-09 – 2027-11-09 | ✓ | [bus.zip](karnataka/bengaluru/bus.zip) |
-| [Karnataka](karnataka/README.md) | Bengaluru Namma Metro (BMRCL) | metro | 4 | 88 | 1,966 | 2026-12-04 – 2027-12-04 | ✓ | [metro.zip](karnataka/bengaluru/metro.zip) |
+| [Karnataka](karnataka/README.md) | Bengaluru Namma Metro (BMRCL) | metro | 4 | 94 | 1,966 | 2026-12-07 – 2027-12-07 | ✓ | [metro.zip](karnataka/bengaluru/metro.zip) |
 | [Karnataka](karnataka/README.md) | Davangere (KSRTC city) | bus | 93 | 146 | 586 | 2026-06-02 – 2026-11-29 |  | [bus.zip](karnataka/davangere/bus.zip) |
 | [Karnataka](karnataka/README.md) | Hubballi-Dharwad (HDBRTS + city) | bus | 632 | 2,332 | 8,669 | 2026-08-24 – 2027-02-20 |  | [bus.zip](karnataka/hubballi-dharwad/bus.zip) |
 | [Karnataka](karnataka/README.md) | KSRTC + NWKRTC + KKRTC intercity (Karnataka state transport) | bus | 748 | 522 | 1,850 | 2026-11-21 – 2027-05-20 |  | [bus.zip](karnataka/ksrtc/bus.zip) |
@@ -67,26 +67,26 @@ changes we made.
 | [Kerala](kerala/README.md) | Kasaragod | bus | 302 | 1,920 | 1,760 | 2026-11-02 – 2027-11-02 |  | [bus.zip](kerala/kasaragod/bus.zip) |
 | [Kerala](kerala/README.md) | Kerala KSRTC (intercity and mofussil) | bus | 6,784 | 56,325 | 20,533 | 2026-11-21 – 2027-12-31 |  | [bus.zip](kerala/ksrtc/bus.zip) |
 | [Kerala](kerala/README.md) | Kochi | bus | 1,005 | 548 | 3,528 | 2026-11-03 – 2027-11-03 |  | [bus.zip](kerala/kochi/bus.zip) |
-| [Kerala](kerala/README.md) | Kochi Metro (KMRL) | metro | 1 | 25 | 728 | 2026-12-04 – 2027-12-04 |  | [metro.zip](kerala/kochi/metro.zip) |
+| [Kerala](kerala/README.md) | Kochi Metro (KMRL) | metro | 1 | 25 | 728 | 2026-12-07 – 2027-12-07 |  | [metro.zip](kerala/kochi/metro.zip) |
 | [Kerala](kerala/README.md) | Kottayam | bus | 1,380 | 2,063 | 9,512 | 2026-11-03 – 2027-11-03 |  | [bus.zip](kerala/kottayam/bus.zip) |
 | [Kerala](kerala/README.md) | Kozhikode | bus | 1,103 | 2,144 | 7,331 | 2026-11-02 – 2027-11-02 |  | [bus.zip](kerala/kozhikode/bus.zip) |
 | [Kerala](kerala/README.md) | Thiruvananthapuram | bus | 3,247 | 2,579 | 26,519 | 2026-11-03 – 2027-11-03 |  | [bus.zip](kerala/thiruvananthapuram/bus.zip) |
 | [Kerala](kerala/README.md) | Thrissur | bus | 1,571 | 2,122 | 11,209 | 2026-11-02 – 2027-11-02 |  | [bus.zip](kerala/thrissur/bus.zip) |
 | [Kerala](kerala/README.md) | Wayanad | bus | 969 | 4,483 | 6,895 | 2026-11-02 – 2027-11-02 |  | [bus.zip](kerala/wayanad/bus.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Bhopal | bus | 32 | 492 | 598 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/bhopal/bus.zip) |
-| [Madhya Pradesh](madhya-pradesh/README.md) | Bhopal Metro (MPMRCL) | metro | 1 | 8 | 124 | 2026-12-04 – 2027-12-04 |  | [metro.zip](madhya-pradesh/bhopal/metro.zip) |
+| [Madhya Pradesh](madhya-pradesh/README.md) | Bhopal Metro (MPMRCL) | metro | 1 | 8 | 124 | 2026-12-07 – 2027-12-07 |  | [metro.zip](madhya-pradesh/bhopal/metro.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Indore | bus | 45 | 919 | 796 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/indore/bus.zip) |
-| [Madhya Pradesh](madhya-pradesh/README.md) | Indore Metro (MPMRCL) | metro | 1 | 16 | 292 | 2026-12-04 – 2027-12-04 |  | [metro.zip](madhya-pradesh/indore/metro.zip) |
+| [Madhya Pradesh](madhya-pradesh/README.md) | Indore Metro (MPMRCL) | metro | 1 | 16 | 292 | 2026-12-07 – 2027-12-07 |  | [metro.zip](madhya-pradesh/indore/metro.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Jabalpur | bus | 43 | 445 | 880 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/jabalpur/bus.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Ujjain | bus | 3 | 26 | 45 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/ujjain/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | MSRTC (Maharashtra State Road Transport Corporation) | bus | 2,800 | 1,050 | 13,497 | 2026-11-21 – 2027-05-20 |  | [bus.zip](maharashtra/msrtc/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | metro | 6 | 86 | 1,365 | 2026-12-04 – 2027-12-04 | ✓ | [metro.zip](maharashtra/mumbai/metro.zip) |
+| [Maharashtra](maharashtra/README.md) | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | metro, monorail | 7 | 110 | 1,367 | 2026-12-07 – 2027-12-07 | ✓ | [metro.zip](maharashtra/mumbai/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai region bus (BEST, TMT, KDMT, VVMT) | bus | 1,609 | 10,279 | 99,080 | 2026-08-19 – 2027-02-15 | ✓ | [bus.zip](maharashtra/mumbai/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran) | rail | 9 | 123 | 3,721 | 2026-12-04 – 2027-12-04 |  | [suburban-rail.zip](maharashtra/mumbai/suburban-rail.zip) |
 | [Maharashtra](maharashtra/README.md) | Nagpur | bus | 900 | 3,896 | 8,619 | 2026-11-03 – 2027-11-03 |  | [bus.zip](maharashtra/nagpur/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | Nagpur Metro (Maha Metro) | metro | 2 | 37 | 1,044 | 2026-12-04 – 2027-12-04 |  | [metro.zip](maharashtra/nagpur/metro.zip) |
+| [Maharashtra](maharashtra/README.md) | Nagpur Metro (Maha Metro) | metro | 2 | 39 | 1,044 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/nagpur/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune (PMPML) | bus | 689 | 7,011 | 9,738 | 2026-11-14 – 2027-05-13 |  | [bus.zip](maharashtra/pune/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 44 | 1,602 | 2026-12-04 – 2027-12-04 |  | [metro.zip](maharashtra/pune/metro.zip) |
+| [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 47 | 1,602 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/pune/metro.zip) |
 | [Manipur](manipur/README.md) | Manipur State Transport (MST) | bus | 2 | 17 | 6 | 2026-11-21 – 2027-05-20 |  | [bus.zip](manipur/mst/bus.zip) |
 | [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 7 | 18 | 18 | 2026-12-05 – 2027-06-03 |  | [bus.zip](mizoram/mst/bus.zip) |
 | [Odisha](odisha/README.md) | OSRTC (Odisha, statewide) | bus |  |  |  | | ✓ | [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |
@@ -97,7 +97,7 @@ changes we made.
 | [Rajasthan](rajasthan/README.md) | Bhilwara (city e-buses, PM e-Bus Sewa) | bus |  |  |  | |  | — |
 | [Rajasthan](rajasthan/README.md) | Bikaner (BCTSL city e-buses, PM e-Bus Sewa) | bus |  |  |  | |  | — |
 | [Rajasthan](rajasthan/README.md) | Jaipur | bus | 60 | 903 | 1,421 | 2026-11-02 – 2027-11-02 |  | [bus.zip](rajasthan/jaipur/bus.zip) |
-| [Rajasthan](rajasthan/README.md) | Jaipur Metro (JMRC) | metro | 1 | 11 | 600 | 2026-12-04 – 2027-12-04 |  | [metro.zip](rajasthan/jaipur/metro.zip) |
+| [Rajasthan](rajasthan/README.md) | Jaipur Metro (JMRC) | metro | 1 | 11 | 600 | 2026-12-07 – 2027-12-07 |  | [metro.zip](rajasthan/jaipur/metro.zip) |
 | [Rajasthan](rajasthan/README.md) | Jodhpur (JBSL city e-buses, PM e-Bus Sewa) | bus |  |  |  | |  | — |
 | [Rajasthan](rajasthan/README.md) | Kota (KBSL city e-buses, PM e-Bus Sewa) | bus |  |  |  | |  | — |
 | [Rajasthan](rajasthan/README.md) | RSRTC (Rajasthan State Road Transport Corporation, intercity) | bus | 1,964 | 2,000 | 96 | 2026-11-21 – 2027-12-31 |  | [bus.zip](rajasthan/rsrtc/bus.zip) |
@@ -105,26 +105,26 @@ changes we made.
 | [Sikkim](sikkim/README.md) | SNT (Sikkim Nationalised Transport) | bus | 10 | 9 | 23 | 2026-11-20 – 2027-05-19 |  | [bus.zip](sikkim/snt/bus.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai MTC | bus | 1,135 | 3,834 | 51,743 | 2026-01-01 – 2027-12-31 | ✓ | [mtc-bus.zip](tamil-nadu/chennai/mtc-bus.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai Metro (CMRL) | metro | 3 | 294 | 749 | 2026-01-01 – 2027-12-31 |  | [metro-cmrl.zip](tamil-nadu/chennai/metro-cmrl.zip) |
-| [Tamil Nadu](tamil-nadu/README.md) | Chennai Metro (CMRL), with the MRTS | metro, rail | 4 | 69 | 568 | 2026-12-04 – 2027-12-04 | ✓ | [metro-india-metro.zip](tamil-nadu/chennai/metro-india-metro.zip) |
+| [Tamil Nadu](tamil-nadu/README.md) | Chennai Metro (CMRL), with the MRTS | metro, rail | 4 | 327 | 1,267 | 2026-12-07 – 2027-12-07 | ✓ | [metro-india-metro.zip](tamil-nadu/chennai/metro-india-metro.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai suburban rail and MRTS (Southern Railway) | rail | 753 | 388 | 756 | 2026-01-01 – 2027-12-31 |  | [suburban-rail-mrts.zip](tamil-nadu/chennai/suburban-rail-mrts.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | TNSTC + SETC intercity (Tamil Nadu state transport) | bus | 940 | 171 | 3,424 | 2026-11-21 – 2027-05-20 |  | [bus.zip](tamil-nadu/tnstc/bus.zip) |
 | [Telangana](telangana/README.md) | Hyderabad (TGSRTC city, official open data) | bus | 1,031 | 5,028 | 44,892 | 2026-02-01 – 2031-02-01 |  | [bus.zip](telangana/hyderabad/bus.zip) |
-| [Telangana](telangana/README.md) | Hyderabad Metro (L&T Metro Rail) | metro | 3 | 57 | 2,758 | 2026-12-04 – 2027-12-04 | ✓ | [metro.zip](telangana/hyderabad/metro.zip) |
+| [Telangana](telangana/README.md) | Hyderabad Metro (L&T Metro Rail) | metro | 3 | 63 | 2,758 | 2026-12-07 – 2027-12-07 | ✓ | [metro.zip](telangana/hyderabad/metro.zip) |
 | [Telangana](telangana/README.md) | TGSRTC (Telangana, statewide) | bus | 7,881 | 14,811 | 56,977 | 2026-09-01 – 2031-09-01 | ✓ | [tgsrtc.zip](telangana/tgsrtc.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Agra | bus | 44 | 384 | 451 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/agra/bus.zip) |
-| [Uttar Pradesh](uttar-pradesh/README.md) | Agra Metro (UPMRC) | metro | 1 | 6 | 22 | 2026-12-04 – 2027-12-04 |  | [metro.zip](uttar-pradesh/agra/metro.zip) |
+| [Uttar Pradesh](uttar-pradesh/README.md) | Agra Metro (UPMRC) | metro | 1 | 6 | 22 | 2026-12-07 – 2027-12-07 |  | [metro.zip](uttar-pradesh/agra/metro.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Ayodhya | bus | 10 | 123 | 150 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/ayodhya/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Bareilly | bus | 6 | 125 | 70 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/bareilly/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Ghaziabad | bus | 32 | 224 | 471 | 2026-10-01 – 2027-10-01 |  | [bus.zip](uttar-pradesh/ghaziabad/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Gorakhpur | bus | 8 | 155 | 60 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/gorakhpur/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Jhansi | bus | 21 | 82 | 260 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/jhansi/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Kanpur | bus | 30 | 752 | 328 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/kanpur/bus.zip) |
-| [Uttar Pradesh](uttar-pradesh/README.md) | Kanpur Metro (UPMRC) | metro | 1 | 14 | 26 | 2026-12-04 – 2027-12-04 |  | [metro.zip](uttar-pradesh/kanpur/metro.zip) |
+| [Uttar Pradesh](uttar-pradesh/README.md) | Kanpur Metro (UPMRC) | metro | 1 | 14 | 26 | 2026-12-07 – 2027-12-07 |  | [metro.zip](uttar-pradesh/kanpur/metro.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Lucknow | bus | 32 | 707 | 444 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/lucknow/bus.zip) |
-| [Uttar Pradesh](uttar-pradesh/README.md) | Lucknow Metro (UPMRC) | metro | 1 | 21 | 22 | 2026-12-04 – 2027-12-04 |  | [metro.zip](uttar-pradesh/lucknow/metro.zip) |
+| [Uttar Pradesh](uttar-pradesh/README.md) | Lucknow Metro (UPMRC) | metro | 1 | 21 | 22 | 2026-12-07 – 2027-12-07 |  | [metro.zip](uttar-pradesh/lucknow/metro.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Mathura | bus | 24 | 220 | 302 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/mathura/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Meerut | bus | 28 | 260 | 293 | 2026-10-01 – 2027-10-01 |  | [bus.zip](uttar-pradesh/meerut/bus.zip) |
-| [Uttar Pradesh](uttar-pradesh/README.md) | Meerut Metro (NCRTC) | metro | 1 | 12 | 30 | 2026-12-04 – 2027-12-04 |  | [metro.zip](uttar-pradesh/meerut/metro.zip) |
+| [Uttar Pradesh](uttar-pradesh/README.md) | Meerut Metro (NCRTC) | metro | 1 | 12 | 30 | 2026-12-07 – 2027-12-07 |  | [metro.zip](uttar-pradesh/meerut/metro.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Noida | bus | 24 | 34 | 330 | 2026-10-01 – 2027-10-01 |  | [bus.zip](uttar-pradesh/noida/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | Prayagraj | bus | 15 | 238 | 115 | 2026-11-02 – 2027-11-02 |  | [bus.zip](uttar-pradesh/prayagraj/bus.zip) |
 | [Uttar Pradesh](uttar-pradesh/README.md) | UPSRTC (Uttar Pradesh State Road Transport Corporation, intercity) | bus | 7,230 | 7,936 | 50,789 | 2026-11-21 – 2027-12-31 |  | [bus.zip](uttar-pradesh/upsrtc/bus.zip) |
@@ -133,7 +133,7 @@ changes we made.
 | [West Bengal](west-bengal/README.md) | Kolkata (bus, metro, suburban rail, ferry) | bus, ferry, metro, rail | 2,449 | 9,208 | 6,646 | 2026-11-01 – 2027-10-31 |  | [all-modes.zip](west-bengal/kolkata/all-modes.zip) |
 | [West Bengal](west-bengal/README.md) | Kolkata Hooghly ferries | ferry | 20 | 30 | 40 | 2026-11-01 – 2027-10-31 |  | [ferry.zip](west-bengal/kolkata/ferry.zip) |
 | [West Bengal](west-bengal/README.md) | Kolkata Metro | metro | 5 | 55 | 1,704 | 2026-11-01 – 2027-10-31 |  | [metro.zip](west-bengal/kolkata/metro.zip) |
-| [West Bengal](west-bengal/README.md) | Kolkata Metro (Metro Railway, KMRCL) | metro | 5 | 55 | 1,669 | 2026-12-04 – 2027-12-04 |  | [metro-india-metro.zip](west-bengal/kolkata/metro-india-metro.zip) |
+| [West Bengal](west-bengal/README.md) | Kolkata Metro (Metro Railway, KMRCL) | metro | 5 | 59 | 1,669 | 2026-12-07 – 2027-12-07 |  | [metro-india-metro.zip](west-bengal/kolkata/metro-india-metro.zip) |
 | [West Bengal](west-bengal/README.md) | Kolkata suburban rail (Eastern and South Eastern Railway) | rail | 25 | 406 | 2,460 | 2026-11-01 – 2027-10-31 |  | [suburban-rail.zip](west-bengal/kolkata/suburban-rail.zip) |
 | [West Bengal](west-bengal/README.md) | WBTC (West Bengal Transport Corporation) | bus | 50 | 51 | 242 | 2026-11-21 – 2027-05-20 |  | [bus.zip](west-bengal/wbtc/bus.zip) |
 
