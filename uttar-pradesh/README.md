@@ -43,7 +43,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `e8c4d395b6af0b040c0036719cdcfe90489523563bfb3a02584cc512becf76ea` |
+| sha256 | `d28dec0b86019cf8ce4494a02108431527f51d2606f098036859935478f0f595` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
@@ -210,7 +210,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `f462b72bcc69a00b0745e3367ec1bc4be14a36e40344b7a6fe0e7cbf2b5a1077` |
+| sha256 | `98a0b1572758114be58fb8525dea1200ebaa0ca379dbd662217d82ac3fc9f93e` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
@@ -260,7 +260,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `df62c38427a15c51963d032556351da10f7b830496cf1baf1656af3e53ebd28e` |
+| sha256 | `c30d83a281ca15be4e69fc7f1eb3e2de3895e7814847172f7397cab4cac4c5bd` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 
@@ -334,7 +334,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `frequencies.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Source | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) |
 | Licence | ODbL (stations and track from OpenStreetMap) |
-| sha256 | `cab168e5b1d267a40bfe6fe8a33439394744768f1bdddac217fa323179e607e5` |
+| sha256 | `26ba80e9b73bed18829296e88ea9dc8606ecd4ca6e8253280d62c979044fd467` |
 
 > Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations.
 

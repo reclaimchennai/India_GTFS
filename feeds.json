@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:21:43Z",
+ "generated": "2026-12-07T10:43:12Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -395,8 +395,8 @@
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 92 -> 44 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 3447,
-   "sha256": "355711e415e08a85504d851a55f377ed21aec56ff9463aadb174240ba2a2a485"
+   "bytes": 3449,
+   "sha256": "1c0c189da1a1c927a264a47021a771d00754ab58a647dfb1f1444a07db161bd5"
   },
   {
    "id": "tricity",
@@ -598,8 +598,8 @@
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 7,640 -> 3,662 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 555843,
-   "sha256": "c3756fbdacb2002c277231fb369f3120ac1af291a57bea98b70b4c82289a002a",
+   "bytes": 555571,
+   "sha256": "80ae0c4905e4f06c6ee1e61cb3583eca6c1811d6ddfef63e12c854efa15c76e3",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/delhi/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/delhi/status.json"
@@ -3653,8 +3653,8 @@
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 5,526 -> 3,069 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 213812,
-   "sha256": "e9dcbf46210ce5bf25694063159a82b3bebb1ee653db6709327d73b0d2e2a845",
+   "bytes": 213788,
+   "sha256": "ff6be66e4d16eb45b0f4b4087542702907f7632cf084f2d8b03525c94137835d",
    "realtime": {
     "service_alerts": "https://metro.reclaim.city/rt/chennai/service_alerts.pb",
     "service_alerts_status": "https://metro.reclaim.city/rt/chennai/status.json"
@@ -4056,7 +4056,7 @@
    ],
    "routes_without_timetable": null,
    "bytes": 4670,
-   "sha256": "e8c4d395b6af0b040c0036719cdcfe90489523563bfb3a02584cc512becf76ea"
+   "sha256": "d28dec0b86019cf8ce4494a02108431527f51d2606f098036859935478f0f595"
   },
   {
    "id": "ayodhya",
@@ -4386,7 +4386,7 @@
    ],
    "routes_without_timetable": null,
    "bytes": 7359,
-   "sha256": "f462b72bcc69a00b0745e3367ec1bc4be14a36e40344b7a6fe0e7cbf2b5a1077"
+   "sha256": "98a0b1572758114be58fb8525dea1200ebaa0ca379dbd662217d82ac3fc9f93e"
   },
   {
    "id": "lucknow",
@@ -4485,7 +4485,7 @@
    ],
    "routes_without_timetable": null,
    "bytes": 9842,
-   "sha256": "df62c38427a15c51963d032556351da10f7b830496cf1baf1656af3e53ebd28e"
+   "sha256": "c30d83a281ca15be4e69fc7f1eb3e2de3895e7814847172f7397cab4cac4c5bd"
   },
   {
    "id": "mathura",
@@ -4628,8 +4628,8 @@
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 332 -> 146 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 6976,
-   "sha256": "cab168e5b1d267a40bfe6fe8a33439394744768f1bdddac217fa323179e607e5"
+   "bytes": 8240,
+   "sha256": "26ba80e9b73bed18829296e88ea9dc8606ecd4ca6e8253280d62c979044fd467"
   },
   {
    "id": "noida",
