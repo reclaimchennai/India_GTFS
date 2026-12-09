@@ -1,6 +1,6 @@
 {
  "about": "Mizoram State Transport (MST) and Aizawl city line buses: routes, timings, route changes and fares over time, read by hand from the Mizoram Transport Department's own publications on transport.mizoram.gov.in (posts archive 2017-2026, the 'MST Bus services' page and its Wayback Machine captures). Only route, time, km, fare and vehicle-number columns are copied: the sheets and annexures also name drivers, conductors and line-bus owners with phone numbers, and none of that is kept. Weekdays: the orders use Mizo day names (Thawhtanni Mon, Thawhlehni Tue, Ningani Thu, Zirtawp Fri).",
- "read": "2026-12-07",
+ "read": "2026-12-09",
  "sources": {
   "posts": "https://transport.mizoram.gov.in/posts?year=YYYY&month=Month",
   "mst_page": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -881,6 +881,77 @@
    ],
    "note": "Dated 7 December 2026, ref No. D.31013/1/2023-JDT(OP)MST. The ON-HIRE table is empty. Rows are listed in printed order (the 02:00PM Sairang row is printed after the 04:00PM one).",
    "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/e690578dff600fcaa8847ccf54095fba/1796667128643.png"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "W-0728"
+    },
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "note": "Dated Aizawl 8th December, 2026, for Wednesday 9th December 2026. ON-HIRE table is empty. Edge of another sheet visible at top of photo, not transcribed.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/243ab3dcfe3543c558609fa74c5a734f/1796727425671.png"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "T-0193"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "W-0719"
+    },
+    {
+     "to": "N. Hlimen",
+     "dep": "06:00",
+     "km": 105,
+     "veh": "N-1437"
+    },
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    }
+   ],
+   "hire": [
+    {
+     "to": "Serkhan/Hmuifang",
+     "dep": "06:00",
+     "km": 85
+    }
+   ],
+   "note": "Sheet dated 8 December 2026 for 10 December 2026 (Thursday). The on-hire run is printed as 1 day. The Lunglei row's HSD column reads 'LLI' instead of a number.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/49386997e6e31ee8f67fa06c8ae605be/1796727438786.png"
   }
  ],
  "aizawl_line_bus": [
