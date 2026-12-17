@@ -2,7 +2,7 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,395 routes, 221,502 stops and 761,102 trips, with shapes on almost every trip.
+ferries. Together they hold 79,380 routes, 221,499 stops and 761,964 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -103,7 +103,7 @@ changes we made.
 | [Rajasthan](rajasthan/README.md) | RSRTC (Rajasthan State Road Transport Corporation, intercity) | bus | 1,964 | 2,000 | 96 | 2026-11-21 – 2027-12-31 |  | [bus.zip](rajasthan/rsrtc/bus.zip) |
 | [Rajasthan](rajasthan/README.md) | Udaipur | bus | 28 | 243 | 303 | 2026-11-02 – 2027-11-02 |  | [bus.zip](rajasthan/udaipur/bus.zip) |
 | [Sikkim](sikkim/README.md) | SNT (Sikkim Nationalised Transport) | bus | 10 | 9 | 23 | 2026-11-20 – 2027-05-19 |  | [bus.zip](sikkim/snt/bus.zip) |
-| [Tamil Nadu](tamil-nadu/README.md) | Chennai MTC | bus | 1,135 | 3,834 | 51,743 | 2026-01-01 – 2027-12-31 | ✓ | [mtc-bus.zip](tamil-nadu/chennai/mtc-bus.zip) |
+| [Tamil Nadu](tamil-nadu/README.md) | Chennai MTC | bus | 1,120 | 3,831 | 52,605 | 2026-01-01 – 2027-12-31 | ✓ | [mtc-bus.zip](tamil-nadu/chennai/mtc-bus.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai Metro (CMRL) | metro | 3 | 294 | 749 | 2026-01-01 – 2027-12-31 |  | [metro-cmrl.zip](tamil-nadu/chennai/metro-cmrl.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai Metro (CMRL), with the MRTS | metro, rail | 4 | 327 | 1,267 | 2026-12-07 – 2027-12-07 | ✓ | [metro-india-metro.zip](tamil-nadu/chennai/metro-india-metro.zip) |
 | [Tamil Nadu](tamil-nadu/README.md) | Chennai suburban rail and MRTS (Southern Railway) | rail | 753 | 388 | 756 | 2026-01-01 – 2027-12-31 |  | [suburban-rail-mrts.zip](tamil-nadu/chennai/suburban-rail-mrts.zip) |
