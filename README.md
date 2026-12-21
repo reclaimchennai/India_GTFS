@@ -2,7 +2,7 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,380 routes, 221,499 stops and 761,964 trips, with shapes on almost every trip.
+ferries. Together they hold 79,379 routes, 221,491 stops and 761,962 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -88,7 +88,7 @@ changes we made.
 | [Maharashtra](maharashtra/README.md) | Pune (PMPML) | bus | 689 | 7,011 | 9,738 | 2026-11-14 – 2027-05-13 |  | [bus.zip](maharashtra/pune/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 47 | 1,602 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/pune/metro.zip) |
 | [Manipur](manipur/README.md) | Manipur State Transport (MST) | bus | 2 | 17 | 6 | 2026-11-21 – 2027-05-20 |  | [bus.zip](manipur/mst/bus.zip) |
-| [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 7 | 18 | 18 | 2026-12-19 – 2027-06-17 |  | [bus.zip](mizoram/mst/bus.zip) |
+| [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 6 | 10 | 16 | 2026-12-22 – 2027-06-20 |  | [bus.zip](mizoram/mst/bus.zip) |
 | [Odisha](odisha/README.md) | OSRTC (Odisha, statewide) | bus |  |  |  | | ✓ | [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |
 | [Odisha](odisha/README.md) | Rourkela | bus | 160 | 1,081 | 1,042 | 2026-11-02 – 2027-11-02 |  | [bus.zip](odisha/rourkela/bus.zip) |
 | [Punjab](punjab/README.md) | Amritsar | bus |  |  |  | |  | — |

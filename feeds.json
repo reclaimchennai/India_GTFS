@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:19:44Z",
+ "generated": "2026-12-21T19:18:39Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -2990,11 +2990,11 @@
    "agencies": [
     "Mizoram State Transport"
    ],
-   "routes": 7,
-   "stops": 18,
-   "trips": 18,
-   "shapes": 10,
-   "trips_with_shape": 18,
+   "routes": 6,
+   "stops": 10,
+   "trips": 16,
+   "shapes": 8,
+   "trips_with_shape": 16,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3005,8 +3005,8 @@
     "stops.txt",
     "trips.txt"
    ],
-   "service_start": "20261219",
-   "service_end": "20270617",
+   "service_start": "20261222",
+   "service_end": "20270620",
    "source": {
     "name": "Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)",
     "url": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -3018,8 +3018,8 @@
     "packaging: files at the zip root, GTFS reference files only"
    ],
    "routes_without_timetable": null,
-   "bytes": 138557,
-   "sha256": "bbeb6e3cf32037b7eb40ee3d0b6308214de698391e37830eae3240ee494a05e2"
+   "bytes": 98485,
+   "sha256": "fb1a688e0f8a466c1cb67d4457ccab2aebd633f60cb5b7120ead6d9fccf49c86"
   },
   {
    "id": "rourkela",
