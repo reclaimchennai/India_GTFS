@@ -277,8 +277,10 @@ We republish each source unchanged except for the fixes below. Every fix applied
   - **Kolkata Metro** times at later stations are estimated from distance.
   - **Indian Railways** has one trip per train number.
 - **Suburban rail:**
-  - **Mumbai** comes from the railways' working timetables, as collected by Rush Hour (Western Railway Feb 2026,
-    Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025).
+  - **Mumbai** was taken down on 22 Dec 2026. Its times and station positions came from Rush Hour's database, which is
+    exported from the m-Indicator app, not from the railways' timetables as this page said
+    ([#5](https://github.com/reclaimchennai/India_GTFS/issues/5)). It is being rebuilt from the Western and Central
+    Railway timetables and OpenStreetMap.
   - **Delhi** and **Kolkata** are cut from the national Indian Railways GTFS.
   - **Chennai**, including the MRTS, is from the Chennai One / CUMTA feed.
   - **Mumbai Metro and Monorail** have no GTFS yet.

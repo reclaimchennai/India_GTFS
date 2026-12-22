@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:19:45Z",
+ "generated": "2026-12-21T19:18:39Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -2691,53 +2691,6 @@
    }
   },
   {
-   "id": "mumbai-suburban",
-   "name": "Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)",
-   "state": "Maharashtra",
-   "path": "maharashtra/mumbai/suburban-rail.zip",
-   "download": "https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/maharashtra/mumbai/suburban-rail.zip",
-   "mirror": "https://maps.reclaim.city/gtfs/mumbai-suburban.zip",
-   "map": null,
-   "modes": [
-    "rail"
-   ],
-   "agencies": [
-    "Western Railway and Central Railway (Mumbai Suburban)"
-   ],
-   "routes": 9,
-   "stops": 123,
-   "trips": 3721,
-   "shapes": 208,
-   "trips_with_shape": 3721,
-   "files": [
-    "agency.txt",
-    "calendar.txt",
-    "feed_info.txt",
-    "routes.txt",
-    "shapes.txt",
-    "stop_times.txt",
-    "stops.txt",
-    "translations.txt",
-    "trips.txt"
-   ],
-   "service_start": "20261204",
-   "service_end": "20271204",
-   "source": {
-    "name": "Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py",
-    "url": "https://git.sr.ht/~sphericalkat/rush-hour",
-    "licence": "MIT"
-   },
-   "note": null,
-   "changes": [
-    "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 138,760 -> 14,409 shape points",
-    "feed_info.txt added (none in the source)"
-   ],
-   "routes_without_timetable": null,
-   "bytes": 459466,
-   "sha256": "364c152ab8d329056bbbc7c582a5d96ba8e2705dd7396aecbd8b65362170f039"
-  },
-  {
    "id": "nagpur",
    "name": "Nagpur",
    "state": "Maharashtra",
@@ -2990,11 +2943,11 @@
    "agencies": [
     "Mizoram State Transport"
    ],
-   "routes": 7,
-   "stops": 18,
-   "trips": 18,
-   "shapes": 10,
-   "trips_with_shape": 18,
+   "routes": 6,
+   "stops": 10,
+   "trips": 16,
+   "shapes": 8,
+   "trips_with_shape": 16,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3005,8 +2958,8 @@
     "stops.txt",
     "trips.txt"
    ],
-   "service_start": "20261211",
-   "service_end": "20270609",
+   "service_start": "20261222",
+   "service_end": "20270620",
    "source": {
     "name": "Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)",
     "url": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -3018,8 +2971,8 @@
     "packaging: files at the zip root, GTFS reference files only"
    ],
    "routes_without_timetable": null,
-   "bytes": 138541,
-   "sha256": "772076bb86d1b8306d59d9d30a3e1cbac247ac9d781d1e5ffe8e91549e48212c"
+   "bytes": 98485,
+   "sha256": "fb1a688e0f8a466c1cb67d4457ccab2aebd633f60cb5b7120ead6d9fccf49c86"
   },
   {
    "id": "rourkela",
@@ -3674,11 +3627,11 @@
    "agencies": [
     "Metropolitan Transport Corporation (Chennai)"
    ],
-   "routes": 1135,
-   "stops": 3834,
-   "trips": 51743,
-   "shapes": 4430,
-   "trips_with_shape": 51743,
+   "routes": 1120,
+   "stops": 3831,
+   "trips": 52605,
+   "shapes": 4379,
+   "trips_with_shape": 52605,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3699,11 +3652,11 @@
    "note": null,
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,018,795 -> 562,925 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,007,889 -> 555,374 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 14500760,
-   "sha256": "7f0ab891de62bf1ab0829b08634b4e1257a3fc60a50a68338ecf015e07e384f8",
+   "bytes": 14442829,
+   "sha256": "0a32158fcb6c2d3bdc4f54da58b86521ceb7f324dcc86995c7dce01dc0fec54c",
    "realtime": {
     "vehicle_positions": "https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb",
     "trip_updates": "https://maps.reclaim.city/mapsv2/rt/trip_updates.pb",

@@ -1,6 +1,6 @@
 # Maharashtra
 
-Feeds in this folder: 8. Back to the [repository README](../README.md).
+Feeds in this folder: 7. Back to the [repository README](../README.md).
 
 ## MSRTC (Maharashtra State Road Transport Corporation)
 
@@ -73,28 +73,6 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 2,132 -> 1,207 shape points
-
-## Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)
-
-| | |
-|---|---|
-| Feed id | `mumbai-suburban` |
-| Download | [mumbai/suburban-rail.zip](mumbai/suburban-rail.zip) (0.4 MB), mirror <https://maps.reclaim.city/gtfs/mumbai-suburban.zip> |
-| Modes | rail |
-| Agencies | Western Railway and Central Railway (Mumbai Suburban) |
-| Routes / stops / trips | 9 / 123 / 3,721 |
-| Trips with a shape | 3,721 (208 shapes) |
-| Service | 2026-12-04 to 2027-12-04 |
-| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
-| Source | [Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py](https://git.sr.ht/~sphericalkat/rush-hour) |
-| Licence | MIT |
-| sha256 | `364c152ab8d329056bbbc7c582a5d96ba8e2705dd7396aecbd8b65362170f039` |
-
-Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
-
-- packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 138,760 -> 14,409 shape points
-- feed_info.txt added (none in the source)
 
 ## Nagpur
 
