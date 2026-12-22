@@ -2691,53 +2691,6 @@
    }
   },
   {
-   "id": "mumbai-suburban",
-   "name": "Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran)",
-   "state": "Maharashtra",
-   "path": "maharashtra/mumbai/suburban-rail.zip",
-   "download": "https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/maharashtra/mumbai/suburban-rail.zip",
-   "mirror": "https://maps.reclaim.city/gtfs/mumbai-suburban.zip",
-   "map": null,
-   "modes": [
-    "rail"
-   ],
-   "agencies": [
-    "Western Railway and Central Railway (Mumbai Suburban)"
-   ],
-   "routes": 9,
-   "stops": 123,
-   "trips": 3721,
-   "shapes": 208,
-   "trips_with_shape": 3721,
-   "files": [
-    "agency.txt",
-    "calendar.txt",
-    "feed_info.txt",
-    "routes.txt",
-    "shapes.txt",
-    "stop_times.txt",
-    "stops.txt",
-    "translations.txt",
-    "trips.txt"
-   ],
-   "service_start": "20261204",
-   "service_end": "20271204",
-   "source": {
-    "name": "Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py",
-    "url": "https://git.sr.ht/~sphericalkat/rush-hour",
-    "licence": "MIT"
-   },
-   "note": null,
-   "changes": [
-    "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 138,760 -> 14,409 shape points",
-    "feed_info.txt added (none in the source)"
-   ],
-   "routes_without_timetable": null,
-   "bytes": 459466,
-   "sha256": "364c152ab8d329056bbbc7c582a5d96ba8e2705dd7396aecbd8b65362170f039"
-  },
-  {
    "id": "nagpur",
    "name": "Nagpur",
    "state": "Maharashtra",

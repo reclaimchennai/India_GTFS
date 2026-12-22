@@ -1,8 +1,8 @@
 # India_GTFS
 
-Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
+Public transit for India in [GTFS](https://gtfs.org/): **102 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,379 routes, 221,491 stops and 761,962 trips, with shapes on almost every trip.
+ferries. Together they hold 79,370 routes, 221,368 stops and 758,241 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -82,7 +82,6 @@ changes we made.
 | [Maharashtra](maharashtra/README.md) | MSRTC (Maharashtra State Road Transport Corporation) | bus | 2,800 | 1,050 | 13,497 | 2026-11-21 – 2027-05-20 |  | [bus.zip](maharashtra/msrtc/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | metro, monorail | 7 | 110 | 1,367 | 2026-12-07 – 2027-12-07 | ✓ | [metro.zip](maharashtra/mumbai/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai region bus (BEST, TMT, KDMT, VVMT) | bus | 1,609 | 10,279 | 99,080 | 2026-08-19 – 2027-02-15 | ✓ | [bus.zip](maharashtra/mumbai/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran) | rail | 9 | 123 | 3,721 | 2026-12-04 – 2027-12-04 |  | [suburban-rail.zip](maharashtra/mumbai/suburban-rail.zip) |
 | [Maharashtra](maharashtra/README.md) | Nagpur | bus | 900 | 3,896 | 8,619 | 2026-11-03 – 2027-11-03 |  | [bus.zip](maharashtra/nagpur/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Nagpur Metro (Maha Metro) | metro | 2 | 39 | 1,044 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/nagpur/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune (PMPML) | bus | 689 | 7,011 | 9,738 | 2026-11-14 – 2027-05-13 |  | [bus.zip](maharashtra/pune/bus.zip) |
@@ -320,8 +319,10 @@ We republish each source unchanged except for the fixes below. Every fix applied
   - **Kolkata Metro** times at later stations are estimated from distance.
   - **Indian Railways** has one trip per train number.
 - **Suburban rail:**
-  - **Mumbai** comes from the railways' working timetables, as collected by Rush Hour (Western Railway Feb 2026,
-    Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025).
+  - **Mumbai** was taken down on 22 Dec 2026. Its times and station positions came from Rush Hour's database, which is
+    exported from the m-Indicator app, not from the railways' timetables as this page said
+    ([#5](https://github.com/reclaimchennai/India_GTFS/issues/5)). It is being rebuilt from the Western and Central
+    Railway timetables and OpenStreetMap.
   - **Delhi** and **Kolkata** are cut from the national Indian Railways GTFS.
   - **Chennai**, including the MRTS, is from the Chennai One / CUMTA feed.
   - **Mumbai Metro and Monorail** have no GTFS yet.
@@ -391,7 +392,6 @@ is. Check each source before commercial use.
 | MSRTC (Maharashtra State Road Transport Corporation) | [MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)](https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx) | none stated |
 | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
 | Mumbai region bus (BEST, TMT, KDMT, VVMT) | [croyla/mumbai-gtfs (BLRTransit)](https://github.com/croyla/mumbai-gtfs) | MIT-0 |
-| Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Uran) | [Rush Hour's Mumbai timetable (railway working timetables: WR Feb 2026, Harbour Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025), via India Metro's suburban map; built by tools/suburban_gtfs.py](https://git.sr.ht/~sphericalkat/rush-hour) | MIT |
 | Nagpur | [Chalo's public scheduler (production.zophop.com), every route and stop, trips from 48 half-hourly sweeps of one Monday (Nov 2026), built into GTFS by reclaim.city](https://chalo.com/) | none stated |
 | Nagpur Metro (Maha Metro) | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
 | Pune (PMPML) | [croyla/pmpml-gtfs](https://github.com/croyla/pmpml-gtfs) | MIT-0 |
