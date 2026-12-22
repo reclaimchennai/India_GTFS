@@ -96,6 +96,7 @@ static feeds are the ids the maps and the live feeds use. The full API reference
 - [Using the feeds](#using-the-feeds)
 - [The catalog: feeds.json](#the-catalog-feedsjson)
 - [Live feeds (GTFS-Realtime)](#live-feeds-gtfs-realtime)
+  - [Terms for live data](#terms-for-live-data)
 - [Standards and validation](#standards-and-validation)
 - [What we change, and why](#what-we-change-and-why)
 - [Limitations](#limitations)
@@ -232,6 +233,20 @@ GET https://metro.reclaim.city/rt/<city>/status.json           {{"network", "fee
 
 The header `timestamp` is when the newest notice source was last read. There are no vehicle positions or trip updates
 for the metros: no operator publishes train positions.
+
+### Terms for live data
+
+These terms cover this service: the live feeds above and the bus speeds in the
+[traffic API](https://api.reclaim.city/docs/#traffic).
+
+- **Use** is free, including in commercial apps.
+- **Polling:** one poll every 15–30 s from your server, cached for your own users. Open an issue before any heavier use.
+- **Credit** the operator and reclaim.city, with a link: "Live bus data: BMTC, via reclaim.city".
+- **Bus speeds** in the traffic API are measured by reclaim.city and are under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may save and republish them with credit.
+- **Raw positions and police alerts** belong to the operators and the police, and are not licensed here on their behalf.
+  Ask them whether you need permission, above all before storing, republishing or selling the data.
+- **No guarantee:** a feed can change or stop without notice.
 
 ## Standards and validation
 
