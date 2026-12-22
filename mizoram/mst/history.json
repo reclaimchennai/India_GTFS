@@ -1,6 +1,6 @@
 {
  "about": "Mizoram State Transport (MST) and Aizawl city line buses: routes, timings, route changes and fares over time, read by hand from the Mizoram Transport Department's own publications on transport.mizoram.gov.in (posts archive 2017-2026, the 'MST Bus services' page and its Wayback Machine captures). Only route, time, km, fare and vehicle-number columns are copied: the sheets and annexures also name drivers, conductors and line-bus owners with phone numbers, and none of that is kept. Weekdays: the orders use Mizo day names (Thawhtanni Mon, Thawhlehni Tue, Ningani Thu, Zirtawp Fri).",
- "read": "2026-12-11",
+ "read": "2026-12-21",
  "sources": {
   "posts": "https://transport.mizoram.gov.in/posts?year=YYYY&month=Month",
   "mst_page": "https://transport.mizoram.gov.in/page/mst-bus-services",
@@ -1111,6 +1111,318 @@
    ],
    "note": "The heading was printed as 7th December, 2026 (MONDAY) and corrected by hand to 14th. 14 December 2026 is a Monday. The issue date was likewise corrected by hand from 4th to 11th December, 2026.",
    "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/4a872ac6d1044068b90ccd34d057f8cc/1796997451703.png"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "T-0193"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "N-7998"
+    },
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "14:00",
+     "km": 27,
+     "veh": "N-7999"
+    }
+   ],
+   "hire": [
+    {
+     "to": "Sawleng",
+     "dep": "06:00",
+     "km": 114
+    },
+    {
+     "to": "Falkawn",
+     "dep": "09:00",
+     "km": 35
+    }
+   ],
+   "note": "Sheet dated Aizawl 14th December 2026, for Tuesday 15th December 2026. The on-hire destination is printed 'Falkawn' at 35 km. This is the Falkawn village near Aizawl, not Farkawn, so the printed spelling is kept. The on-hire rows also give days (Sawleng 2, Falkawn 1). The HSD cell for the Lunglei row is printed 'LLI'.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/67f55e3c18f5a3dc818a409b1f8d3f6a/1797277818763.png"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "T-0193"
+    },
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    }
+   ],
+   "hire": [
+    {
+     "to": "Sawleng",
+     "dep": "10:00",
+     "km": 114
+    }
+   ],
+   "note": "Saturday. Sheet No. D.31013/1/2023-JDT(OP)MST dated Aizawl 18th December, 2026. On-hire run to Sawleng is for 1 day.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/161e5c8bbcc702cadf4cd4f123483d0f/1797622790753.png"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    }
+   ],
+   "note": "Sunday. The on-hire table for this date is empty.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/161e5c8bbcc702cadf4cd4f123483d0f/1797622790753.png"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "V-8209"
+    },
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "T-0195"
+    },
+    {
+     "to": "Marpara",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "W-8208"
+    },
+    {
+     "to": "Marpara",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "N-1438"
+    },
+    {
+     "to": "Marpara",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "W-0727"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "N-7998"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "T-0194"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "N-1437"
+    },
+    {
+     "to": "Mimbung",
+     "dep": "06:00",
+     "km": 202,
+     "veh": "V-8211"
+    },
+    {
+     "to": "Farkawn",
+     "dep": "06:00",
+     "km": 267,
+     "veh": "W-0726"
+    },
+    {
+     "to": "Farkawn",
+     "dep": "06:00",
+     "km": 267,
+     "veh": "W-0728"
+    },
+    {
+     "to": "N. Hlimen",
+     "dep": "06:00",
+     "km": 105,
+     "veh": "W-0724"
+    },
+    {
+     "to": "N. Hlimen",
+     "dep": "06:00",
+     "km": 105,
+     "veh": "AF-7007"
+    },
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    }
+   ],
+   "note": "Heading: Daily Detailment Sheet as on 21st December, 2026 (Monday). Destinations printed with service letters (Lunglei A-B, Marpara A-C, Mimbung A-D, Farkawn A-B, N-Hlimen A-B), dropped here. ON-HIRE table is empty. No further dated block on the page.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/1557af0456d81f2ad820b35402a91b4b/1797622800809.png"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "regular": [
+    {
+     "to": "Lunglei",
+     "dep": "06:00",
+     "km": 168,
+     "veh": "N-1436"
+    },
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0721"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0721"
+    }
+   ],
+   "note": "Lunglei row HSD column reads 'LLI' instead of a fuel quantity.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/639b7e33203a7b84660c3b284ca0c111/1797877643810.png"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "hire": [
+    {
+     "to": "Chamdurtlang",
+     "dep": "05:00",
+     "km": 390
+    }
+   ],
+   "note": "ON-HIRE block is printed directly under the 23rd December sheet, so it is assigned to that date. The hire is for 2 days.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/639b7e33203a7b84660c3b284ca0c111/1797877643810.png"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "note": "First Sairang departure is printed as 05:00AM (other days mostly 07:00AM); kept as printed.",
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/639b7e33203a7b84660c3b284ca0c111/1797877643810.png"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "07:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/639b7e33203a7b84660c3b284ca0c111/1797877643810.png"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "regular": [
+    {
+     "to": "Sairang",
+     "dep": "05:00",
+     "km": 27,
+     "veh": "W-0722"
+    },
+    {
+     "to": "Sairang",
+     "dep": "16:00",
+     "km": 27,
+     "veh": "W-0722"
+    }
+   ],
+   "url": "https://transport.mizoram.gov.in/uploads/attachments/2026/12/639b7e33203a7b84660c3b284ca0c111/1797877643810.png"
   }
  ],
  "aizawl_line_bus": [
