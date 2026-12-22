@@ -1,6 +1,6 @@
 # Maharashtra
 
-Feeds in this folder: 7. Back to the [repository README](../README.md).
+Feeds in this folder: 8. Back to the [repository README](../README.md).
 
 ## MSRTC (Maharashtra State Road Transport Corporation)
 
@@ -73,6 +73,27 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 2,132 -> 1,207 shape points
+
+## Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Port)
+
+| | |
+|---|---|
+| Feed id | `mumbai-suburban` |
+| Download | [mumbai/suburban-rail.zip](mumbai/suburban-rail.zip) (0.9 MB), mirror <https://maps.reclaim.city/gtfs/mumbai-suburban.zip> |
+| Modes | rail |
+| Agencies | Central Railway, Western Railway |
+| Routes / stops / trips | 8 / 124 / 3,255 |
+| Trips with a shape | 3,255 (362 shapes) |
+| Service | 2026-11-28 to 2027-05-31 |
+| Files | `agency.txt`, `areas.txt`, `attributions.txt`, `calendar.txt`, `calendar_dates.txt`, `fare_leg_join_rules.txt`, `fare_leg_rules.txt`, `fare_media.txt`, `fare_products.txt`, `feed_info.txt`, `networks.txt`, `rider_categories.txt`, `route_networks.txt`, `routes.txt`, `shapes.txt`, `stop_areas.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
+| Source | [TracksideTransport's community feed, from the railways' public time tables (WR Sep 2026, Harbour May 2026, Central main line Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025) and OpenStreetMap; Sunday running corrected by tools/mumbai_suburban.py](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS) |
+| Licence | ODbL 1.0 |
+| sha256 | `f9b084443986120f0289a45f504fad540f15166005be3c01fe7a19bea7c05ffc` |
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 40,751 -> 39,416 shape points
 
 ## Nagpur
 

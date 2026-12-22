@@ -7,7 +7,7 @@ Every train of the map's timetable becomes a GTFS trip: its line is the route, i
 times (minutes after the first stop: departure at each stop, arrival at the last), the days it runs give its service,
 its train number is trip_short_name. Shapes follow the real track between stations (RAIL_TRACKS) where the map has it,
 straight lines between stations otherwise. Stations without a position are left out of the stops (and so of the trips).
-Sources, per the data files' own headers: Mumbai from Rush Hour's timetables (railway working timetables, MIT);
+Sources, per the data files' own headers: Mumbai has its own tool since 22 Dec 2026 (tools/mumbai_suburban.py; do not rebuild it from here, see issue #5);
 Delhi and Kolkata from the national Indian Railways GTFS; Chennai from the Chennai One (CUMTA) suburban GTFS.
 """
 import csv, datetime as dt, io, json, os, re, sys

@@ -97,6 +97,19 @@
   "note": "One trip per train number; covers long-distance and some EMU/MEMU, not the Mumbai or Chennai local timetables."
  },
  {
+  "fid": "mumbai-suburban",
+  "path": "maharashtra/mumbai/suburban-rail",
+  "name": "Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Port)",
+  "state": "Maharashtra",
+  "src": "{build}/suburban/mumbai",
+  "kind": "rail",
+  "source": {
+   "name": "TracksideTransport's community feed, from the railways' public time tables (WR Sep 2026, Harbour May 2026, Central main line Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025) and OpenStreetMap; Sunday running corrected by tools/mumbai_suburban.py",
+   "url": "https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS",
+   "licence": "ODbL 1.0"
+  }
+ },
+ {
   "fid": "delhi-suburban",
   "path": "delhi/suburban-rail",
   "name": "Delhi NCR suburban rail (Northern Railway EMU/MEMU)",

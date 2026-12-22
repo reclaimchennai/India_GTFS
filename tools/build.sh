@@ -9,6 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 METRO2=${METRO2:-$HOME/Desktop/projects/metro2.0}
 for c in delhi; do python3 tools/suburban_gtfs.py $c "$METRO2" build/suburban/$c; done
+python3 tools/mumbai_suburban.py "${MUMBAI_RAIL:-$HOME/Desktop/projects/Mumbai-Suburban-Rail-GTFS}" build/suburban/mumbai
 # every metro the India Metro app routes on (its timetables, track and fares); a city with no line open yet writes no feed
 rm -rf build/metro && (cd "$METRO2" && npx tsx scripts/gtfs_export.ts "$OLDPWD/build/metro")
 python3 tools/gtfs_publish.py . "$@"
