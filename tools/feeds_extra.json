@@ -759,5 +759,19 @@
    "licence": "ODbL (stations and track from OpenStreetMap)"
   },
   "note": "Unofficial. Lines whose operator publishes departures have one trip per train; others run on the operator's headways (frequencies.txt, exact_times=0). Fares are token fares between every pair of stations."
+ },
+ {
+  "fid": "solapur",
+  "path": "maharashtra/solapur/bus",
+  "name": "Solapur (SMT)",
+  "state": "Maharashtra",
+  "src": "{build}/../maharashtra/solapur/bus.zip",
+  "kind": "bus",
+  "source": {
+   "name": "Contributed by ShubhamMane45 (pull request #4), from Solapur Municipal Transport's timetable",
+   "url": "https://github.com/reclaimchennai/India_GTFS/pull/4",
+   "licence": "CC BY 4.0 as stated by the contributor, not confirmed with SMT"
+  },
+  "note": "Unofficial. All stop times are approximate (timepoint=0). Routes 16, 64, 70 and 96 have no fares. The zip in this repository is the source: update it by pull request."
  }
 ]

@@ -1,8 +1,8 @@
 # India_GTFS
 
-Public transit for India in [GTFS](https://gtfs.org/): **103 feeds** covering
+Public transit for India in [GTFS](https://gtfs.org/): **104 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,378 routes, 221,492 stops and 761,496 trips, with shapes on almost every trip.
+ferries. Together they hold 79,398 routes, 221,741 stops and 761,850 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -87,6 +87,7 @@ changes we made.
 | [Maharashtra](maharashtra/README.md) | Nagpur Metro (Maha Metro) | metro | 2 | 39 | 1,044 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/nagpur/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune (PMPML) | bus | 689 | 7,011 | 9,738 | 2026-11-14 – 2027-05-13 |  | [bus.zip](maharashtra/pune/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Pune Metro (Maha Metro, PMRDA Line 3) | metro | 3 | 47 | 1,602 | 2026-12-07 – 2027-12-07 |  | [metro.zip](maharashtra/pune/metro.zip) |
+| [Maharashtra](maharashtra/README.md) | Solapur (SMT) | bus | 20 | 249 | 354 | 2026-01-01 – 2027-03-31 |  | [bus.zip](maharashtra/solapur/bus.zip) |
 | [Manipur](manipur/README.md) | Manipur State Transport (MST) | bus | 2 | 17 | 6 | 2026-11-21 – 2027-05-20 |  | [bus.zip](manipur/mst/bus.zip) |
 | [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 6 | 10 | 16 | 2026-12-22 – 2027-06-20 |  | [bus.zip](mizoram/mst/bus.zip) |
 | [Odisha](odisha/README.md) | OSRTC (Odisha, statewide) | bus |  |  |  | | ✓ | [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |
@@ -399,6 +400,7 @@ is. Check each source before commercial use.
 | Nagpur Metro (Maha Metro) | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
 | Pune (PMPML) | [croyla/pmpml-gtfs](https://github.com/croyla/pmpml-gtfs) | MIT-0 |
 | Pune Metro (Maha Metro, PMRDA Line 3) | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
+| Solapur (SMT) | [Contributed by ShubhamMane45 (pull request #4), from Solapur Municipal Transport's timetable](https://github.com/reclaimchennai/India_GTFS/pull/4) | CC BY 4.0 as stated by the contributor, not confirmed with SMT |
 | Manipur State Transport (MST) | [Manipur State Transport online timetable (manipurstatetransport.mn.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)](https://manipurstatetransport.mn.gov.in/timetable.aspx) | none stated |
 | Mizoram State Transport (MST) | [Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)](https://transport.mizoram.gov.in/page/mst-bus-services) | none stated |
 | OSRTC (Odisha, statewide) | [OSRTC Track a Bus, as seen by the reclaim.city live poller](https://osrtc.org/) | none stated |

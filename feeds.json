@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:58:28Z",
+ "generated": "2026-12-22T06:58:09Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -2941,6 +2941,54 @@
    "routes_without_timetable": null,
    "bytes": 153571,
    "sha256": "a3d47c4055903ad53501e92b9657775f360e230363798aa1cee0b22d8a0932c1"
+  },
+  {
+   "id": "solapur",
+   "name": "Solapur (SMT)",
+   "state": "Maharashtra",
+   "path": "maharashtra/solapur/bus.zip",
+   "download": "https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/maharashtra/solapur/bus.zip",
+   "mirror": "https://maps.reclaim.city/gtfs/solapur.zip",
+   "map": null,
+   "modes": [
+    "bus"
+   ],
+   "agencies": [
+    "Solapur Municipal Transport"
+   ],
+   "routes": 20,
+   "stops": 249,
+   "trips": 354,
+   "shapes": 40,
+   "trips_with_shape": 354,
+   "files": [
+    "agency.txt",
+    "calendar.txt",
+    "fare_attributes.txt",
+    "fare_rules.txt",
+    "feed_info.txt",
+    "routes.txt",
+    "shapes.txt",
+    "stop_times.txt",
+    "stops.txt",
+    "translations.txt",
+    "trips.txt"
+   ],
+   "service_start": "20260101",
+   "service_end": "20270331",
+   "source": {
+    "name": "Contributed by ShubhamMane45 (pull request #4), from Solapur Municipal Transport's timetable",
+    "url": "https://github.com/reclaimchennai/India_GTFS/pull/4",
+    "licence": "CC BY 4.0 as stated by the contributor, not confirmed with SMT"
+   },
+   "note": "Unofficial. All stop times are approximate (timepoint=0). Routes 16, 64, 70 and 96 have no fares. The zip in this repository is the source: update it by pull request.",
+   "changes": [
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 13,773 -> 4,414 shape points"
+   ],
+   "routes_without_timetable": null,
+   "bytes": 153121,
+   "sha256": "eca136bfdcc555a691960278c52ded4bc07f849ac790ad1469a4db6f3366178a"
   },
   {
    "id": "manipur-mst",

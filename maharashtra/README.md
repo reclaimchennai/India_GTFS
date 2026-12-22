@@ -1,6 +1,6 @@
 # Maharashtra
 
-Feeds in this folder: 8. Back to the [repository README](../README.md).
+Feeds in this folder: 9. Back to the [repository README](../README.md).
 
 ## MSRTC (Maharashtra State Road Transport Corporation)
 
@@ -189,3 +189,26 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 990 -> 550 shape points
+
+## Solapur (SMT)
+
+| | |
+|---|---|
+| Feed id | `solapur` |
+| Download | [solapur/bus.zip](solapur/bus.zip) (0.1 MB), mirror <https://maps.reclaim.city/gtfs/solapur.zip> |
+| Modes | bus |
+| Agencies | Solapur Municipal Transport |
+| Routes / stops / trips | 20 / 249 / 354 |
+| Trips with a shape | 354 (40 shapes) |
+| Service | 2026-01-01 to 2027-03-31 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
+| Source | [Contributed by ShubhamMane45 (pull request #4), from Solapur Municipal Transport's timetable](https://github.com/reclaimchennai/India_GTFS/pull/4) |
+| Licence | CC BY 4.0 as stated by the contributor, not confirmed with SMT |
+| sha256 | `eca136bfdcc555a691960278c52ded4bc07f849ac790ad1469a4db6f3366178a` |
+
+> Unofficial. All stop times are approximate (timepoint=0). Routes 16, 64, 70 and 96 have no fares. The zip in this repository is the source: update it by pull request.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 13,773 -> 4,414 shape points
