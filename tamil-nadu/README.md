@@ -52,23 +52,23 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | | |
 |---|---|
 | Feed id | `mtc` |
-| Download | [chennai/mtc-bus.zip](chennai/mtc-bus.zip) (13.3 MB), mirror <https://maps.reclaim.city/gtfs/mtc.zip> |
+| Download | [chennai/mtc-bus.zip](chennai/mtc-bus.zip) (13.2 MB), mirror <https://maps.reclaim.city/gtfs/mtc.zip> |
 | Modes | bus |
 | Agencies | Metropolitan Transport Corporation (Chennai) |
 | Routes / stops / trips | 1,117 / 5,438 / 49,953 |
-| Trips with a shape | 49,953 (3,717 shapes) |
+| Trips with a shape | 49,953 (3,716 shapes) |
 | Service | 2026-01-01 to 2027-12-31 |
 | Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
 | Map | <https://maps.reclaim.city/mapsv2/> |
 | Source | [MTC's own GTFS (ITS timetable) and road paths, via reclaimchennai/ChennaiGTFS](https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds-v2) |
 | Licence | none stated by the source |
-| sha256 | `87cad29aa4b1c48f4a0c04c14615c7fff60b56ff0210209c565fb0584ca2f48c` |
+| sha256 | `5aad27489ce476a52c872219db7c76ca7dd8b50affeffe08beed7cd2720dc8d4` |
 | GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/mapsv2/rt/trip_updates.pb), [status](https://maps.reclaim.city/mapsv2/rt/status.json) |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 860,813 -> 473,130 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 858,781 -> 471,920 shape points
 
 ## Chennai suburban rail and MRTS (Southern Railway)
 
