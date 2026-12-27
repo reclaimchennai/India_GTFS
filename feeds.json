@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:58:09Z",
+ "generated": "2026-12-27T07:07:58Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -3733,11 +3733,11 @@
    "agencies": [
     "Metropolitan Transport Corporation (Chennai)"
    ],
-   "routes": 1120,
-   "stops": 3831,
-   "trips": 52605,
-   "shapes": 4379,
-   "trips_with_shape": 52605,
+   "routes": 1117,
+   "stops": 5438,
+   "trips": 49953,
+   "shapes": 3717,
+   "trips_with_shape": 49953,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3751,18 +3751,18 @@
    "service_start": "20260101",
    "service_end": "20271231",
    "source": {
-    "name": "reclaimchennai/ChennaiGTFS, Chennai One MTC feed",
-    "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds",
+    "name": "MTC's own GTFS (ITS timetable) and road paths, via reclaimchennai/ChennaiGTFS",
+    "url": "https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds-v2",
     "licence": null
    },
    "note": null,
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 1,007,889 -> 555,374 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 860,813 -> 473,130 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 14442829,
-   "sha256": "0a32158fcb6c2d3bdc4f54da58b86521ceb7f324dcc86995c7dce01dc0fec54c",
+   "bytes": 13910189,
+   "sha256": "87cad29aa4b1c48f4a0c04c14615c7fff60b56ff0210209c565fb0584ca2f48c",
    "realtime": {
     "vehicle_positions": "https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb",
     "trip_updates": "https://maps.reclaim.city/mapsv2/rt/trip_updates.pb",
