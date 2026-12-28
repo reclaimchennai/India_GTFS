@@ -62,13 +62,13 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Map | <https://maps.reclaim.city/mapsv2/> |
 | Source | [MTC's own GTFS (ITS timetable) and road paths, via reclaimchennai/ChennaiGTFS](https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds-v2) |
 | Licence | none stated by the source |
-| sha256 | `5aad27489ce476a52c872219db7c76ca7dd8b50affeffe08beed7cd2720dc8d4` |
+| sha256 | `065c3caf3e91019039380ec2ee4b650a8b4df267b1a8722d01c4c7f903c6107c` |
 | GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/mapsv2/rt/trip_updates.pb), [status](https://maps.reclaim.city/mapsv2/rt/status.json) |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 858,781 -> 471,920 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 858,781 -> 471,954 shape points
 
 ## Chennai suburban rail and MRTS (Southern Railway)
 
