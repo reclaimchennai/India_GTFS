@@ -2,7 +2,7 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **104 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,395 routes, 223,348 stops and 759,198 trips, with shapes on almost every trip.
+ferries. Together they hold 79,704 routes, 224,164 stops and 772,463 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -29,7 +29,7 @@ changes we made.
 
 | State | Feed | Modes | Routes | Stops | Trips | Service | Live | Download |
 |---|---|---|--:|--:|--:|---|:-:|---|
-| [Andhra Pradesh](andhra-pradesh/README.md) | APSRTC (Andhra Pradesh, statewide) | bus | 5,095 | 11,156 | 54,812 | 2026-11-01 – 2027-10-31 | ✓ | [apsrtc.zip](andhra-pradesh/apsrtc.zip) |
+| [Andhra Pradesh](andhra-pradesh/README.md) | APSRTC (Andhra Pradesh, statewide) | bus | 5,404 | 11,972 | 68,077 | 2026-11-01 – 2027-10-31 | ✓ | [apsrtc.zip](andhra-pradesh/apsrtc.zip) |
 | [Andhra Pradesh](andhra-pradesh/README.md) | Vijayawada | bus | 331 | 1,525 | 3,171 | 2026-11-03 – 2027-11-03 |  | [bus.zip](andhra-pradesh/vijayawada/bus.zip) |
 | [Arunachal Pradesh](arunachal-pradesh/README.md) | APSTS (Arunachal Pradesh State Transport Services) | bus | 63 | 173 | 178 | 2026-11-21 – 2027-05-20 |  | [bus.zip](arunachal-pradesh/apsts/bus.zip) |
 | [Assam](assam/README.md) | ASTC (Assam State Transport Corporation) | bus | 135 | 224 | 304 | 2026-11-20 – 2027-05-19 |  | [bus.zip](assam/astc/bus.zip) |
@@ -228,6 +228,10 @@ timestamp stops moving, so check it before treating the data as current.
 **How buses are matched to trips.** A `TripDescriptor` is set only when the bus is matched to a trip in the static feed.
 Under the specification, a descriptor without a `trip_id` must carry `route_id`, `direction_id`, `start_date` and
 `start_time` together, which an unmatched bus cannot give, so an unmatched bus has a position but no trip.
+
+**How full the bus is (APSRTC).** VehiclePositions carry `occupancy_status`, from the head-count of the conductor's ticket
+machine; `vehicles_info.json` beside the feed gives about how many seats are free (`seats_free`). City, Pallevelugu and
+Express buses only. A bus with no `occupancy_status` is one whose load is not known, not an empty one.
 
 | Network | `trip_id` | Arrival times ahead |
 |---|---|---|

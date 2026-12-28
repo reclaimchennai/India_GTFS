@@ -189,6 +189,10 @@ timestamp stops moving, so check it before treating the data as current.
 Under the specification, a descriptor without a `trip_id` must carry `route_id`, `direction_id`, `start_date` and
 `start_time` together, which an unmatched bus cannot give, so an unmatched bus has a position but no trip.
 
+**How full the bus is (APSRTC).** VehiclePositions carry `occupancy_status`, from the head-count of the conductor's ticket
+machine; `vehicles_info.json` beside the feed gives about how many seats are free (`seats_free`). City, Pallevelugu and
+Express buses only. A bus with no `occupancy_status` is one whose load is not known, not an empty one.
+
 | Network | `trip_id` | Arrival times ahead |
 |---|---|---|
 | APSRTC | Exact: the live bus id carries the service key | The timetable plus the bus's current delay |

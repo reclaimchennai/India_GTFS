@@ -7,25 +7,23 @@ Feeds in this folder: 2. Back to the [repository README](../README.md).
 | | |
 |---|---|
 | Feed id | `apsrtc` |
-| Download | [apsrtc.zip](apsrtc.zip) (21.3 MB), mirror <https://maps.reclaim.city/gtfs/apsrtc.zip> |
+| Download | [apsrtc.zip](apsrtc.zip) (22.0 MB), mirror <https://maps.reclaim.city/gtfs/apsrtc.zip> |
 | Modes | bus |
 | Agencies | Andhra Pradesh State Road Transport Corporation |
-| Routes / stops / trips | 5,095 / 11,156 / 54,812 |
-| Trips with a shape | 54,350 (11,543 shapes) |
+| Routes / stops / trips | 5,404 / 11,972 / 68,077 |
+| Trips with a shape | 68,077 (13,758 shapes) |
 | Service | 2026-11-01 to 2027-10-31 |
 | Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
 | Map | <https://maps.reclaim.city/apsrtc/> |
 | Source | [reclaimchennai/apsrtc](https://github.com/reclaimchennai/apsrtc) |
 | Licence | none stated by the source |
-| sha256 | `c72742e4dcb45d7e3b5de25a603545eba95ff1ed558e7d11321bedb8642ad5f9` |
+| sha256 | `50ebf5ad5f24401bd94cef48f0a9072d827f84d2be24a1963125f330ab819649` |
 | GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/apsrtc/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/apsrtc/rt/trip_updates.pb), [status](https://maps.reclaim.city/apsrtc/rt/status.json) |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- stop times in 806 trips: 91 past-midnight times written past 24:00, 1728 intermediate times that ran backwards cleared (timepoint=0), 201 departures before their own arrival set to the arrival
-- 22 shapes no trip uses left out
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 2,444,603 -> 2,431,708 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 2,399,985 -> 2,382,996 shape points
 
 ## Vijayawada
 
