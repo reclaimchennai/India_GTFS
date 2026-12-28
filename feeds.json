@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:00:10Z",
+ "generated": "2026-12-28T08:09:55Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -3761,8 +3761,8 @@
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 858,781 -> 471,954 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 13852626,
-   "sha256": "065c3caf3e91019039380ec2ee4b650a8b4df267b1a8722d01c4c7f903c6107c",
+   "bytes": 13852489,
+   "sha256": "2c7da06fbaaecad8415855f1b3b9bf7711ed8fda1d53bb24e5b120dda9a4ad8d",
    "realtime": {
     "vehicle_positions": "https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb",
     "trip_updates": "https://maps.reclaim.city/mapsv2/rt/trip_updates.pb",

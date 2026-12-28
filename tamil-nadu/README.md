@@ -62,7 +62,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Map | <https://maps.reclaim.city/mapsv2/> |
 | Source | [MTC's own GTFS (ITS timetable) and road paths, via reclaimchennai/ChennaiGTFS](https://github.com/reclaimchennai/ChennaiGTFS/tree/chennai-one-feeds-v2) |
 | Licence | none stated by the source |
-| sha256 | `065c3caf3e91019039380ec2ee4b650a8b4df267b1a8722d01c4c7f903c6107c` |
+| sha256 | `2c7da06fbaaecad8415855f1b3b9bf7711ed8fda1d53bb24e5b120dda9a4ad8d` |
 | GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/mapsv2/rt/trip_updates.pb), [status](https://maps.reclaim.city/mapsv2/rt/status.json) |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
