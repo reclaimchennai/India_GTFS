@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:28:49Z",
+ "generated": "2026-12-31T13:35:35Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -3094,11 +3094,11 @@
    "agencies": [
     "Odisha State Road Transport Corporation"
    ],
-   "routes": 1058,
-   "stops": 9185,
-   "trips": 6097,
-   "shapes": 1777,
-   "trips_with_shape": 5742,
+   "routes": 1117,
+   "stops": 9595,
+   "trips": 6379,
+   "shapes": 1833,
+   "trips_with_shape": 5924,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -3115,16 +3115,16 @@
     "name": "OSRTC's district timetables (osrtc.org, Time Table: 30 PDFs), built into GTFS by reclaim.city (odisha_bus)",
     "url": "https://osrtc.org/#/time-table",
     "licence": null,
-    "detail": "Unofficial: OSRTC publishes no GTFS. Every route and trip in OSRTC's 30 district PDFs of the Mukhyamantri Bus Seva (dated March to October 2026) whose stops could be placed: 6,097 of 7,175 trips read. Times are the PDFs' own; obvious misprints (AM for PM, an hour that disagrees with the same stop's other time) are mended, times that still ran backwards are left out. Stops are matched by name, in order, to the stop positions OSRTC's own bus tracker gives; 194 route directions no bus has been seen on are placed by stop name in their district. 290 tables whose stops could not be placed are left out. Lines follow OSRTC's route lines, or the road (Valhalla, OpenStreetMap) where it has none; a trip with any stretch without a road has no shape. The PDFs give no days of the week: one all-week calendar. Read 31 Dec 2026."
+    "detail": "Unofficial: OSRTC publishes no GTFS. Every route and trip in OSRTC's 30 district PDFs of the Mukhyamantri Bus Seva (dated March to October 2026) whose stops could be placed: 6,379 trips, nine in ten of those read. Times are the PDFs' own; obvious misprints (AM for PM, an hour that disagrees with the same stop's other time) are mended, times that still ran backwards are left out. Stops are matched by name, in order, to the stop positions OSRTC's own bus tracker gives; 255 route directions no bus has been seen on are placed by stop name in their district: from the tracker's stops, the stops drawn on the State Transport Authority's 30 district service route maps (2016), OpenStreetMap and GeoNames (tested on routes whose stops are known: half within 0.4 km, nine in ten within 2 km); on these a stop found on no map is left off the route. 203 tables that still could not be placed are left out. Lines follow OSRTC's route lines, or the road (Valhalla, OpenStreetMap) where it has none; a trip with any stretch without a road has no shape. The PDFs give no days of the week: one all-week calendar. Read 31 Dec 2026."
    },
    "note": "Unofficial: the published timetable of OSRTC's rural Mukhyamantri Bus Seva only. OSRTC Express and Shree Jagannath Express are not in these PDFs: see `osrtc`, built from the live tracker.",
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 330,200 -> 328,984 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 344,345 -> 343,081 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 4411508,
-   "sha256": "6d1f8e2fd7a34ea1332338c4a2090816c8f2627a44c27bb1f4f2bbe5c3be9f23"
+   "bytes": 4601494,
+   "sha256": "73949c78472111675d3ca1d32d10e59293c05187bf6d39753b6aed2c7abd00cb"
   },
   {
    "id": "rourkela",
