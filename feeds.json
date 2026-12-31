@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:16:01Z",
+ "generated": "2026-12-31T07:32:28Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -2565,16 +2565,21 @@
     "name": "MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)",
     "url": "https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx",
     "licence": null,
-    "detail": "Unofficial: MSRTC publishes no open GTFS. Its Timetable page links one PDF per division (31 divisions, 614 pages); every page is an image of a bus stand's departure board in Marathi (outgoing times, destination, incoming times). Read by OCR (OpenCV table cells, Tesseract Marathi): 319 pages were legible (the rest are photographs of painted boards too small to read), giving 20,624 departures; destination and stand names matched to OpenStreetMap places (name:mr, else transliteration weighted by distance from the stand), 13,906 placed. One trip per departure on each stand -> destination corridor, both ends a town or its OSM bus station, joined by OSRM's road; times after the first stop are OSRM driving time x 1.3 (timepoint=0). Daily calendar. OCR can misread an odd time or town. Schedule only: MSRTC's vehicle tracking is not open. Read Nov 2026."
+    "detail": "Unofficial: MSRTC publishes no open GTFS. Its Timetable page links one PDF per division (31 divisions, 614 pages); every page is an image of a bus stand's departure board in Marathi (outgoing times, destination, incoming times). Read by OCR (OpenCV table cells, Tesseract Marathi): 319 pages were legible (the rest are photographs of painted boards too small to read), giving 20,624 departures; destination and stand names matched to OpenStreetMap places (name:mr, else transliteration weighted by distance from the stand), 13,906 placed. One trip per departure on each stand -> destination corridor, both ends a town or its OSM bus station, joined by OSRM's road; times after the first stop are OSRM driving time x 1.3 (timepoint=0). Daily calendar. OCR can misread an odd time or town. The static schedule is OCR-built, but MSRTC's live vehicle positions ARE open on its VTS tracker (msrtcvtspis.com) and are published here as GTFS-Realtime VehiclePositions (position only; the VTS has no open trip ids to match the static feed). Read Nov 2026; live added Dec 2026."
    },
-   "note": "Unofficial: read by OCR from MSRTC's published bus-stand timetable boards; stops are towns and bus stands, times after the first are estimates (timepoint=0), and an odd time or town may be misread.",
+   "note": "Unofficial static schedule read by OCR from MSRTC's bus-stand timetable boards (stops are towns and bus stands, times after the first are estimates, an odd time or town may be misread); live buses are MSRTC's own VTS GPS, published as GTFS-Realtime VehiclePositions.",
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
     "route lines thinned to within 4 m (scripts/simplify_shapes.py): 540,806 -> 540,598 shape points"
    ],
    "routes_without_timetable": null,
    "bytes": 4648134,
-   "sha256": "21afd67b762380becaa4e74cfb35b2d88b463470ccf4bf171a138ff2e8a51d14"
+   "sha256": "21afd67b762380becaa4e74cfb35b2d88b463470ccf4bf171a138ff2e8a51d14",
+   "realtime": {
+    "vehicle_positions": "https://maps.reclaim.city/msrtc/rt/vehicle_positions.pb",
+    "trip_updates": "https://maps.reclaim.city/msrtc/rt/trip_updates.pb",
+    "status": "https://maps.reclaim.city/msrtc/rt/status.json"
+   }
   },
   {
    "id": "mumbai",
