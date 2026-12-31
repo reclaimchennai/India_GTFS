@@ -192,12 +192,13 @@
   "name": "GSRTC intercity (Gujarat State Road Transport Corporation)",
   "state": "Gujarat",
   "src": "~/Desktop/projects/gsrtc_bus/gtfs/gsrtc_gtfs.zip",
+  "mapdir": "gsrtc",
   "kind": "bus",
   "source": {
    "name": "GSRTC public booking timetables (gsrtc.in OPRS), built into GTFS by reclaim.city (gsrtc_bus)",
    "url": "https://gsrtc.in/",
    "licence": null,
-   "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road; departures and classes from the same search. Schedule only - no live positions (the live app is device-attestation gated). Stop times are OSRM driving time from the origin (timepoint=0). Read Nov 2026."
+   "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by the road (OSRM, or Valhalla where OSRM is unavailable); departures and classes from the same search. Each route carries the end-to-end booking fare (fare_attributes/fare_rules, INR). Schedule only - no live positions (the live app is device-attestation gated). Stop times are driving time from the origin (timepoint=0). Read Nov 2026; rebuilt 31 Dec 2026 - duplicate town nodes stacked at one coordinate merged (Baroda -> Vadodara, Ankleshwer -> Ankleshwar)."
   }
  },
  {
