@@ -1,8 +1,8 @@
 # India_GTFS
 
-Public transit for India in [GTFS](https://gtfs.org/): **104 feeds** covering
+Public transit for India in [GTFS](https://gtfs.org/): **105 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 79,708 routes, 224,164 stops and 772,574 trips, with shapes on almost every trip.
+ferries. Together they hold 80,815 routes, 233,757 stops and 778,938 trips, with shapes on almost every trip.
 **11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
@@ -46,7 +46,7 @@ changes we made.
 | [Goa](goa/README.md) | Goa (Kadamba Transport Corporation) | bus | 476 | 3,255 | 3,130 | 2023-09-01 – 2025-08-01 |  | [ktcl-bus.zip](goa/ktcl-bus.zip) |
 | [Gujarat](gujarat/README.md) | Ahmedabad (AMTS, Janmarg BRTS, Gandhinagar GTSL) | bus | 975 | 6,638 | 14,459 | 2026-09-30 – 2027-11-23 | ✓ | [bus.zip](gujarat/ahmedabad/bus.zip) |
 | [Gujarat](gujarat/README.md) | Ahmedabad and Gandhinagar Metro (GMRC) | metro | 4 | 59 | 1,316 | 2026-12-07 – 2027-12-07 |  | [metro.zip](gujarat/ahmedabad/metro.zip) |
-| [Gujarat](gujarat/README.md) | GSRTC intercity (Gujarat State Road Transport Corporation) | bus | 2,258 | 218 | 5,788 | 2026-11-20 – 2027-05-19 |  | [bus.zip](gujarat/gsrtc/bus.zip) |
+| [Gujarat](gujarat/README.md) | GSRTC intercity (Gujarat State Road Transport Corporation) | bus | 2,248 | 216 | 5,773 | 2026-12-31 – 2027-06-29 |  | [bus.zip](gujarat/gsrtc/bus.zip) |
 | [Gujarat](gujarat/README.md) | Rajkot (RRL BRTS + city) | bus | 271 | 760 | 3,168 | 2026-10-16 – 2027-04-14 |  | [bus.zip](gujarat/rajkot/bus.zip) |
 | [Gujarat](gujarat/README.md) | Vapi (VCBS) | bus | 22 | 91 | 461 | 2026-01-01 – 2027-12-31 |  | [bus.zip](gujarat/vapi/bus.zip) |
 | [Haryana](haryana/README.md) | Gurugram (GMCBL) | bus | 148 | 1,117 | 3,124 | 2026-11-01 – 2027-11-01 | ✓ | [bus.zip](haryana/gurugram/bus.zip) |
@@ -92,6 +92,7 @@ changes we made.
 | [Manipur](manipur/README.md) | Manipur State Transport (MST) | bus | 2 | 17 | 6 | 2026-11-21 – 2027-05-20 |  | [bus.zip](manipur/mst/bus.zip) |
 | [Mizoram](mizoram/README.md) | Mizoram State Transport (MST) | bus | 6 | 10 | 16 | 2026-12-22 – 2027-06-20 |  | [bus.zip](mizoram/mst/bus.zip) |
 | [Odisha](odisha/README.md) | OSRTC (Odisha, statewide) | bus |  |  |  | | ✓ | [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |
+| [Odisha](odisha/README.md) | OSRTC Mukhyamantri Bus Seva (Odisha, rural) | bus | 1,117 | 9,595 | 6,379 | 2026-12-31 – 2027-12-31 |  | [bus.zip](odisha/osrtc-mbs/bus.zip) |
 | [Odisha](odisha/README.md) | Rourkela | bus | 160 | 1,081 | 1,042 | 2026-11-02 – 2027-11-02 |  | [bus.zip](odisha/rourkela/bus.zip) |
 | [Punjab](punjab/README.md) | Amritsar | bus |  |  |  | |  | — |
 | [Punjab](punjab/README.md) | PRTC (PEPSU Road Transport Corporation) | bus | 8 | 12 | 26 | 2026-11-21 – 2027-05-20 |  | [bus.zip](punjab/pepsu/bus.zip) |
@@ -423,6 +424,7 @@ is. Check each source before commercial use.
 | Manipur State Transport (MST) | [Manipur State Transport online timetable (manipurstatetransport.mn.gov.in, NIC StarBus), built into GTFS by reclaim.city (ne_states_bus)](https://manipurstatetransport.mn.gov.in/timetable.aspx) | none stated |
 | Mizoram State Transport (MST) | [Mizoram Transport Department: MST office orders and daily detailment sheets (transport.mizoram.gov.in), built into GTFS by reclaim.city (ne_states_bus)](https://transport.mizoram.gov.in/page/mst-bus-services) | none stated |
 | OSRTC (Odisha, statewide) | [OSRTC Track a Bus, as seen by the reclaim.city live poller](https://osrtc.org/) | none stated |
+| OSRTC Mukhyamantri Bus Seva (Odisha, rural) | [OSRTC's district timetables (osrtc.org, Time Table: 30 PDFs), built into GTFS by reclaim.city (odisha_bus)](https://osrtc.org/#/time-table) | none stated |
 | Rourkela | [Chalo's public scheduler (production.zophop.com), every route and stop, trips from 48 half-hourly sweeps of one Monday (Nov 2026), built into GTFS by reclaim.city](https://chalo.com/) | none stated |
 | Amritsar | [Chalo's public scheduler (production.zophop.com), every route and stop, trips from 48 half-hourly sweeps of one Monday (Nov 2026), built into GTFS by reclaim.city](https://chalo.com/) | none stated |
 | PRTC (PEPSU Road Transport Corporation) | [PRTC online booking timetable (pepsuonline.com), built into GTFS by reclaim.city (pepsu_bus)](https://www.pepsuonline.com/) | none stated |

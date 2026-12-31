@@ -58,18 +58,19 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | Download | [gsrtc/bus.zip](gsrtc/bus.zip) (4.3 MB), mirror <https://maps.reclaim.city/gtfs/gsrtc.zip> |
 | Modes | bus |
 | Agencies | Gujarat State Road Transport Corporation |
-| Routes / stops / trips | 2,258 / 218 / 5,788 |
-| Trips with a shape | 5,788 (2,249 shapes) |
-| Service | 2026-11-20 to 2027-05-19 |
-| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Routes / stops / trips | 2,248 / 216 / 5,773 |
+| Trips with a shape | 5,773 (2,247 shapes) |
+| Service | 2026-12-31 to 2027-06-29 |
+| Files | `agency.txt`, `calendar.txt`, `fare_attributes.txt`, `fare_rules.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Map | <https://maps.reclaim.city/gsrtc/> |
 | Source | [GSRTC public booking timetables (gsrtc.in OPRS), built into GTFS by reclaim.city (gsrtc_bus)](https://gsrtc.in/) |
 | Licence | none stated by the source |
-| sha256 | `a363138a79aa83f7dbdb625f1448db29f56aee64871123cbc015dc18415382d4` |
+| sha256 | `71df5a12f6a332e7dda849ff0b36f458682e46c5df702e929731251d6f175af3` |
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 613,113 -> 611,889 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 611,663 -> 611,489 shape points
 
 ## Rajkot (RRL BRTS + city)
 

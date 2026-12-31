@@ -1,6 +1,30 @@
 # Odisha
 
-Feeds in this folder: 2. Back to the [repository README](../README.md).
+Feeds in this folder: 3. Back to the [repository README](../README.md).
+
+## OSRTC Mukhyamantri Bus Seva (Odisha, rural)
+
+| | |
+|---|---|
+| Feed id | `osrtc-mbs` |
+| Download | [osrtc-mbs/bus.zip](osrtc-mbs/bus.zip) (4.4 MB), mirror <https://maps.reclaim.city/gtfs/osrtc-mbs.zip> |
+| Modes | bus |
+| Agencies | Odisha State Road Transport Corporation |
+| Routes / stops / trips | 1,117 / 9,595 / 6,379 |
+| Trips with a shape | 5,924 (1,833 shapes) |
+| Service | 2026-12-31 to 2027-12-31 |
+| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Map | <https://maps.reclaim.city/osrtc/> |
+| Source | [OSRTC's district timetables (osrtc.org, Time Table: 30 PDFs), built into GTFS by reclaim.city (odisha_bus)](https://osrtc.org/#/time-table) |
+| Licence | none stated by the source |
+| sha256 | `73949c78472111675d3ca1d32d10e59293c05187bf6d39753b6aed2c7abd00cb` |
+
+> Unofficial: the published timetable of OSRTC's rural Mukhyamantri Bus Seva only. OSRTC Express and Shree Jagannath Express are not in these PDFs: see `osrtc`, built from the live tracker.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 344,345 -> 343,081 shape points
 
 ## Rourkela
 

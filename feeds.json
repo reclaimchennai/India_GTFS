@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:35:51Z",
+ "generated": "2026-12-31T13:35:35Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -862,21 +862,23 @@
    "path": "gujarat/gsrtc/bus.zip",
    "download": "https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/gujarat/gsrtc/bus.zip",
    "mirror": "https://maps.reclaim.city/gtfs/gsrtc.zip",
-   "map": null,
+   "map": "https://maps.reclaim.city/gsrtc/",
    "modes": [
     "bus"
    ],
    "agencies": [
     "Gujarat State Road Transport Corporation"
    ],
-   "routes": 2258,
-   "stops": 218,
-   "trips": 5788,
-   "shapes": 2249,
-   "trips_with_shape": 5788,
+   "routes": 2248,
+   "stops": 216,
+   "trips": 5773,
+   "shapes": 2247,
+   "trips_with_shape": 5773,
    "files": [
     "agency.txt",
     "calendar.txt",
+    "fare_attributes.txt",
+    "fare_rules.txt",
     "feed_info.txt",
     "routes.txt",
     "shapes.txt",
@@ -884,22 +886,22 @@
     "stops.txt",
     "trips.txt"
    ],
-   "service_start": "20261120",
-   "service_end": "20270519",
+   "service_start": "20261231",
+   "service_end": "20270629",
    "source": {
     "name": "GSRTC public booking timetables (gsrtc.in OPRS), built into GTFS by reclaim.city (gsrtc_bus)",
     "url": "https://gsrtc.in/",
     "licence": null,
-    "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by OSRM's road; departures and classes from the same search. Schedule only - no live positions (the live app is device-attestation gated). Stop times are OSRM driving time from the origin (timepoint=0). Read Nov 2026."
+    "detail": "Unofficial: GSRTC publishes no open GTFS. Routes are the state intercity corridors returned by the public booking site's from/to search (origin, the via towns, destination, by place code), towns geocoded (built-in gazetteer, else Nominatim) and joined by the road (OSRM, or Valhalla where OSRM is unavailable); departures and classes from the same search. Each route carries the end-to-end booking fare (fare_attributes/fare_rules, INR). Schedule only - no live positions (the live app is device-attestation gated). Stop times are driving time from the origin (timepoint=0). Read Nov 2026; rebuilt 31 Dec 2026 - duplicate town nodes stacked at one coordinate merged (Baroda -> Vadodara, Ankleshwer -> Ankleshwar)."
    },
    "note": null,
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 613,113 -> 611,889 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 611,663 -> 611,489 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 4503734,
-   "sha256": "a363138a79aa83f7dbdb625f1448db29f56aee64871123cbc015dc18415382d4"
+   "bytes": 4519277,
+   "sha256": "71df5a12f6a332e7dda849ff0b36f458682e46c5df702e929731251d6f175af3"
   },
   {
    "id": "rajkot",
@@ -3082,6 +3084,52 @@
    "routes_without_timetable": null,
    "bytes": 98485,
    "sha256": "fb1a688e0f8a466c1cb67d4457ccab2aebd633f60cb5b7120ead6d9fccf49c86"
+  },
+  {
+   "id": "osrtc-mbs",
+   "name": "OSRTC Mukhyamantri Bus Seva (Odisha, rural)",
+   "state": "Odisha",
+   "path": "odisha/osrtc-mbs/bus.zip",
+   "download": "https://raw.githubusercontent.com/reclaimchennai/India_GTFS/main/odisha/osrtc-mbs/bus.zip",
+   "mirror": "https://maps.reclaim.city/gtfs/osrtc-mbs.zip",
+   "map": "https://maps.reclaim.city/osrtc/",
+   "modes": [
+    "bus"
+   ],
+   "agencies": [
+    "Odisha State Road Transport Corporation"
+   ],
+   "routes": 1117,
+   "stops": 9595,
+   "trips": 6379,
+   "shapes": 1833,
+   "trips_with_shape": 5924,
+   "files": [
+    "agency.txt",
+    "calendar.txt",
+    "feed_info.txt",
+    "routes.txt",
+    "shapes.txt",
+    "stop_times.txt",
+    "stops.txt",
+    "trips.txt"
+   ],
+   "service_start": "20261231",
+   "service_end": "20271231",
+   "source": {
+    "name": "OSRTC's district timetables (osrtc.org, Time Table: 30 PDFs), built into GTFS by reclaim.city (odisha_bus)",
+    "url": "https://osrtc.org/#/time-table",
+    "licence": null,
+    "detail": "Unofficial: OSRTC publishes no GTFS. Every route and trip in OSRTC's 30 district PDFs of the Mukhyamantri Bus Seva (dated March to October 2026) whose stops could be placed: 6,379 trips, nine in ten of those read. Times are the PDFs' own; obvious misprints (AM for PM, an hour that disagrees with the same stop's other time) are mended, times that still ran backwards are left out. Stops are matched by name, in order, to the stop positions OSRTC's own bus tracker gives; 255 route directions no bus has been seen on are placed by stop name in their district: from the tracker's stops, the stops drawn on the State Transport Authority's 30 district service route maps (2016), OpenStreetMap and GeoNames (tested on routes whose stops are known: half within 0.4 km, nine in ten within 2 km); on these a stop found on no map is left off the route. 203 tables that still could not be placed are left out. Lines follow OSRTC's route lines, or the road (Valhalla, OpenStreetMap) where it has none; a trip with any stretch without a road has no shape. The PDFs give no days of the week: one all-week calendar. Read 31 Dec 2026."
+   },
+   "note": "Unofficial: the published timetable of OSRTC's rural Mukhyamantri Bus Seva only. OSRTC Express and Shree Jagannath Express are not in these PDFs: see `osrtc`, built from the live tracker.",
+   "changes": [
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 344,345 -> 343,081 shape points"
+   ],
+   "routes_without_timetable": null,
+   "bytes": 4601494,
+   "sha256": "73949c78472111675d3ca1d32d10e59293c05187bf6d39753b6aed2c7abd00cb"
   },
   {
    "id": "rourkela",
