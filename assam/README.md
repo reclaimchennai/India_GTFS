@@ -10,21 +10,21 @@ Feeds in this folder: 2. Back to the [repository README](../README.md).
 | Download | [astc/bus.zip](astc/bus.zip) (0.5 MB), mirror <https://maps.reclaim.city/gtfs/astc.zip> |
 | Modes | bus |
 | Agencies | Assam State Transport Corporation |
-| Routes / stops / trips | 135 / 224 / 304 |
-| Trips with a shape | 304 (258 shapes) |
-| Service | 2026-11-20 to 2027-05-19 |
-| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
+| Routes / stops / trips | 139 / 242 / 306 |
+| Trips with a shape | 306 (263 shapes) |
+| Service | 2027-01-01 to 2027-06-30 |
+| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
 | Map | <https://maps.reclaim.city/astc/> |
 | Source | [ASTC division timetables (astcbus.in/schedules, one PDF per division), built into GTFS by reclaim.city (astc_bus)](https://astcbus.in/schedules) |
 | Licence | none stated by the source |
-| sha256 | `74da1983f0e6048fe1edaf3e82f2e0a7d5389500e3b9beb98265b8be55440b1d` |
+| sha256 | `c08a87724924c7e6bdef30782690ea5977bd8cebae6074407dea14dd1979b698` |
 
-> Unofficial: the PDFs' own times; stop positions are town or stand level (some villages approximate, on the road at their timetable km).
+> Unofficial: the PDFs' own times; about two thirds of the stops are measured bus stops, the rest town level (some villages approximate, on the road at their timetable km).
 
 Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
 
 - packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 77,858 -> 70,013 shape points
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 68,130 -> 61,985 shape points
 
 ## Guwahati
 

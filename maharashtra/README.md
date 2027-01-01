@@ -2,30 +2,6 @@
 
 Feeds in this folder: 9. Back to the [repository README](../README.md).
 
-## MSRTC (Maharashtra State Road Transport Corporation)
-
-| | |
-|---|---|
-| Feed id | `msrtc` |
-| Download | [msrtc/bus.zip](msrtc/bus.zip) (4.4 MB), mirror <https://maps.reclaim.city/gtfs/msrtc.zip> |
-| Modes | bus |
-| Agencies | Maharashtra State Road Transport Corporation |
-| Routes / stops / trips | 2,800 / 1,050 / 13,497 |
-| Trips with a shape | 13,497 (2,890 shapes) |
-| Service | 2026-11-21 to 2027-05-20 |
-| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `trips.txt` |
-| Map | <https://maps.reclaim.city/msrtc/> |
-| Source | [MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)](https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx) |
-| Licence | none stated by the source |
-| sha256 | `21afd67b762380becaa4e74cfb35b2d88b463470ccf4bf171a138ff2e8a51d14` |
-
-> Unofficial: read by OCR from MSRTC's published bus-stand timetable boards; stops are towns and bus stands, times after the first are estimates (timepoint=0), and an odd time or town may be misread.
-
-Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
-
-- packaging: files at the zip root, GTFS reference files only
-- route lines thinned to within 4 m (scripts/simplify_shapes.py): 540,806 -> 540,598 shape points
-
 ## Mumbai region bus (BEST, TMT, KDMT, VVMT)
 
 | | |
@@ -212,3 +188,28 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 
 - packaging: files at the zip root, GTFS reference files only
 - route lines thinned to within 4 m (scripts/simplify_shapes.py): 13,773 -> 4,414 shape points
+
+## MSRTC (Maharashtra State Road Transport Corporation)
+
+| | |
+|---|---|
+| Feed id | `msrtc` |
+| Download | <https://github.com/reclaimchennai/India_GTFS/releases/download/msrtc-2026.12.31/msrtc.zip> |
+| Modes | bus |
+| Agencies | Maharashtra State Road Transport Corporation |
+| Routes / stops / trips | 49,641 / 62,416 / 61,587 |
+| Trips with a shape | 36,820 (29,273 shapes) |
+| Service | 2026-12-31 to 2027-06-29 |
+| Files | `agency.txt`, `calendar.txt`, `feed_info.txt`, `routes.txt`, `shapes.txt`, `stop_times.txt`, `stops.txt`, `translations.txt`, `trips.txt` |
+| Map | <https://maps.reclaim.city/msrtc/> |
+| Source | [MSRTC's own VTS/PIS network master (msrtcvtspis.com, open, no auth), built into GTFS by reclaim.city (msrtc_bus)](https://msrtc.maharashtra.gov.in/) |
+| Licence | none stated by the source |
+| sha256 | `c9e2573e37f92f5321214fec699a2596d547d02e6aebb14cac0f1475f7573c07` |
+| GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/msrtc/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/msrtc/rt/trip_updates.pb), [status](https://maps.reclaim.city/msrtc/rt/status.json) |
+
+> Unofficial static network built from MSRTC's own VTS/PIS master (official routes, stands with real coordinates, real road shapes); the master has no times, so departures are carried from the timetable-OCR build where a route matches or else estimated (times after the first stop are estimates). Live buses are MSRTC's own VTS GPS, published as GTFS-Realtime VehiclePositions.
+
+Changes from the source (see [what we change](../README.md#what-we-change-and-why)):
+
+- packaging: files at the zip root, GTFS reference files only
+- route lines thinned to within 4 m (scripts/simplify_shapes.py): 17,674,120 -> 17,618,360 shape points

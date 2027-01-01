@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:35:35Z",
+ "generated": "2027-01-01T10:13:12Z",
  "repository": "https://github.com/reclaimchennai/India_GTFS",
  "spec": {
   "schedule": "https://gtfs.org/documentation/schedule/reference/",
@@ -164,11 +164,11 @@
    "agencies": [
     "Assam State Transport Corporation"
    ],
-   "routes": 135,
-   "stops": 224,
-   "trips": 304,
-   "shapes": 258,
-   "trips_with_shape": 304,
+   "routes": 139,
+   "stops": 242,
+   "trips": 306,
+   "shapes": 263,
+   "trips_with_shape": 306,
    "files": [
     "agency.txt",
     "calendar.txt",
@@ -177,24 +177,25 @@
     "shapes.txt",
     "stop_times.txt",
     "stops.txt",
+    "translations.txt",
     "trips.txt"
    ],
-   "service_start": "20261120",
-   "service_end": "20270519",
+   "service_start": "20270101",
+   "service_end": "20270630",
    "source": {
     "name": "ASTC division timetables (astcbus.in/schedules, one PDF per division), built into GTFS by reclaim.city (astc_bus)",
     "url": "https://astcbus.in/schedules",
     "licence": null,
-    "detail": "Unofficial: ASTC publishes no open GTFS. Every service in the 9 division timetable PDFs linked from ASTC's Schedules page, each a list of stations with km, arrival and departure. Clock typos in the PDFs (AM/PM slips, a departure before its arrival) are repaired against the timetable km. Towns geocoded (built-in gazetteer for the trunk towns and Guwahati's terminals, else Nominatim checked against the timetable km; villages it does not know are placed on the road at their km) and joined by OSRM's road. Stop times are the PDFs' own (timepoint=1; halts listed without a time are interpolated, timepoint=0). Every service runs daily (the PDFs give no day pattern). Schedule only, no live positions. Read Nov 2026."
+    "detail": "Unofficial: ASTC publishes no open GTFS. Every service in the 9 division timetable PDFs linked from ASTC's Schedules page, each a list of stations with km, arrival and departure. Clock typos in the PDFs (AM/PM slips, a departure before its arrival) are repaired against the timetable km. Stops placed from ASTC's own bus stop list (with Assamese and Hindi names, in translations.txt), else the Guwahati feed's stops, else geocoded and checked against the timetable km; villages none of them know are placed on the road at their km. Joined by OSRM's road. Route short names are ASTC's route codes where it has one for the two ends. Stop times are the PDFs' own (timepoint=1; halts listed without a time are interpolated, timepoint=0). Every service runs daily (the PDFs give no day pattern). Schedule only, no live positions. PDFs read 1 Jan 2027."
    },
-   "note": "Unofficial: the PDFs' own times; stop positions are town or stand level (some villages approximate, on the road at their timetable km).",
+   "note": "Unofficial: the PDFs' own times; about two thirds of the stops are measured bus stops, the rest town level (some villages approximate, on the road at their timetable km).",
    "changes": [
     "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 77,858 -> 70,013 shape points"
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 68,130 -> 61,985 shape points"
    ],
    "routes_without_timetable": null,
-   "bytes": 540929,
-   "sha256": "74da1983f0e6048fe1edaf3e82f2e0a7d5389500e3b9beb98265b8be55440b1d"
+   "bytes": 482602,
+   "sha256": "c08a87724924c7e6bdef30782690ea5977bd8cebae6074407dea14dd1979b698"
   },
   {
    "id": "guwahati",
@@ -2533,58 +2534,6 @@
    "sha256": "eb0c40dbc315a29b77ad58d46386a605adc3a00fb6c0c2be3f5a1f9b9c9781de"
   },
   {
-   "id": "msrtc",
-   "name": "MSRTC (Maharashtra State Road Transport Corporation)",
-   "state": "Maharashtra",
-   "path": null,
-   "download": "https://github.com/reclaimchennai/India_GTFS/releases/download/msrtc-2026.12.31/msrtc.zip",
-   "mirror": "https://maps.reclaim.city/gtfs/msrtc.zip",
-   "map": "https://maps.reclaim.city/msrtc/",
-   "modes": [
-    "bus"
-   ],
-   "agencies": [
-    "Maharashtra State Road Transport Corporation"
-   ],
-   "routes": 49641,
-   "stops": 62416,
-   "trips": 61587,
-   "shapes": 29273,
-   "trips_with_shape": 36820,
-   "files": [
-    "agency.txt",
-    "calendar.txt",
-    "feed_info.txt",
-    "routes.txt",
-    "shapes.txt",
-    "stop_times.txt",
-    "stops.txt",
-    "translations.txt",
-    "trips.txt"
-   ],
-   "service_start": "20261231",
-   "service_end": "20270629",
-   "source": {
-    "name": "MSRTC's own VTS/PIS network master (msrtcvtspis.com, open, no auth), built into GTFS by reclaim.city (msrtc_bus)",
-    "url": "https://msrtc.maharashtra.gov.in/",
-    "licence": null,
-    "detail": "Unofficial: MSRTC publishes no open GTFS. Rebuilt from MSRTC's own VTS/PIS control-panel master on msrtcvtspis.com (open, no auth, no PII): the official route master (getMatchingRoutes -> route number, from/till stand, distance, speed limit, English + Devanagari names), each route's stops in order with real stand coordinates (getStopByRoute), and each route's road geometry (getPathByRoute). The route key is routeShortName (== routeCode; the routeId does not work as the key). Harvested by a parallel town-name snowball (raw cached in msrtc_bus/raw/vts_master). 49,641 routes that carry an ordered stop list (of 89,363 in the master; the rest return no stop list), 62,416 stops, 29,429 with real road shapes (Douglas-Peucker simplified). The master carries no times: departure times are carried from the older timetable-OCR build where a route matches by directed town pair (origin->destination; 1,584 routes), else one estimated daily departure with stop times from stop-to-stop distance / speed limit (timepoint=0). English + Devanagari (Marathi) stop and route names, the latter in translations.txt. Daily calendar. This supersedes the earlier OCR-of-timetable-PDF network (2,801 routes, 1,051 stops). MSRTC's live vehicle positions are open on the same VTS host and are published here as GTFS-Realtime VehiclePositions (position only; the VTS has no open trip ids to match the static feed). Harvested Dec 2026."
-   },
-   "note": "Unofficial static network built from MSRTC's own VTS/PIS master (official routes, stands with real coordinates, real road shapes); the master has no times, so departures are carried from the timetable-OCR build where a route matches or else estimated (times after the first stop are estimates). Live buses are MSRTC's own VTS GPS, published as GTFS-Realtime VehiclePositions.",
-   "changes": [
-    "packaging: files at the zip root, GTFS reference files only",
-    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 17,674,120 -> 17,618,360 shape points"
-   ],
-   "routes_without_timetable": null,
-   "bytes": 167144218,
-   "sha256": "c9e2573e37f92f5321214fec699a2596d547d02e6aebb14cac0f1475f7573c07",
-   "realtime": {
-    "vehicle_positions": "https://maps.reclaim.city/msrtc/rt/vehicle_positions.pb",
-    "trip_updates": "https://maps.reclaim.city/msrtc/rt/trip_updates.pb",
-    "status": "https://maps.reclaim.city/msrtc/rt/status.json"
-   }
-  },
-  {
    "id": "mumbai",
    "name": "Mumbai region bus (BEST, TMT, KDMT, VVMT)",
    "state": "Maharashtra",
@@ -2995,6 +2944,58 @@
    "routes_without_timetable": null,
    "bytes": 153121,
    "sha256": "eca136bfdcc555a691960278c52ded4bc07f849ac790ad1469a4db6f3366178a"
+  },
+  {
+   "id": "msrtc",
+   "name": "MSRTC (Maharashtra State Road Transport Corporation)",
+   "state": "Maharashtra",
+   "path": null,
+   "download": "https://github.com/reclaimchennai/India_GTFS/releases/download/msrtc-2026.12.31/msrtc.zip",
+   "mirror": "https://maps.reclaim.city/gtfs/msrtc.zip",
+   "map": "https://maps.reclaim.city/msrtc/",
+   "modes": [
+    "bus"
+   ],
+   "agencies": [
+    "Maharashtra State Road Transport Corporation"
+   ],
+   "routes": 49641,
+   "stops": 62416,
+   "trips": 61587,
+   "shapes": 29273,
+   "trips_with_shape": 36820,
+   "files": [
+    "agency.txt",
+    "calendar.txt",
+    "feed_info.txt",
+    "routes.txt",
+    "shapes.txt",
+    "stop_times.txt",
+    "stops.txt",
+    "translations.txt",
+    "trips.txt"
+   ],
+   "service_start": "20261231",
+   "service_end": "20270629",
+   "source": {
+    "name": "MSRTC's own VTS/PIS network master (msrtcvtspis.com, open, no auth), built into GTFS by reclaim.city (msrtc_bus)",
+    "url": "https://msrtc.maharashtra.gov.in/",
+    "licence": null,
+    "detail": "Unofficial: MSRTC publishes no open GTFS. Rebuilt from MSRTC's own VTS/PIS control-panel master on msrtcvtspis.com (open, no auth, no PII): the official route master (getMatchingRoutes -> route number, from/till stand, distance, speed limit, English + Devanagari names), each route's stops in order with real stand coordinates (getStopByRoute), and each route's road geometry (getPathByRoute). The route key is routeShortName (== routeCode; the routeId does not work as the key). Harvested by a parallel town-name snowball (raw cached in msrtc_bus/raw/vts_master). 49,641 routes that carry an ordered stop list (of 89,363 in the master; the rest return no stop list), 62,416 stops, 29,429 with real road shapes (Douglas-Peucker simplified). The master carries no times: departure times are carried from the older timetable-OCR build where a route matches by directed town pair (origin->destination; 1,584 routes), else one estimated daily departure with stop times from stop-to-stop distance / speed limit (timepoint=0). English + Devanagari (Marathi) stop and route names, the latter in translations.txt. Daily calendar. This supersedes the earlier OCR-of-timetable-PDF network (2,801 routes, 1,051 stops). MSRTC's live vehicle positions are open on the same VTS host and are published here as GTFS-Realtime VehiclePositions (position only; the VTS has no open trip ids to match the static feed). Harvested Dec 2026."
+   },
+   "note": "Unofficial static network built from MSRTC's own VTS/PIS master (official routes, stands with real coordinates, real road shapes); the master has no times, so departures are carried from the timetable-OCR build where a route matches or else estimated (times after the first stop are estimates). Live buses are MSRTC's own VTS GPS, published as GTFS-Realtime VehiclePositions.",
+   "changes": [
+    "packaging: files at the zip root, GTFS reference files only",
+    "route lines thinned to within 4 m (scripts/simplify_shapes.py): 17,674,120 -> 17,618,360 shape points"
+   ],
+   "routes_without_timetable": null,
+   "bytes": 167144218,
+   "sha256": "c9e2573e37f92f5321214fec699a2596d547d02e6aebb14cac0f1475f7573c07",
+   "realtime": {
+    "vehicle_positions": "https://maps.reclaim.city/msrtc/rt/vehicle_positions.pb",
+    "trip_updates": "https://maps.reclaim.city/msrtc/rt/trip_updates.pb",
+    "status": "https://maps.reclaim.city/msrtc/rt/status.json"
+   }
   },
   {
    "id": "manipur-mst",

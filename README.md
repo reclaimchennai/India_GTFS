@@ -2,8 +2,8 @@
 
 Public transit for India in [GTFS](https://gtfs.org/): **105 feeds** covering
 **27 states and union territories**: city buses, state transport corporations, suburban rail, MRTS, metro, RRTS and
-ferries. Together they hold 80,815 routes, 233,757 stops and 778,938 trips, with shapes on almost every trip.
-**11 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
+ferries. Together they hold 127,660 routes, 295,141 stops and 827,030 trips, with shapes on almost every trip.
+**12 networks also have live GTFS-Realtime feeds** (vehicle positions and trip updates), and **5 metro
 networks have live service alerts** from the operators' own notices.
 
 Every feed is the timetable behind a map on [maps.reclaim.city](https://maps.reclaim.city/), so the ids in the
@@ -32,7 +32,7 @@ changes we made.
 | [Andhra Pradesh](andhra-pradesh/README.md) | APSRTC (Andhra Pradesh, statewide) | bus | 5,404 | 11,972 | 68,077 | 2026-11-01 – 2027-10-31 | ✓ | [apsrtc.zip](andhra-pradesh/apsrtc.zip) |
 | [Andhra Pradesh](andhra-pradesh/README.md) | Vijayawada | bus | 331 | 1,525 | 3,171 | 2026-11-03 – 2027-11-03 |  | [bus.zip](andhra-pradesh/vijayawada/bus.zip) |
 | [Arunachal Pradesh](arunachal-pradesh/README.md) | APSTS (Arunachal Pradesh State Transport Services) | bus | 63 | 173 | 178 | 2026-11-21 – 2027-05-20 |  | [bus.zip](arunachal-pradesh/apsts/bus.zip) |
-| [Assam](assam/README.md) | ASTC (Assam State Transport Corporation) | bus | 135 | 224 | 304 | 2026-11-20 – 2027-05-19 |  | [bus.zip](assam/astc/bus.zip) |
+| [Assam](assam/README.md) | ASTC (Assam State Transport Corporation) | bus | 139 | 242 | 306 | 2027-01-01 – 2027-06-30 |  | [bus.zip](assam/astc/bus.zip) |
 | [Assam](assam/README.md) | Guwahati | bus | 522 | 2,283 | 4,272 | 2026-11-02 – 2027-11-02 |  | [bus.zip](assam/guwahati/bus.zip) |
 | [Bihar](bihar/README.md) | BSRTC (Bihar State Road Transport Corporation) | bus | 85 | 72 | 524 | 2026-11-28 – 2027-05-27 |  | [bus.zip](bihar/bsrtc/bus.zip) |
 | [Bihar](bihar/README.md) | Patna | bus | 54 | 356 | 577 | 2026-11-02 – 2027-11-02 |  | [bus.zip](bihar/patna/bus.zip) |
@@ -80,7 +80,7 @@ changes we made.
 | [Madhya Pradesh](madhya-pradesh/README.md) | Indore Metro (MPMRCL) | metro | 1 | 16 | 292 | 2026-12-07 – 2027-12-07 |  | [metro.zip](madhya-pradesh/indore/metro.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Jabalpur | bus | 43 | 445 | 880 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/jabalpur/bus.zip) |
 | [Madhya Pradesh](madhya-pradesh/README.md) | Ujjain | bus | 3 | 26 | 45 | 2026-11-02 – 2027-11-02 |  | [bus.zip](madhya-pradesh/ujjain/bus.zip) |
-| [Maharashtra](maharashtra/README.md) | MSRTC (Maharashtra State Road Transport Corporation) | bus | 2,800 | 1,050 | 13,497 | 2026-11-21 – 2027-05-20 |  | [bus.zip](maharashtra/msrtc/bus.zip) |
+| [Maharashtra](maharashtra/README.md) | MSRTC (Maharashtra State Road Transport Corporation) | bus | 49,641 | 62,416 | 61,587 | 2026-12-31 – 2027-06-29 | ✓ | [gtfs.zip](https://github.com/reclaimchennai/India_GTFS/releases/download/msrtc-2026.12.31/msrtc.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | metro, monorail | 7 | 110 | 1,367 | 2026-12-07 – 2027-12-07 | ✓ | [metro.zip](maharashtra/mumbai/metro.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai region bus (BEST, TMT, KDMT, VVMT) | bus | 1,609 | 10,279 | 99,080 | 2026-08-19 – 2027-02-15 | ✓ | [bus.zip](maharashtra/mumbai/bus.zip) |
 | [Maharashtra](maharashtra/README.md) | Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Port) | rail | 8 | 124 | 3,255 | 2026-11-28 – 2027-05-31 |  | [suburban-rail.zip](maharashtra/mumbai/suburban-rail.zip) |
@@ -198,6 +198,7 @@ their source changing. The full reference is at [api.reclaim.city/docs](https://
 | Haryana Roadways (Haryana, statewide) | `https://maps.reclaim.city/hr/rt/vehicle_positions.pb` | `https://maps.reclaim.city/hr/rt/trip_updates.pb` | `hr`: [haryana-roadways.zip](haryana/haryana-roadways.zip) |
 | Bengaluru (BMTC) | `https://maps.reclaim.city/bengaluru/rt/vehicle_positions.pb` | `https://maps.reclaim.city/bengaluru/rt/trip_updates.pb` | `bengaluru`: [bus.zip](karnataka/bengaluru/bus.zip) |
 | Mumbai region bus (BEST, TMT, KDMT, VVMT) | `https://maps.reclaim.city/mumbai/rt/vehicle_positions.pb` | `https://maps.reclaim.city/mumbai/rt/trip_updates.pb` | `mumbai`: [bus.zip](maharashtra/mumbai/bus.zip) |
+| MSRTC (Maharashtra State Road Transport Corporation) | `https://maps.reclaim.city/msrtc/rt/vehicle_positions.pb` | `https://maps.reclaim.city/msrtc/rt/trip_updates.pb` | `msrtc`: [gtfs.zip](https://github.com/reclaimchennai/India_GTFS/releases/download/msrtc-2026.12.31/msrtc.zip) |
 | OSRTC (Odisha, statewide) | `https://maps.reclaim.city/osrtc/rt/vehicle_positions.pb` | `https://maps.reclaim.city/osrtc/rt/trip_updates.pb` | `osrtc`: [gtfs.zip](https://maps.reclaim.city/osrtc/rt/gtfs.zip) |
 | Chennai MTC | `https://maps.reclaim.city/mapsv2/rt/vehicle_positions.pb` | `https://maps.reclaim.city/mapsv2/rt/trip_updates.pb` | `mtc`: [mtc-bus.zip](tamil-nadu/chennai/mtc-bus.zip) |
 | TGSRTC (Telangana, statewide) | `https://maps.reclaim.city/tgsrtc/rt/vehicle_positions.pb` | `https://maps.reclaim.city/tgsrtc/rt/trip_updates.pb` | `tgsrtc`: [tgsrtc.zip](telangana/tgsrtc.zip) |
@@ -210,7 +211,7 @@ GET https://maps.reclaim.city/<network>/rt/trip_updates.json
 GET https://maps.reclaim.city/<network>/rt/status.json            freshness and match rates
 ```
 
-`<network>` is one of: `apsrtc`, `tricity`, `delhi`, `amts`, `gurugram`, `hr`, `bengaluru`, `mumbai`, `osrtc`, `mapsv2`, `tgsrtc`.
+`<network>` is one of: `apsrtc`, `tricity`, `delhi`, `amts`, `gurugram`, `hr`, `bengaluru`, `mumbai`, `msrtc`, `osrtc`, `mapsv2`, `tgsrtc`.
 
 **Parameters.** There are none. Each response is the full dataset (`incrementality: FULL_DATASET`). There are no keys and
 no sign-up. Responses carry `Cache-Control: public, max-age=10` and `Access-Control-Allow-Origin: *`.
@@ -412,7 +413,7 @@ is. Check each source before commercial use.
 | Indore Metro (MPMRCL) | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
 | Jabalpur | [Chalo's public scheduler (production.zophop.com), every route and stop, trips from 48 half-hourly sweeps of one Monday (Nov 2026), built into GTFS by reclaim.city](https://chalo.com/) | none stated |
 | Ujjain | [Chalo's public scheduler (production.zophop.com), every route and stop, trips from 48 half-hourly sweeps of one Monday (Nov 2026), built into GTFS by reclaim.city](https://chalo.com/) | none stated |
-| MSRTC (Maharashtra State Road Transport Corporation) | [MSRTC bus-stand timetable boards (msrtc.maharashtra.gov.in Timetable PDFs), read by OCR and built into GTFS by reclaim.city (msrtc_bus)](https://msrtc.maharashtra.gov.in/GeneralPages/Timetabel.aspx) | none stated |
+| MSRTC (Maharashtra State Road Transport Corporation) | [MSRTC's own VTS/PIS network master (msrtcvtspis.com, open, no auth), built into GTFS by reclaim.city (msrtc_bus)](https://msrtc.maharashtra.gov.in/) | none stated |
 | Mumbai Metro (Lines 1, 2A, 2B, 3, 7) and Navi Mumbai Metro | [India Metro's network data (metro.reclaim.city): the operators' timetables, headways and fare tables, OpenStreetMap stations and track; built by metro2.0 scripts/gtfs_export.ts](https://metro.reclaim.city/) | ODbL (stations and track from OpenStreetMap) |
 | Mumbai region bus (BEST, TMT, KDMT, VVMT) | [croyla/mumbai-gtfs (BLRTransit)](https://github.com/croyla/mumbai-gtfs) | MIT-0 |
 | Mumbai suburban rail (Western, Central, Harbour, Trans-Harbour, Port) | [TracksideTransport's community feed, from the railways' public time tables (WR Sep 2026, Harbour May 2026, Central main line Oct 2024, Trans-Harbour Jan 2024, Port line Dec 2025) and OpenStreetMap; Sunday running corrected by tools/mumbai_suburban.py](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS) | ODbL 1.0 |
