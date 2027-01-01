@@ -9,6 +9,19 @@ MB = lambda b: f'{b / 1048576:.1f} MB' if b else ''
 D = lambda s: f'{s[:4]}-{s[4:6]}-{s[6:]}' if s and len(s) == 8 else (s or '')
 num = lambda n: f'{n:,}' if isinstance(n, int) else ''
 
+# Reference datasets published beside a state's feeds but not GTFS feeds themselves (no timetable, so not in feeds.json).
+REFERENCE = {
+    'Odisha': [{
+        'heading': 'OSRTC network reference (not a feed)',
+        'body': "[`osrtc-network/`](osrtc-network/) holds OSRTC's whole intercity network as reference data: 4,960 "
+                "route directions (2,682 routes each way, 233,538 km), 24,589 stops with districts, the 623,103-row "
+                "stop-to-stop fare table, and the eight service classes with their per-km rates. It has no departure "
+                "times, so it is not a GTFS feed; see [osrtc-network/README.md](osrtc-network/README.md). A crosswalk "
+                "from the `osrtc-mbs` feed's stops to these official stop codes is at "
+                "[`osrtc-mbs/bus.official_stops.csv`](osrtc-mbs/bus.official_stops.csv). No personal data.",
+    }],
+}
+
 
 def dl(e):
     if e.get('path'):
@@ -64,6 +77,8 @@ for st, es in by_state.items():
             L += [f'> {e["note"]}', '']
         if e.get('changes'):
             L += ['Changes from the source (see [what we change](../README.md#what-we-change-and-why)):', ''] + [f'- {c}' for c in e['changes']] + ['']
+    for ref in REFERENCE.get(st, []):
+        L += [f'## {ref["heading"]}', '', ref['body'], '']
     open(os.path.join(ROOT, sd, 'README.md'), 'w').write('\n'.join(L))
 
 # ── the repository README ──

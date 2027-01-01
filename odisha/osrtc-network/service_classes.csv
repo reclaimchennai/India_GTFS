@@ -1,0 +1,9 @@
+code,label,full_name,rate_per_km,rate_per_km_ap,rate_per_km_cg,rate_per_km_jh,category,min_fare,is_ac,is_sleeper,is_seater
+ACDLXE,AC Deluxe,AC DELUX,1.55,1.96,2.38,0.0,C1,13.0,1,0,1
+DELUXE,Deluxe,HI TECH,1.27,1.62,1.63,0.0,C1,13.0,0,0,1
+EXPRSS,Express,HICOMF EXPRESS,1.18,1.25,1.63,0.0,C3,5.0,0,0,1
+ORDNRY,Ordinary,ORDINARY,1.18,1.02,1.25,0.0,C3,5.0,0,0,1
+SPRPRM,AC Sleeper,AC SLEEPER,2.0,1.71,0.0,2.0,C1,13.0,1,1,0
+SPRPRM+,AC Sleeper+,AC SLEEPER+,2.0,2.0,0.0,0.0,C1,13.0,1,1,0
+VOLVO,Volvo,VOLVO-1,2.0,2.0,0.0,0.0,C1,13.0,1,0,0
+VOLVOlacc,Volvo (Laxmi),Laccmi VOLOVO,2.41,2.0,0.0,0.0,C1,13.0,1,1,1

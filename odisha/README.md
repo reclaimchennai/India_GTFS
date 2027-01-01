@@ -63,3 +63,7 @@ Changes from the source (see [what we change](../README.md#what-we-change-and-wh
 | GTFS-Realtime | [VehiclePositions](https://maps.reclaim.city/osrtc/rt/vehicle_positions.pb), [TripUpdates](https://maps.reclaim.city/osrtc/rt/trip_updates.pb), [status](https://maps.reclaim.city/osrtc/rt/status.json) |
 
 > Built live, rebuilt hourly from the services the tracker has shown (OSRTC publishes no GTFS); stop order exact, times indicative.
+
+## OSRTC network reference (not a feed)
+
+[`osrtc-network/`](osrtc-network/) holds OSRTC's whole intercity network as reference data: 4,960 route directions (2,682 routes each way, 233,538 km), 24,589 stops with districts, the 623,103-row stop-to-stop fare table, and the eight service classes with their per-km rates. It has no departure times, so it is not a GTFS feed; see [osrtc-network/README.md](osrtc-network/README.md). A crosswalk from the `osrtc-mbs` feed's stops to these official stop codes is at [`osrtc-mbs/bus.official_stops.csv`](osrtc-mbs/bus.official_stops.csv). No personal data.
